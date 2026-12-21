@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap');
 /* =========================================================================
    Fisiologia Vegetal — sistema de design
    Direção visual: paisagismo moderno — faixas verde-floresta / verde-limão /
@@ -756,4 +757,159 @@ a:hover, .book-rack-all:hover, .prog-mod-go:hover { color: var(--ink); }
 @media (min-width: 821px) {
   .lab-stage { align-items: start; align-content: start; }
   .lab-stage > :first-child { position: sticky; top: 92px; }
+}
+
+
+/* =========================================================================
+   Estilo esmeralda (padrão do site): verde profundo, painéis de vidro,
+   títulos finos e destaque em verde vivo. O tema claro continua disponível
+   pelo botão do cabeçalho (data-theme="light").
+   ========================================================================= */
+:root { --display: "Outfit", "Poppins", "Inter", sans-serif; }
+h1 { font-weight: 400; letter-spacing: -0.02em; }
+h2 { font-weight: 400; letter-spacing: -0.015em; }
+h3 { font-weight: 500; }
+.brand { font-weight: 500; letter-spacing: .01em; }
+.btn { font-weight: 500; }
+
+:root:not([data-theme="light"]) {
+  --bg: #06241a; --bg-alt: #082c20; --panel: #0c3a2a; --panel-2: #114835;
+  --ink: #f1f7f2; --ink-soft: #bcd2c5; --ink-faint: #93b3a1;
+  --line: rgba(255, 255, 255, .10); --line-firm: rgba(255, 255, 255, .20);
+  --green-deep: #041c13; --green-deeper: #03140d;
+  --green: #1b8f4d; --green-bright: #2fd06a;
+  --lime: #5fe08a; --lime-deep: #2fd06a; --lime-soft: rgba(95, 224, 138, .12);
+  --yellow: #38d873; --yellow-deep: #62e592; --on-yellow: #03140d;
+  --link: #7ee8a2; --ok-ink: #7ee8a2; --warn-ink: #f0c36b; --bad-ink: #ff9fb5; --focus: #7ee8a2;
+  --c-agua: #5FB0E0; --c-verde: #63C063; --c-ambar: #E0AB5E; --c-violeta: #B197E0; --c-terra: #C99A72; --c-rosa: #E38BAB;
+  --shadow: 0 2px 10px -4px rgba(0, 0, 0, .5), 0 18px 44px -22px rgba(0, 0, 0, .7);
+  --shadow-lg: 0 10px 30px -12px rgba(0, 0, 0, .6), 0 50px 90px -40px rgba(0, 0, 0, .85);
+  color-scheme: dark;
+}
+
+:root:not([data-theme="light"]) body {
+  background:
+    radial-gradient(70% 45% at 85% 0%, rgba(47, 208, 106, .16), transparent 70%),
+    radial-gradient(60% 40% at 0% 30%, rgba(27, 143, 77, .18), transparent 70%),
+    linear-gradient(180deg, #072a1e 0%, #041c13 100%);
+  background-attachment: fixed;
+}
+:root:not([data-theme="light"]) main { background: transparent; }
+
+/* faixas: tudo em esmeralda, separadas por luz e não por cor chapada */
+:root:not([data-theme="light"]) .band--cream { background: rgba(255, 255, 255, .025); }
+:root:not([data-theme="light"]) .band--dark  { background: rgba(0, 0, 0, .22); }
+:root:not([data-theme="light"]) .band--lime  { background: transparent; color: var(--ink); }
+:root:not([data-theme="light"]) .band--lime h1,
+:root:not([data-theme="light"]) .band--lime h2,
+:root:not([data-theme="light"]) .band--lime h3 { color: var(--ink); }
+:root:not([data-theme="light"]) .band { border-top: 1px solid var(--line); }
+
+/* cabeçalho de vidro */
+:root:not([data-theme="light"]) .site-header {
+  background: rgba(4, 28, 19, .66);
+  -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 1px solid var(--line);
+}
+:root:not([data-theme="light"]) .site-nav a[aria-current="page"] { background: var(--lime); color: var(--green-deeper); }
+:root:not([data-theme="light"]) .brand .leaf { background: rgba(95, 224, 138, .16); color: var(--lime); }
+
+/* painéis de vidro */
+:root:not([data-theme="light"]) .module-card,
+:root:not([data-theme="light"]) .fig-legend,
+:root:not([data-theme="light"]) .quiz,
+:root:not([data-theme="light"]) .lab,
+:root:not([data-theme="light"]) .deepen,
+:root:not([data-theme="light"]) .callout,
+:root:not([data-theme="light"]) .book-card,
+:root:not([data-theme="light"]) .prog-mod,
+:root:not([data-theme="light"]) .badge,
+:root:not([data-theme="light"]) .admin-form {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, .015)), var(--panel);
+  border-color: var(--line);
+}
+:root:not([data-theme="light"]) .module-card:hover { border-color: rgba(95, 224, 138, .45); }
+:root:not([data-theme="light"]) .lab-controls { background: transparent; }
+:root:not([data-theme="light"]) .lab-head { background: rgba(0, 0, 0, .35); }
+:root:not([data-theme="light"]) .lab-stage,
+:root:not([data-theme="light"]) .hero-art {
+  background:
+    radial-gradient(90% 60% at 50% 0%, rgba(95, 224, 138, .20), transparent 70%),
+    linear-gradient(180deg, #11503a 0%, #0a3526 55%, #062419 100%);
+}
+:root:not([data-theme="light"]) .book-rack-wrap { background: rgba(0, 0, 0, .2); }
+:root:not([data-theme="light"]) .prog-ring::before { background: #072a1e; }
+:root:not([data-theme="light"]) .badge.earned { border-color: rgba(95, 224, 138, .5); }
+:root:not([data-theme="light"]) .prog-mod.is-done { border-color: rgba(95, 224, 138, .55); }
+:root:not([data-theme="light"]) .btn { box-shadow: 0 10px 28px -12px rgba(56, 216, 115, .75); }
+:root:not([data-theme="light"]) .btn:hover { box-shadow: 0 16px 34px -14px rgba(56, 216, 115, .9); }
+:root:not([data-theme="light"]) .btn--ghost, :root:not([data-theme="light"]) .btn--ghost:hover { box-shadow: none; border-color: var(--line-firm); }
+:root:not([data-theme="light"]) .pin { box-shadow: 0 0 0 3px rgba(255, 255, 255, .92), 0 4px 14px rgba(0, 0, 0, .5); }
+:root:not([data-theme="light"]) .fv-toast { background: var(--panel-2); }
+
+/* ---------- capa (todas as páginas) ---------- */
+:root:not([data-theme="light"]) .module-hero {
+  position: relative; isolation: isolate;
+  background:
+    radial-gradient(46% 70% at 78% 42%, rgba(56, 216, 115, .22), transparent 70%),
+    radial-gradient(40% 60% at 6% 100%, rgba(27, 143, 77, .28), transparent 70%),
+    linear-gradient(180deg, #072e20 0%, #041c13 100%);
+  border-bottom: 1px solid var(--line);
+}
+:root:not([data-theme="light"]) .module-hero::before {      /* trama de pontos discreta */
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: radial-gradient(rgba(255, 255, 255, .09) 1px, transparent 1.4px);
+  background-size: 26px 26px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 35%, #000 70%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 35%, #000 70%, transparent);
+}
+:root:not([data-theme="light"]) .module-hero .kicker { color: var(--lime); }
+:root:not([data-theme="light"]) .module-hero .kicker::before { background: var(--lime); }
+.module-hero h1 { font-size: clamp(2.3rem, 5.2vw, 3.9rem); line-height: 1.06; }
+.hero-fig { border-radius: 30px; }
+:root:not([data-theme="light"]) .hero-fig {
+  border: 1px solid rgba(255, 255, 255, .16);
+  box-shadow: 0 0 0 10px rgba(255, 255, 255, .035), 0 40px 80px -30px rgba(0, 0, 0, .85), 0 0 90px -20px rgba(56, 216, 115, .35);
+}
+
+/* ---------- capa da página inicial ---------- */
+.hero-home { padding-block: clamp(56px, 9vw, 112px) clamp(56px, 8vw, 96px); }
+.hero-home h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 300; }
+.hero-home .lead { font-size: 1.16rem; max-width: 520px; }
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px;
+  padding: 8px 16px 8px 12px; border-radius: var(--pill);
+  border: 1px solid var(--on-dark-line); background: rgba(255, 255, 255, .06);
+  font: 500 .78rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--on-dark);
+}
+.hero-eyebrow span { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 4px rgba(95, 224, 138, .22); }
+.hero-stats {
+  list-style: none; margin: 40px 0 0; padding: 22px 0 0; display: flex; flex-wrap: wrap; gap: 14px 36px;
+  border-top: 1px solid var(--on-dark-line);
+}
+.hero-stats li { display: flex; flex-direction: column; gap: 4px; }
+.hero-stats strong { font: 300 2rem/1 var(--display); color: #fff; }
+.hero-stats span { font: 400 .74rem/1.2 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--on-dark-soft); }
+
+.hero-home .hero-art {
+  position: relative; overflow: visible; border: 0; box-shadow: none; background: none !important; aspect-ratio: 1 / 1;
+}
+.hero-home .hero-art::before {          /* anel de luz atrás da planta */
+  content: ""; position: absolute; inset: 4% 4% 10%; border-radius: 50%; z-index: 0;
+  background: radial-gradient(closest-side, rgba(95, 224, 138, .30), rgba(95, 224, 138, .08) 62%, transparent 72%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .10);
+}
+.hero-home .hero-art::after {           /* sombra no "chão" */
+  content: ""; position: absolute; left: 14%; right: 14%; bottom: 3%; height: 9%; border-radius: 50%; z-index: 0;
+  background: radial-gradient(closest-side, rgba(0, 0, 0, .55), transparent);
+  filter: blur(6px);
+}
+.hero-home .hero-art img {
+  position: relative; z-index: 1; border-radius: 50%;
+  -webkit-mask-image: radial-gradient(closest-side, #000 62%, transparent 96%);
+          mask-image: radial-gradient(closest-side, #000 62%, transparent 96%);
+}
+@media (max-width: 860px) {
+  .hero-home .hero-art { max-width: 420px; margin-inline: auto; width: 100%; }
+  .hero-stats { gap: 14px 26px; }
 }

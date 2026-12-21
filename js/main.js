@@ -50,9 +50,8 @@
   } catch (e) {}
 
   function currentTheme() {
-    var attr = root.getAttribute("data-theme");
-    if (attr) return attr;
-    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    // o visual padrão do site é o esmeralda (escuro); "light" só quando a pessoa escolhe
+    return root.getAttribute("data-theme") === "light" ? "light" : "dark";
   }
 
   window.addEventListener("DOMContentLoaded", function () {
