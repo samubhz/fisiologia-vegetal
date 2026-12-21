@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Arquitetura da parte aérea: o fitômero como unidade repetida</text>
+
+  <!-- stem with phytomers -->
+  <line x1="150" y1="360" x2="150" y2="60" stroke="#2f7d3b" stroke-width="8"/>
+  <g>
+    <line x1="150" y1="320" x2="110" y2="300" stroke="#2f7d3b" stroke-width="4"/>
+    <ellipse cx="95" cy="295" rx="26" ry="12" fill="#bfe3c9" stroke="#2f7d3b"/>
+    <circle cx="150" cy="320" r="6" fill="#e08a2e"/>
+    <line x1="150" y1="250" x2="195" y2="232" stroke="#2f7d3b" stroke-width="4"/>
+    <ellipse cx="212" cy="228" rx="26" ry="12" fill="#bfe3c9" stroke="#2f7d3b"/>
+    <circle cx="150" cy="250" r="6" fill="#e08a2e"/>
+    <line x1="150" y1="180" x2="110" y2="162" stroke="#2f7d3b" stroke-width="4"/>
+    <ellipse cx="95" cy="158" rx="24" ry="11" fill="#bfe3c9" stroke="#2f7d3b"/>
+    <circle cx="150" cy="180" r="6" fill="#e08a2e"/>
+  </g>
+  <circle cx="150" cy="62" r="9" fill="#e08a2e"/>
+  <text x="150" y="45" text-anchor="middle" class="t">SAM (ápice)</text>
+
+  <text x="240" y="250" class="tb">1 FITÔMERO =</text>
+  <text x="240" y="268" class="t">• nó (onde a folha se insere)</text>
+  <text x="240" y="284" class="t">• entrenó (entre 2 nós)</text>
+  <text x="240" y="300" class="t">• 1 folha</text>
+  <text x="240" y="316" class="t">• 1 gema axilar (na axila da folha)</text>
+  <text x="240" y="338" class="t">a planta cresce EMPILHANDO fitômeros</text>
+
+  <rect x="420" y="40" width="280" height="150" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="560" y="60" text-anchor="middle" class="tb">Filotaxia (arranjo das folhas)</text>
+  <text x="433" y="80" class="t">• alterna / oposta / verticilada / espiralada</text>
+  <text x="433" y="96" class="t">• espiral: ângulo ~137,5° ("ângulo de ouro")</text>
+  <text x="433" y="112" class="t">• definida por MÁXIMOS de auxina (PIN1) no SAM:</text>
+  <text x="433" y="128" class="t">  cada primórdio "esgota" auxina à volta →</text>
+  <text x="433" y="144" class="t">  o próximo surge no ponto mais distante</text>
+  <text x="433" y="164" class="t">• PLASTOCRONO = intervalo entre 2 primórdios</text>
+  <text x="433" y="180" class="t">• maximiza captação de luz (menos sombreamento próprio)</text>
+
+  <rect x="420" y="205" width="280" height="185" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="560" y="225" text-anchor="middle" class="tb">Ramificação = destino da gema axilar</text>
+  <text x="433" y="245" class="t">• AUXINA do ápice → mantém a gema dormente</text>
+  <text x="433" y="261" class="t">  (dominância apical; via estrigolactona + ↓citocinina)</text>
+  <text x="433" y="277" class="t">• CITOCININA → ativa a gema (brota)</text>
+  <text x="433" y="293" class="t">• ESTRIGOLACTONA → reprime a brotação</text>
+  <text x="433" y="309" class="t">• luz (R:FR alta), boa nutrição, decapitação → mais ramos</text>
+  <text x="433" y="325" class="t">• o gene BRC1 integra os sinais na gema</text>
+  <text x="433" y="345" class="t">Desenvolvimento da folha: células fundadoras no flanco</text>
+  <text x="433" y="361" class="t">do SAM → eixos adaxial (topo)/abaxial (baixo)/margem →</text>
+  <text x="433" y="377" class="t">lâmina expande (crescimento marginal + em placa; KNOX off)</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 450" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18">Respiração aeróbia: onde ocorre cada etapa e o que rende</text>
+
+  <!-- cytosol -->
+  <rect x="20" y="45" width="200" height="360" rx="10" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="120" y="66" text-anchor="middle" class="tb" fill="#2f6fb0">CITOSOL</text>
+  <text x="120" y="92" text-anchor="middle" class="t">GLICÓLISE</text>
+  <text x="120" y="110" text-anchor="middle" class="t">glicose (6C) → 2 piruvato (3C)</text>
+  <text x="120" y="130" text-anchor="middle" class="t">rende: 2 ATP + 2 NADH</text>
+  <text x="120" y="158" text-anchor="middle" class="t">via das pentoses-P (paralela):</text>
+  <text x="120" y="174" text-anchor="middle" class="t">NADPH + pentoses p/ biossíntese</text>
+  <text x="120" y="205" text-anchor="middle" class="t" fill="#c0392b">sem O₂: fermentação</text>
+  <text x="120" y="222" text-anchor="middle" class="t" fill="#c0392b">piruvato → lactato ou</text>
+  <text x="120" y="238" text-anchor="middle" class="t" fill="#c0392b">etanol + CO₂ (regenera NAD⁺)</text>
+  <text x="120" y="262" text-anchor="middle" class="t">plantas: sacarose é o substrato</text>
+  <text x="120" y="278" text-anchor="middle" class="t">inicial (invertase / sac. sintase)</text>
+
+  <!-- mitochondria -->
+  <rect x="250" y="45" width="470" height="360" rx="14" fill="#fdf1e6" stroke="#e08a2e" stroke-width="3"/>
+  <text x="485" y="66" text-anchor="middle" class="tb" fill="#e08a2e">MITOCÔNDRIA</text>
+
+  <rect x="270" y="80" width="200" height="120" rx="8" fill="#fce9d6" stroke="#e08a2e"/>
+  <text x="370" y="100" text-anchor="middle" class="tb">Matriz: ciclo de Krebs</text>
+  <text x="370" y="120" text-anchor="middle" class="t">piruvato → acetil-CoA (+ CO₂)</text>
+  <text x="370" y="136" text-anchor="middle" class="t">2 voltas por glicose</text>
+  <text x="370" y="154" text-anchor="middle" class="t">rende (por glicose):</text>
+  <text x="370" y="170" text-anchor="middle" class="t">6 NADH + 2 FADH₂ + 2 ATP</text>
+  <text x="370" y="188" text-anchor="middle" class="t">+ 4 CO₂ (total 6 CO₂ com a descarbox.)</text>
+
+  <rect x="490" y="80" width="210" height="200" rx="8" fill="#fce9d6" stroke="#e08a2e"/>
+  <text x="595" y="100" text-anchor="middle" class="tb">Membrana interna</text>
+  <text x="595" y="118" text-anchor="middle" class="t">Cadeia transportadora de elétrons</text>
+  <text x="595" y="134" text-anchor="middle" class="t">Complexos I→II→III→IV</text>
+  <text x="595" y="150" text-anchor="middle" class="t">NADH/FADH₂ doam e⁻; O₂ é o</text>
+  <text x="595" y="166" text-anchor="middle" class="t">aceptor final → H₂O</text>
+  <text x="595" y="184" text-anchor="middle" class="t">bombeia H⁺ p/ o espaço intermembr.</text>
+  <text x="595" y="204" text-anchor="middle" class="t">ATP-sintase: H⁺ volta → ATP</text>
+  <text x="595" y="224" text-anchor="middle" class="t">(fosforilação oxidativa)</text>
+  <text x="595" y="248" text-anchor="middle" class="t">translocador ADP/ATP e Pi</text>
+  <text x="595" y="266" text-anchor="middle" class="t">na membrana interna</text>
+
+  <rect x="270" y="300" width="430" height="90" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="485" y="320" text-anchor="middle" class="tb">Rendimento total por glicose (planta): ~30 ATP</text>
+  <text x="485" y="340" text-anchor="middle" class="t">glicólise 2 ATP · Krebs 2 ATP · fosforilação oxidativa ~26 ATP</text>
+  <text x="485" y="358" text-anchor="middle" class="t">(menos que os "36–38" de livros antigos: descontam-se os translocadores e as vias alternativas)</text>
+  <text x="485" y="378" text-anchor="middle" class="t">balanço: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + energia (QR = 1,0 p/ carboidrato)</text>
+</svg>

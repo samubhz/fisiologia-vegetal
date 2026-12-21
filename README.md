@@ -121,3 +121,17 @@ O arquivo `.nojekyll` já está incluído para o GitHub Pages servir os arquivos
 
 Os modelos dos instrumentos são **simplificações didáticas** calibradas para
 ordens de grandeza realistas, não ferramentas de pesquisa.
+
+## Apostila
+
+`apostila.html` (sumário) e `apostila/*.html` são geradas a partir dos arquivos
+Markdown da apostila — não edite o HTML à mão. Para atualizar depois de mudar o
+texto ou as figuras:
+
+```bash
+python3 tools/gerar_apostila.py "/caminho/para/a/pasta/apostila"
+```
+
+O gerador lê `00-SUMARIO.md`, converte os módulos e apêndices, copia as figuras,
+esconde o gabarito e as respostas dos flashcards até o clique e recria o bloco
+"Leia na apostila" dos módulos interativos.

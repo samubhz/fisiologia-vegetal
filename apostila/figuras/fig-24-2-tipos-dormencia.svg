@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Tipos de dormência de semente e como se quebra cada um</text>
+
+  <g>
+    <rect x="20" y="38" width="220" height="120" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+    <text x="130" y="58" text-anchor="middle" class="tb" fill="#e08a2e">1. FÍSICA</text>
+    <text x="35" y="78" class="t">tegumento IMPERMEÁVEL à água</text>
+    <text x="35" y="94" class="t">(camada de macroesclereídes, ceras)</text>
+    <text x="35" y="110" class="t">comum em Fabaceae, Malvaceae</text>
+    <text x="35" y="130" class="t" font-weight="bold">quebra: escarificação</text>
+    <text x="35" y="146" class="t">(lixa, ácido, água quente, fogo, trato digestivo)</text>
+  </g>
+  <g>
+    <rect x="255" y="38" width="230" height="120" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="370" y="58" text-anchor="middle" class="tb" fill="#2f6fb0">2. FISIOLÓGICA</text>
+    <text x="270" y="78" class="t">embrião maduro, mas bloqueado por</text>
+    <text x="270" y="94" class="t">balanço ABA:GA / inibidores / baixa</text>
+    <text x="270" y="110" class="t">força de crescimento do embrião</text>
+    <text x="270" y="130" class="t" font-weight="bold">quebra: estratificação a frio (úmido),</text>
+    <text x="270" y="146" class="t">pós-maturação a seco, luz, nitrato, GA, fumaça</text>
+  </g>
+  <g>
+    <rect x="500" y="38" width="200" height="120" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="600" y="58" text-anchor="middle" class="tb" fill="#2f7d3b">3. MORFOLÓGICA</text>
+    <text x="512" y="78" class="t">embrião RUDIMENTAR/não</text>
+    <text x="512" y="94" class="t">diferenciado ao ser dispersa</text>
+    <text x="512" y="110" class="t">(muitas Apiaceae, Ranunculaceae,</text>
+    <text x="512" y="126" class="t">palmeiras, ginkgo)</text>
+    <text x="512" y="146" class="t" font-weight="bold">quebra: tempo + calor/umidade p/ o embrião crescer</text>
+  </g>
+
+  <g>
+    <rect x="120" y="175" width="230" height="95" rx="8" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+    <text x="235" y="195" text-anchor="middle" class="tb" fill="#7b4ea3">4. MORFOFISIOLÓGICA</text>
+    <text x="135" y="215" class="t">embrião rudimentar + bloqueio fisiológico</text>
+    <text x="135" y="231" class="t">(a mais complexa; ex.: muitas florestais</text>
+    <text x="135" y="247" class="t">temperadas e do cerrado)</text>
+    <text x="135" y="264" class="t" font-weight="bold">quebra: sequência de temperaturas (quente→frio)</text>
+  </g>
+  <g>
+    <rect x="370" y="175" width="230" height="95" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+    <text x="485" y="195" text-anchor="middle" class="tb" fill="#c0392b">5. COMBINACIONAL</text>
+    <text x="385" y="215" class="t">tegumento impermeável (física) +</text>
+    <text x="385" y="231" class="t">dormência fisiológica do embrião</text>
+    <text x="385" y="264" class="t" font-weight="bold">quebra: escarificar E DEPOIS estratificar</text>
+  </g>
+
+  <rect x="30" y="285" width="660" height="105" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="307" text-anchor="middle" class="tb">Conceitos que caem</text>
+  <text x="45" y="328" class="t">• Dormência PRIMÁRIA: já vem da planta-mãe (ABA na maturação). SECUNDÁRIA: readquirida por condição adversa.</text>
+  <text x="45" y="346" class="t">• Pós-maturação (after-ripening): meses de armazenamento SECO reduzem a dormência fisiológica (↓ sensibilidade ao ABA).</text>
+  <text x="45" y="364" class="t">• Estratificação = frio ÚMIDO (3–15 °C, semanas) → ↓ ABA (CYP707A) + ↑ GA. Vernalização é da floração, não confundir.</text>
+  <text x="45" y="380" class="t">• Fotoblastismo: positivo (germina com luz — via fitocromo Pfr) × negativo (germina no escuro). Depende de tamanho e ambiente da semente.</text>
+</svg>

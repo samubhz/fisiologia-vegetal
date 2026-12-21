@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A1 — Fórmulas, constantes e conversões | Fisiologia Vegetal</title>
+<meta name="description" content="Fórmulas, constantes e conversões">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.apo'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <svg class="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 12-9 0 8-4 13-9 13Z"/><path d="M4 20c2-4 5-7 9-9"/></svg>
+      Fisiologia Vegetal
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <a href="../index.html#modulos">Módulos</a>
+      <a href="../apostila.html">Apostila</a>
+      <a href="../livros.html">Livros</a>
+      <a href="../glossario.html">Glossário</a>
+      <button class="theme-toggle" type="button" aria-label="Alternar tema claro/escuro">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5 3.6 3.6M20.4 20.4 19 19M19 5l1.4-1.4M3.6 20.4 5 19"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="module-hero apo-hero">
+    <div class="wrap">
+      <p class="kicker">Apostila · Apêndices · A1</p>
+      <h1>Fórmulas, constantes e conversões</h1>
+      <p class="lead">Apêndices</p>
+    </div>
+  </section>
+  <div class="wrap prose apo">
+    <nav class="apo-toc" aria-label="Seções deste capítulo"><a href="#1-relacoes-hidricas-modulos-3-e-4">1. Relações hídricas (Módulos 3 e 4)</a><a href="#2-membranas-e-transporte-de-solutos-modulo-6">2. Membranas e transporte de solutos (Módulo 6)</a><a href="#3-fotossintese-modulos-7-9">3. Fotossíntese (Módulos 7–9)</a><a href="#4-crescimento-e-desenvolvimento-modulo-25">4. Crescimento e desenvolvimento (Módulo 25)</a><a href="#5-constantes-e-valores-de-referencia">5. Constantes e valores de referência</a><a href="#6-conversoes-uteis">6. Conversões úteis</a><a href="#7-ordens-e-sequencias-para-decorar">7. Ordens e sequências para decorar</a></nav>
+
+<p><em>Tudo o que você precisa ter na ponta da caneta para resolver as questões de cálculo da apostila e da prova. As fórmulas remetem ao módulo onde são explicadas.</em></p>
+<h2 id="1-relacoes-hidricas-modulos-3-e-4">1. Relações hídricas (Módulos 3 e 4)</h2>
+<h3>Potencial hídrico</h3>
+<div class="apo-math">$$\Psi_w = \Psi_s + \Psi_p + \Psi_g + \Psi_m$$</div>
+<ul><li><strong>Ψw</strong> = potencial hídrico (MPa) — água pura, livre, 25 °C, 1 atm → <strong>Ψw = 0</strong></li><li><strong>Ψs</strong> = potencial de soluto (osmótico), <strong>sempre ≤ 0</strong></li><li><strong>Ψp</strong> = potencial de pressão (turgor): <strong>+</strong> na célula viva, <strong>−</strong> no xilema em transpiração</li><li><strong>Ψg</strong> = potencial gravitacional: <strong>+0,01 MPa por metro</strong> de altura (só relevante acima de ~5 m)</li><li><strong>Ψm</strong> = potencial mátrico (adesão a paredes/coloides), ≤ 0 (relevante em solo seco e sementes)</li></ul>
+<p>Forma simplificada para <strong>célula isolada</strong>: <strong>Ψw = Ψs + Ψp</strong></p>
+<h3>Potencial de soluto (van 't Hoff)</h3>
+<div class="apo-math">$$\Psi_s = -R\,T\,C_s\qquad(\text{ou } \Psi_s = -i\,R\,T\,C)$$</div>
+<ul><li><strong>R</strong> = 0,00831 L·MPa·mol⁻¹·K⁻¹ (= 8,31 J·mol⁻¹·K⁻¹)</li><li><strong>T</strong> em <strong>kelvin</strong> = °C + 273,15</li><li><strong>Cs</strong> = concentração <strong>total de partículas</strong> osmoticamente ativas (mol/L = <strong>osmol/L</strong>)</li><li><strong>i</strong> = fator de van 't Hoff (nº de partículas por fórmula: sacarose = 1; NaCl ≈ 1,8–2; KCl ≈ 2; CaCl₂ ≈ 3)</li></ul>
+<blockquote>Regra prática a 25 °C (298 K): <strong>Ψs ≈ −2,48 × Cs</strong> (MPa), com Cs em osmol/L.<br>Exemplo: 0,1 M NaCl → Cs ≈ 0,2 osmol/L → Ψs ≈ −0,50 MPa.</blockquote>
+<h3>No equilíbrio célula ↔ solução</h3>
+<div class="apo-math">$$\Psi_{w(\text{célula})} = \Psi_{w(\text{solução})}\qquad\Rightarrow\qquad \Psi_p = \Psi_{w(\text{solução})} - \Psi_{s(\text{célula})}$$</div>
+<h3>Fluxo de água (analogia de Ohm — SPAC)</h3>
+<div class="apo-math">$$\text{Fluxo} = \frac{\Delta\Psi_w}{\sum R} = \frac{\Psi_{w(\text{solo})} - \Psi_{w(\text{folha})}}{R_{\text{raiz}} + R_{\text{xilema}} + R_{\text{folha}}}$$</div>
+<p>Resistências <strong>em série</strong> somam-se; <strong>em paralelo</strong> somam-se pelos inversos (1/R_total = Σ 1/Rᵢ).</p>
+<h3>Transpiração (lei de difusão)</h3>
+<div class="apo-math">$$E = g_s \cdot (C_{wv,\text{folha}} - C_{wv,\text{ar}}) \approx g_s \cdot \text{DPV}$$</div>
+<ul><li><strong>E</strong> = taxa de transpiração (mol H₂O m⁻² s⁻¹)</li><li><strong>gs</strong> = condutância estomática (mol m⁻² s⁻¹)</li><li><strong>DPV</strong> = déficit de pressão de vapor (folha − ar); cresce ~exponencialmente com a temperatura</li></ul>
+<p>Assimilação de CO₂: <span class="apo-imath">$A = g_s \cdot (C_{ar} - C_i)/1{,}6$</span>  — o <strong>1,6</strong> = razão de difusividade H₂O/CO₂</p>
+<h3>Eficiência do uso da água</h3>
+<ul><li><strong>EUA intrínseca (WUEi)</strong> = <strong>A / gs</strong></li><li><strong>Razão de transpiração</strong> = g de H₂O transpirada / g de matéria seca produzida (C3 ≈ 400–500; C4 ≈ 250–350; CAM ≈ 50–100)</li></ul>
+<h3>Crescimento da célula (equação de Lockhart — Módulo 14)</h3>
+<div class="apo-math">$$\text{taxa de crescimento} = m \cdot (\Psi_p - Y)$$</div>
+<ul><li><strong>m</strong> = extensibilidade da parede (↑ com expansinas/crescimento ácido)</li><li><strong>Y</strong> = limiar de cedência (<em>yield threshold</em>); só cresce se <strong>Ψp &gt; Y</strong></li></ul>
+<h2 id="2-membranas-e-transporte-de-solutos-modulo-6">2. Membranas e transporte de solutos (Módulo 6)</h2>
+<h3>Equação de Nernst (potencial de equilíbrio de um íon, a 25 °C)</h3>
+<div class="apo-math">$$E_{ion} = \frac{-59}{z}\,\log_{10}\frac{[ion]_{\text{dentro}}}{[ion]_{\text{fora}}}\quad(\text{mV})$$</div>
+<ul><li><strong>z</strong> = carga do íon (com sinal): K⁺ → +1; Ca²⁺ → +2; Cl⁻ → −1; NO₃⁻ → −1</li><li>Forma geral: <span class="apo-imath">$E_{ion} = \dfrac{RT}{zF}\ln\dfrac{[ion]_o}{[ion]_i}$</span>;  RT/F ≈ 25,7 mV a 25 °C;  ×2,303 → <strong>59 mV/década</strong></li></ul>
+<p><strong>Decisão passivo × ativo:</strong> meça o potencial de membrana <strong>Vm</strong> (tipicamente <strong>−120 a −180 mV</strong>, interior negativo).</p>
+<ul><li><strong>Vm = E_ion</strong> → íon em <strong>equilíbrio</strong> (distribuição passiva)</li><li><strong>Vm ≠ E_ion</strong> → há <strong>transporte ativo</strong> (o íon está longe do equilíbrio)</li><li>Para <strong>cátion</strong>: se <strong>Vm mais negativo que E_ion</strong> → ainda há força de <strong>entrada passiva</strong></li><li>Para <strong>ânion</strong>: acúmulo interno quase sempre é <strong>ativo</strong> (o interior negativo o repele)</li></ul>
+<h3>Força próton-motriz (PMF)</h3>
+<div class="apo-math">$$\Delta p = \Delta\Psi - 59\,\Delta\text{pH}\quad(\text{mV, a 25 °C})$$</div>
+<ul><li><strong>ΔΨ</strong> = componente elétrico (Vm)</li><li><strong>ΔpH</strong> = pH(dentro) − pH(fora); a H⁺-ATPase gera apoplasto ácido (~5,5) e citosol ~7,2</li></ul>
+<h2 id="3-fotossintese-modulos-7-9">3. Fotossíntese (Módulos 7–9)</h2>
+<h3>Equação global</h3>
+<div class="apo-math">$$6\,CO_2 + 12\,H_2O \xrightarrow{\text{luz}} C_6H_{12}O_6 + 6\,O_2 + 6\,H_2O$$</div>
+<p>(O <strong>O₂ vem da água</strong>; simplificada: CO₂ + H₂O → (CH₂O) + O₂)</p>
+<h3>Contas de fótons (reações luminosas)</h3>
+<div class="tbl-wrap"><table><thead><tr><th>Para…</th><th>Fótons</th></tr></thead><tbody><tr><td>1 elétron (água → NADP⁺)</td><td>2 (um por fotossistema)</td></tr><tr><td>1 NADPH (2 e⁻)</td><td>4</td></tr><tr><td>1 O₂ liberado (4 e⁻)</td><td>8</td></tr><tr><td>1 CO₂ fixado (requerimento quântico real)</td><td>~9–10</td></tr></tbody></table></div>
+<p>Razão do fluxo linear ≈ <strong>3 ATP : 2 NADPH</strong> (o fluxo cíclico ajusta o déficit de ATP).</p>
+<h3>Ciclo de Calvin — balanço</h3>
+<div class="tbl-wrap"><table><thead><tr><th>Por…</th><th>RuBP</th><th>CO₂</th><th>ATP</th><th>NADPH</th><th>Triose-P líquida</th></tr></thead><tbody><tr><td>1 volta</td><td>1</td><td>1</td><td>3</td><td>2</td><td>—</td></tr><tr><td><strong>3 voltas</strong></td><td>3</td><td>3</td><td><strong>9</strong></td><td><strong>6</strong></td><td><strong>1 G3P</strong></td></tr><tr><td><strong>6 voltas</strong></td><td>6</td><td>6</td><td><strong>18</strong></td><td><strong>12</strong></td><td>2 G3P → <strong>1 hexose</strong></td></tr></tbody></table></div>
+<p><strong>Por CO₂: 3 ATP + 2 NADPH.</strong>  Fases: carboxilação → redução (gasta ATP e NADPH) → regeneração (gasta ATP).</p>
+<h3>Quociente respiratório (Módulo 12)</h3>
+<div class="apo-math">$$QR = \frac{CO_2\ \text{liberado}}{O_2\ \text{consumido}}$$</div>
+<ul><li>carboidrato → <strong>1,0</strong> · lipídeo → <strong>~0,7</strong> · proteína → ~0,8–0,9 · ácidos orgânicos → <strong>&gt;1</strong> · fermentação → <strong>≫1</strong></li></ul>
+<h3>Respiração — rendimento aproximado (planta)</h3>
+<p>Glicose + 6 O₂ → 6 CO₂ + 6 H₂O + <strong>~30 ATP</strong> (2 glicólise + 2 Krebs + ~26 fosforilação oxidativa) Fermentação: <strong>2 ATP</strong> por glicose.</p>
+<h3>Fixação biológica de N₂ (Módulo 13)</h3>
+<div class="apo-math">$$N_2 + 8\,H^+ + 8\,e^- + 16\,ATP \rightarrow 2\,NH_3 + H_2$$</div>
+<h3>Assimilação de N (Módulo 13)</h3>
+<ul><li>NO₃⁻ → NO₂⁻ : <strong>nitrato-redutase (NR)</strong>, <strong>citosol</strong>, NAD(P)H, cofator <strong>Mo</strong></li><li>NO₂⁻ → NH₄⁺ : <strong>nitrito-redutase (NiR)</strong>, <strong>plastídio</strong>, <strong>ferredoxina</strong> (6 e⁻)</li><li>NH₄⁺ → aminoácido: ciclo <strong>GS–GOGAT</strong> (GS gasta ATP; GOGAT usa Fd/NADH)</li><li>Custo de reduzir 1 NO₃⁻ + reassimilar ≈ <strong>12–15 ATP-equivalentes</strong></li></ul>
+<h2 id="4-crescimento-e-desenvolvimento-modulo-25">4. Crescimento e desenvolvimento (Módulo 25)</h2>
+<h3>Taxa de crescimento absoluta (AGR)</h3>
+<div class="apo-math">$$AGR = \frac{W_2 - W_1}{t_2 - t_1}$$</div>
+<h3>Taxa de crescimento relativa (RGR)</h3>
+<div class="apo-math">$$RGR = \frac{\ln W_2 - \ln W_1}{t_2 - t_1}\quad[\text{g}\,\text{g}^{-1}\,\text{tempo}^{-1}]$$</div>
+<div class="apo-math">$$RGR = NAR \times LAR$$</div>
+<ul><li><strong>NAR</strong> (taxa de assimilação líquida) = ganho de massa por <strong>área foliar</strong> por tempo</li><li><strong>LAR</strong> (razão de área foliar) = área foliar / massa total da planta</li><li><strong>Q₁₀</strong> da respiração ≈ <strong>2</strong> (a taxa dobra a cada +10 °C, dentro da faixa fisiológica)</li></ul>
+<h2 id="5-constantes-e-valores-de-referencia">5. Constantes e valores de referência</h2>
+<div class="tbl-wrap"><table><thead><tr><th>Grandeza</th><th>Valor</th></tr></thead><tbody><tr><td>Constante dos gases R</td><td>0,00831 L·MPa·mol⁻¹·K⁻¹ = 8,314 J·mol⁻¹·K⁻¹</td></tr><tr><td>Constante de Faraday F</td><td>96 485 C·mol⁻¹</td></tr><tr><td>RT/F a 25 °C</td><td>25,7 mV</td></tr><tr><td>Fator de Nernst a 25 °C</td><td>59 mV por década (59,2)</td></tr><tr><td>Ψw da água pura livre</td><td>0 MPa</td></tr><tr><td>Ψw do ar a 50% UR, 25 °C</td><td>≈ −95 MPa</td></tr><tr><td>Ψw do ar a 95% UR, 25 °C</td><td>≈ −7 MPa</td></tr><tr><td>Ψw do solo em capacidade de campo</td><td>≈ −0,01 a −0,03 MPa</td></tr><tr><td>Ψw do solo no ponto de murcha permanente</td><td>≈ <strong>−1,5 MPa</strong></td></tr><tr><td>[CO₂] atmosférico atual</td><td>≈ 420 ppm (≈ 0,042%)</td></tr><tr><td>[O₂] atmosférico</td><td>≈ 21%</td></tr><tr><td>Ponto de compensação de CO₂ (Γ): C3 / C4</td><td>≈ 40–50 ppm / ≈ 0–5 ppm</td></tr><tr><td>Saturação lumínica: C3 / C4</td><td>≈ 600–800 / não satura (~2000) µmol fótons m⁻² s⁻¹</td></tr><tr><td>Potencial de membrana típico (citosol)</td><td>−120 a −180 mV (interior negativo)</td></tr><tr><td>pH do citosol / apoplasto / vacúolo / lúmen do tilacoide</td><td>~7,2 / ~5,5 / ~5–5,5 / ~5 (na luz)</td></tr><tr><td>pH da seiva do xilema / do floema</td><td>~5,5 / ~8</td></tr><tr><td>[Ca²⁺] citosólico de repouso</td><td>≈ 100 nM (10⁴× menor que nos estoques)</td></tr><tr><td>[K⁺] citosólico</td><td>≈ 100 mM</td></tr><tr><td>Velocidade de transporte: xilema / floema</td><td>1–100 m/h / 0,5–1,5 m/h</td></tr><tr><td>ATP por glicose (respiração vegetal)</td><td>≈ 30</td></tr><tr><td>ATP + NADPH por CO₂ (ciclo de Calvin)</td><td>3 + 2</td></tr><tr><td>Composição da parede primária (base seca)</td><td>~30% celulose, ~30% hemicelulose, ~35% pectina, ~5% proteína</td></tr><tr><td>Ploidia: endosperma / perisperma</td><td>3n / 2n</td></tr><tr><td>Ângulo de ouro da filotaxia espiral</td><td>≈ 137,5°</td></tr><tr><td>Q₁₀ da respiração</td><td>≈ 2</td></tr></tbody></table></div>
+<h2 id="6-conversoes-uteis">6. Conversões úteis</h2>
+<div class="tbl-wrap"><table><thead><tr><th>De</th><th>Para</th><th>Multiplicar por</th></tr></thead><tbody><tr><td>MPa</td><td>atm</td><td>9,87</td></tr><tr><td>MPa</td><td>bar</td><td>10</td></tr><tr><td>MPa</td><td>kPa</td><td>1000</td></tr><tr><td>bar</td><td>MPa</td><td>0,1</td></tr><tr><td>°C</td><td>K</td><td>somar 273,15</td></tr><tr><td>1 mm de chuva em 1 hectare</td><td>litros (kg) de água</td><td>10 000</td></tr><tr><td>µmol fótons m⁻² s⁻¹ (PAR)</td><td>≈ W m⁻² (luz solar)</td><td>÷ 4,6 (aprox.)</td></tr><tr><td>ppm de CO₂</td><td>µmol mol⁻¹</td><td>1 (equivalentes)</td></tr><tr><td>1 mol de fótons</td><td>einstein</td><td>1</td></tr></tbody></table></div>
+<h2 id="7-ordens-e-sequencias-para-decorar">7. Ordens e sequências para decorar</h2>
+<ul><li><strong>Esquema Z (elétron da água ao NADPH):</strong> H₂O → <strong>FSII (P680)</strong> → feofitina → <strong>plastoquinona</strong> → <strong>citocromo b6f</strong> → <strong>plastocianina</strong> → <strong>FSI (P700)</strong> → filoquinona → Fe-S → <strong>ferredoxina</strong> → <strong>FNR</strong> → <strong>NADPH</strong></li><li><strong>Ciclo de Calvin:</strong> carboxilação (Rubisco: RuBP + CO₂ → 2 × 3-PGA) → redução (3-PGA → G3P; gasta ATP e NADPH) → regeneração (5 G3P → 3 RuBP; gasta ATP)</li><li><strong>Respiração:</strong> glicólise (citosol) → descarboxilação do piruvato → ciclo de Krebs (matriz) → cadeia respiratória + fosforilação oxidativa (membrana interna)</li><li><strong>Via de Yang (etileno):</strong> metionina → SAM → <strong>ACC</strong> (ACC-sintase, limitante) → <strong>etileno</strong> (ACC-oxidase, precisa de O₂)</li><li><strong>Assimilação de S:</strong> SO₄²⁻ → <strong>APS</strong> (ATP-sulfurilase) → sulfito (APS-redutase, glutationa) → sulfeto (sulfito-redutase, ferredoxina) → <strong>cisteína</strong></li><li><strong>Sinalização do ABA:</strong> ABA → <strong>PYR/PYL</strong> ⟝ <strong>PP2C</strong> → <strong>SnRK2</strong> ativa → SLAC1 (fecha estômato) + ABF (genes)</li><li><strong>Sinalização do etileno:</strong> sem etileno: receptor → CTR1 → inibe EIN2 → EIN3 degradado. Com etileno: receptor OFF → EIN2 clivado → <strong>EIN3 acumula</strong> → genes ERF</li><li><strong>Via da luz (floração):</strong> relógio + luz → <strong>CO</strong> estável → ativa <strong>FT</strong> → FT no floema → ápice: <strong>FT + FD</strong> → <strong>AP1 / SOC1 / LFY</strong> → floração</li><li><strong>Modelo ABC:</strong> A → sépala; <strong>A+B</strong> → pétala; <strong>B+C</strong> → estame; <strong>C</strong> → carpelo; <strong>E (SEP)</strong> em todos</li><li><strong>Imunidade:</strong> <strong>PTI</strong> (PRR × PAMP) → efetores suprimem PTI → <strong>ETI</strong> (NLR × efetor) → HR</li><li><strong>Via SOS (sal):</strong> <strong>SOS3</strong> (sensor Ca²⁺) → <strong>SOS2</strong> (quinase) → <strong>SOS1</strong> (antiporte Na⁺/H⁺, exclui Na⁺)</li><li><strong>Aclimatação ao frio:</strong> <strong>ICE1</strong> → <strong>CBF/DREB1</strong> → genes <strong>COR/LEA</strong></li></ul>
+<div class="pager"><a class="prev" href="31-estresse-abiotico.html"><span>Anterior</span><strong>Módulo 31 — Estresse abiótico: seca, salinidade, calor, frio, luz e alagamento</strong></a><a class="next" href="A2-glossario.html"><span>Próximo</span><strong>A2 — Glossário</strong></a></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="refs">
+      <b>Sobre a apostila</b>
+      Guia Prático de Fisiologia Vegetal — material de estudo original, com texto, figuras e exercícios próprios, organizado segundo o currículo clássico da disciplina.
+    </div>
+    <div><a href="../index.html">Início</a> · <a href="../apostila.html">Sumário da apostila</a> · <a href="../glossario.html">Glossário</a></div>
+  </div>
+</footer>
+
+<script src="../js/livros-data.js"></script>
+<script src="../js/gamify.js"></script>
+<script src="../js/main.js"></script>
+<script>document.querySelectorAll(".apo-flash .fa").forEach(function(b){b.addEventListener("click",function(){var on=b.classList.toggle("on");b.setAttribute("aria-expanded",on?"true":"false");});});</script>
+</body>
+</html>

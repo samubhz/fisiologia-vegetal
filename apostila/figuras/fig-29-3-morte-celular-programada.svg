@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Morte celular programada (PCD) nas plantas</text>
+
+  <rect x="20" y="34" width="340" height="200" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="190" y="52" text-anchor="middle" class="tb" fill="#2f6fb0">PCD do DESENVOLVIMENTO (normal, útil)</text>
+  <text x="33" y="72" class="t">• elementos traqueais do XILEMA: a célula se autodigere</text>
+  <text x="33" y="88" class="t">  (autólise pelo vacúolo) → tubo oco funcional (Mód. 1/4)</text>
+  <text x="33" y="104" class="t">• AERÊNQUIMA lisígeno (raiz alagada; etileno — Mód. 12)</text>
+  <text x="33" y="120" class="t">• TAPETE da antera nutre e depois morre p/ liberar o pólen</text>
+  <text x="33" y="136" class="t">• células da COIFA (border cells) e do suspensor</text>
+  <text x="33" y="152" class="t">• camada de ALEURONA morre após liberar as enzimas (Mód.18)</text>
+  <text x="33" y="168" class="t">• formação de folha recortada/perfurada (Monstera), sexo</text>
+  <text x="33" y="184" class="t">  da flor (aborto de órgão do sexo oposto no milho)</text>
+  <text x="33" y="204" class="t">• morte de pétalas/órgãos florais após a polinização</text>
+  <text x="33" y="222" class="t">• senescência foliar termina em PCD das células</text>
+
+  <rect x="20" y="244" width="340" height="130" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+  <text x="190" y="262" text-anchor="middle" class="tb" fill="#c0392b">PCD de DEFESA — resposta de hipersensibilidade (HR)</text>
+  <text x="33" y="282" class="t">• ao reconhecer um patógeno (efetor × proteína R — Mód. 30),</text>
+  <text x="33" y="298" class="t">  a célula infectada e as vizinhas SE MATAM rapidamente</text>
+  <text x="33" y="314" class="t">• cria uma "zona morta" que ISOLA o patógeno (sobretudo</text>
+  <text x="33" y="330" class="t">  biotróficos, que precisam de célula viva)</text>
+  <text x="33" y="348" class="t">• envolve ROS (explosão oxidativa), NO, Ca²⁺, SA</text>
+  <text x="33" y="366" class="t">• deixa a lesão necrótica visível (pinta a folha)</text>
+
+  <rect x="380" y="34" width="320" height="340" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="540" y="54" text-anchor="middle" class="tb">Como a PCD vegetal difere da apoptose animal</text>
+  <text x="393" y="76" class="t">• a PAREDE impede o "empacotamento em corpos apoptóticos"</text>
+  <text x="393" y="92" class="t">  e a fagocitose por vizinhas → restos ficam ou são autolisados</text>
+  <text x="393" y="112" class="t">• o VACÚOLO é protagonista: incha, rompe e libera hidrolases</text>
+  <text x="393" y="128" class="t">  que digerem o citoplasma ("morte vacuolar")</text>
+  <text x="393" y="148" class="t">• plantas NÃO têm as caspases clássicas; têm METACASPASES</text>
+  <text x="393" y="164" class="t">  e proteases tipo VPE (enzima processadora de vacúolo,</text>
+  <text x="393" y="180" class="t">  "caspase-like") e proteassomo</text>
+  <text x="393" y="200" class="t">• mitocôndria e cloroplasto liberam sinais (citocromo c, ROS)</text>
+  <text x="393" y="220" class="t">• há marcas comuns: fragmentação de DNA (escada), condensação</text>
+  <text x="393" y="236" class="t">  de cromatina, dependência de energia e de transcrição</text>
+  <text x="393" y="262" class="tb">Ideia central</text>
+  <text x="393" y="280" class="t">PCD é uma FERRAMENTA de desenvolvimento e de defesa:</text>
+  <text x="393" y="296" class="t">"matar a célula certa, na hora certa, do jeito certo".</text>
+  <text x="393" y="316" class="t">Senescência, abscisão e HR são formas reguladas de morte</text>
+  <text x="393" y="332" class="t">a serviço do organismo inteiro (ou da população/prole).</text>
+</svg>

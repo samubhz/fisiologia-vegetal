@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18">O solo, a rizosfera e como o nutriente chega à raiz</text>
+
+  <!-- soil particle with CEC -->
+  <circle cx="150" cy="150" r="70" fill="#d9c9a3" stroke="#8a6d3b" stroke-width="2"/>
+  <text x="150" y="150" text-anchor="middle" class="tb">argila /</text>
+  <text x="150" y="167" text-anchor="middle" class="tb">húmus (−)</text>
+  <g fill="#2f6fb0" font-size="11" font-weight="bold">
+    <text x="205" y="120">K⁺</text><text x="212" y="150">Ca²⁺</text><text x="205" y="180">Mg²⁺</text>
+    <text x="80" y="95">NH₄⁺</text>
+  </g>
+  <text x="150" y="245" text-anchor="middle" class="t">CTC: cátions retidos por atração eletrostática</text>
+  <text x="150" y="262" text-anchor="middle" class="t">(trocáveis) — reservatório; ânions (NO₃⁻) ficam</text>
+  <text x="150" y="279" text-anchor="middle" class="t">livres na solução e lixiviam fácil</text>
+
+  <!-- root -->
+  <rect x="430" y="60" width="60" height="330" rx="10" fill="#eafaef" stroke="#2f7d3b" stroke-width="3"/>
+  <text x="460" y="50" text-anchor="middle" class="tb">raiz</text>
+  <!-- root hairs -->
+  <g stroke="#2f7d3b" stroke-width="2">
+    <line x1="430" y1="90" x2="395" y2="80"/><line x1="430" y1="130" x2="390" y2="128"/>
+    <line x1="430" y1="170" x2="395" y2="178"/><line x1="430" y1="210" x2="390" y2="205"/>
+  </g>
+  <text x="360" y="235" text-anchor="middle" class="t">pelos radiculares ampliam a superfície</text>
+
+  <!-- mycorrhiza -->
+  <g stroke="#7b4ea3" stroke-width="2">
+    <path d="M490 260 q40 -10 70 10 q30 20 60 5" fill="none"/>
+    <path d="M490 300 q50 15 90 -5 q30 -15 55 5" fill="none"/>
+  </g>
+  <text x="600" y="255" text-anchor="middle" class="t" fill="#7b4ea3">micorriza</text>
+  <text x="600" y="271" text-anchor="middle" class="t" fill="#7b4ea3">(hifas exploram</text>
+  <text x="600" y="287" text-anchor="middle" class="t" fill="#7b4ea3">o solo; ajudam</text>
+  <text x="600" y="303" text-anchor="middle" class="t" fill="#7b4ea3">sobretudo com P)</text>
+
+  <!-- three delivery mechanisms -->
+  <rect x="30" y="310" width="360" height="110" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="210" y="330" text-anchor="middle" class="tb">Como o íon alcança a superfície da raiz</text>
+  <text x="45" y="352" class="t">① <tspan font-weight="bold">Interceptação radicular</tspan> — a raiz cresce e encontra o íon</text>
+  <text x="45" y="372" class="t">② <tspan font-weight="bold">Fluxo de massa</tspan> — íon carregado pela água da transpiração (NO₃⁻, Ca²⁺, Mg²⁺, S)</text>
+  <text x="45" y="392" class="t">③ <tspan font-weight="bold">Difusão</tspan> — íon desce gradiente até a raiz que o consumiu (P, K⁺)</text>
+  <text x="45" y="410" class="t">Raiz acidifica a rizosfera (H⁺-ATPase) e exsuda quelantes → mobiliza P e Fe</text>
+</svg>

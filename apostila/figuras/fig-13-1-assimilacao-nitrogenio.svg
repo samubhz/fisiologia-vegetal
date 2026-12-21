@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 440" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18">Da raiz ao aminoácido: como a planta assimila o nitrogênio</text>
+
+  <!-- NO3- uptake -->
+  <rect x="20" y="50" width="150" height="60" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="95" y="72" text-anchor="middle" class="tb" fill="#2f6fb0">NO₃⁻ do solo</text>
+  <text x="95" y="92" text-anchor="middle" class="t">entra por simporte NO₃⁻/2H⁺</text>
+
+  <line x1="170" y1="80" x2="215" y2="80" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- nitrate reductase cytosol -->
+  <rect x="215" y="45" width="220" height="70" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="325" y="66" text-anchor="middle" class="tb">CITOSOL</text>
+  <text x="325" y="84" text-anchor="middle" class="t">NO₃⁻ →[nitrato-redutase, NR]→ NO₂⁻</text>
+  <text x="325" y="100" text-anchor="middle" class="t">usa NAD(P)H · cofator Mo · passo LIMITANTE e regulado</text>
+
+  <line x1="325" y1="115" x2="325" y2="150" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- nitrite reductase plastid -->
+  <rect x="200" y="150" width="250" height="70" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="325" y="171" text-anchor="middle" class="tb" fill="#e08a2e">PLASTÍDIO / CLOROPLASTO</text>
+  <text x="325" y="189" text-anchor="middle" class="t">NO₂⁻ →[nitrito-redutase, NiR]→ NH₄⁺</text>
+  <text x="325" y="205" text-anchor="middle" class="t">usa ferredoxina reduzida (6 e⁻) · NO₂⁻ é tóxico, não acumula</text>
+
+  <line x1="325" y1="220" x2="325" y2="255" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- GS-GOGAT -->
+  <rect x="180" y="255" width="380" height="95" rx="8" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+  <text x="370" y="276" text-anchor="middle" class="tb" fill="#7b4ea3">CICLO GS–GOGAT (plastídio; também citosol)</text>
+  <text x="370" y="296" text-anchor="middle" class="t">GS: glutamato + NH₄⁺ + ATP → glutamina</text>
+  <text x="370" y="313" text-anchor="middle" class="t">GOGAT: glutamina + α-cetoglutarato + (Fd/NADH) → 2 glutamato</text>
+  <text x="370" y="332" text-anchor="middle" class="t">saldo: 1 glutamato novo por NH₄⁺ · daí transaminases fazem os demais aminoácidos</text>
+
+  <!-- NH4+ direct -->
+  <rect x="470" y="50" width="150" height="80" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="545" y="70" text-anchor="middle" class="tb" fill="#2f6fb0">NH₄⁺ do solo</text>
+  <text x="545" y="88" text-anchor="middle" class="t">assimilado direto (poupa energia)</text>
+  <text x="545" y="104" text-anchor="middle" class="t">mas tóxico se acumula → acidifica</text>
+  <text x="545" y="120" text-anchor="middle" class="t">a rizosfera; assimilado já na raiz</text>
+  <path d="M545 130 q-60 90 -120 120" stroke="#5b6470" stroke-width="2" fill="none" marker-end="url(#a)"/>
+
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+
+  <rect x="30" y="365" width="680" height="65" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="370" y="386" text-anchor="middle" class="t">Custo alto: reduzir 1 NO₃⁻ a NH₄⁺ ≈ 8 e⁻ + reassimilação ≈ 12 ATP-equivalentes. Por isso a NR é finamente regulada</text>
+  <text x="370" y="404" text-anchor="middle" class="t">(luz, açúcar e NO₃⁻ ativam; fosforilação + proteína 14-3-3 inativam no escuro). Assimilação na folha usa "energia de sobra" da fotossíntese.</text>
+  <text x="370" y="422" text-anchor="middle" class="t">O NH₄⁺ da FOTORRESPIRAÇÃO (Módulo 9) também é reciclado por este mesmo ciclo GS–GOGAT.</text>
+</svg>

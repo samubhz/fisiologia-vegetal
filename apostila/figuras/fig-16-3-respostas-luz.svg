@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">Estiolada (escuro) × desestiolada (luz), e as classes de resposta</text>
+
+  <!-- etiolated seedling -->
+  <rect x="30" y="45" width="200" height="230" rx="8" fill="#3a3a3a" stroke="#5b6470" stroke-width="2"/>
+  <text x="130" y="66" text-anchor="middle" class="tb" fill="#fff">NO ESCURO (estiolada)</text>
+  <line x1="130" y1="250" x2="130" y2="110" stroke="#e6d18a" stroke-width="5"/>
+  <path d="M130 110 q-15 -12 -28 -6" stroke="#e6d18a" stroke-width="5" fill="none"/>
+  <circle cx="99" cy="100" r="7" fill="#d8c070"/>
+  <text x="130" y="270" text-anchor="middle" class="t" fill="#fff" font-size="10">hipocótilo longo · gancho apical</text>
+  <text x="130" y="285" text-anchor="middle" class="t" fill="#fff" font-size="10">fechado · amarela (sem clorofila)</text>
+
+  <!-- de-etiolated -->
+  <rect x="250" y="45" width="200" height="230" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="350" y="66" text-anchor="middle" class="tb" fill="#2f7d3b">NA LUZ (desestiolada)</text>
+  <line x1="350" y1="250" x2="350" y2="180" stroke="#2f7d3b" stroke-width="5"/>
+  <ellipse cx="330" cy="172" rx="26" ry="12" fill="#bfe3c9" stroke="#2f7d3b"/>
+  <ellipse cx="372" cy="176" rx="26" ry="12" fill="#bfe3c9" stroke="#2f7d3b"/>
+  <text x="350" y="270" text-anchor="middle" class="t" font-size="10">hipocótilo curto · gancho aberto</text>
+  <text x="350" y="285" text-anchor="middle" class="t" font-size="10">folhas expandidas · verde (cloroplastos)</text>
+
+  <rect x="470" y="45" width="240" height="230" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="590" y="66" text-anchor="middle" class="tb">Classes por fluência (fitocromo)</text>
+  <text x="485" y="88" class="t"><tspan font-weight="bold">VLFR</tspan> (muito baixa fluência):</text>
+  <text x="485" y="103" class="t">pouquíssima luz basta; irreversível por FR</text>
+  <text x="485" y="123" class="t"><tspan font-weight="bold">LFR</tspan> (baixa fluência):</text>
+  <text x="485" y="138" class="t">clássica R/FR reversível (germinação da alface)</text>
+  <text x="485" y="158" class="t"><tspan font-weight="bold">HIR</tspan> (alta irradiância):</text>
+  <text x="485" y="173" class="t">exige luz prolongada e intensa; não reversível</text>
+  <text x="485" y="188" class="t">(antocianinas, desestiolamento sob phyA)</text>
+  <text x="485" y="212" class="t" font-weight="bold">Respostas mediadas por luz:</text>
+  <text x="485" y="228" class="t">germinação · desestiolamento · fototropismo</text>
+  <text x="485" y="243" class="t">fuga da sombra · movimento de cloroplasto</text>
+  <text x="485" y="258" class="t">fotoperiodismo/floração · ritmo circadiano</text>
+
+  <rect x="30" y="295" width="680" height="100" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="317" text-anchor="middle" class="tb">Mecanismo comum no núcleo</text>
+  <text x="45" y="338" class="t">• No ESCURO: os fatores <tspan font-weight="bold">PIF</tspan> promovem alongamento e reprimem clorofila; <tspan font-weight="bold">COP1</tspan> degrada <tspan font-weight="bold">HY5</tspan>.</text>
+  <text x="45" y="356" class="t">• Na LUZ: fitocromo-Pfr e criptocromo vão ao núcleo, <tspan font-weight="bold">degradam os PIF</tspan> e <tspan font-weight="bold">inativam COP1</tspan> → <tspan font-weight="bold">HY5 acumula</tspan>.</text>
+  <text x="45" y="374" class="t">• HY5 (fator de transcrição bZIP) liga genes de fotossíntese, pigmentos e inibição do alongamento → fotomorfogênese.</text>
+  <text x="45" y="390" class="t">• Integração: luz conversa com auxina, GA e brassinosteroide (todos favorecem alongamento no escuro).</text>
+</svg>

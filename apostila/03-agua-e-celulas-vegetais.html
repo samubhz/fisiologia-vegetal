@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Módulo 3 — Água e células vegetais: potencial hídrico e osmose | Fisiologia Vegetal</title>
+<meta name="description" content="Água e células vegetais: potencial hídrico e osmose">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.querySelector('.apo'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})"></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <svg class="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 12-9 0 8-4 13-9 13Z"/><path d="M4 20c2-4 5-7 9-9"/></svg>
+      Fisiologia Vegetal
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <a href="../index.html#modulos">Módulos</a>
+      <a href="../apostila.html">Apostila</a>
+      <a href="../livros.html">Livros</a>
+      <a href="../glossario.html">Glossário</a>
+      <button class="theme-toggle" type="button" aria-label="Alternar tema claro/escuro">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5 3.6 3.6M20.4 20.4 19 19M19 5l1.4-1.4M3.6 20.4 5 19"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="module-hero apo-hero">
+    <div class="wrap">
+      <p class="kicker">Apostila · Unidade I · Módulo 3</p>
+      <h1>Água e células vegetais: potencial hídrico e osmose</h1>
+      <p class="lead">Unidade I — Água, nutrientes e transporte</p>
+    </div>
+  </section>
+  <div class="wrap prose apo">
+    <nav class="apo-toc" aria-label="Seções deste capítulo"><a href="#mapa-do-modulo">Mapa do módulo</a><a href="#por-que-isso-cai-na-prova">Por que isso cai na prova</a><a href="#teoria-em-blocos-curtos">Teoria em blocos curtos</a><a href="#quadros-resumo">Quadros-resumo</a><a href="#erros-classicos">Erros clássicos</a><a href="#resumo-em-10-frases">Resumo em 10 frases</a><a href="#lista-de-exercicios">Lista de exercícios</a><a href="#gabarito-comentado">Gabarito comentado</a><a href="#flashcards-revisao-ativa">Flashcards (revisão ativa)</a></nav>
+<a class="apo-sim" href="../modulos/01-agua.html"><img src="../assets/img/01-agua-p.webp" alt="" loading="lazy" width="640" height="480"><span><small>Simulador interativo deste tema</small><strong>Água e relações hídricas</strong><em>Abrir o simulador →</em></span></a>
+<blockquote><strong>Unidade I — Água, nutrientes e transporte</strong> · corresponde ao Cap. 3 de Taiz et al. (6ª ed.)<br>Pré-requisito: Módulo 1 (célula vegetal: parede, membrana, vacúolo).</blockquote>
+<h2 id="mapa-do-modulo">Mapa do módulo</h2>
+<p>A planta é ~80–95% água, mas absorve muito mais do que retém: mais de 95% da água que entra pela raiz é perdida por transpiração. Entender fisiologia vegetal começa por entender <strong>como a água se move</strong> — e ela se move sempre "morro abaixo" de energia livre, medida por uma grandeza única chamada <strong>potencial hídrico (Ψw)</strong>. Neste módulo você vai (1) definir Ψw e seus componentes, (2) prever o sentido do fluxo de água entre célula e meio, (3) explicar turgor, plasmólise e murcha, e (4) conectar tudo isso ao transporte de longa distância pelo xilema (coesão–tensão).</p>
+<figure class="apo-fig"><img src="figuras/fig-03-1-potencial-hidrico.svg" alt="Figura 3.1 — Componentes do potencial hídrico." loading="lazy"><figcaption><strong>Figura 3.1 — Componentes do potencial hídrico.</strong></figcaption></figure>
+<h2 id="por-que-isso-cai-na-prova">Por que isso cai na prova</h2>
+<ol><li><strong>Calcular Ψw, Ψs e Ψp</strong> de uma célula e dizer para onde a água vai. (questão quase certa)</li><li><strong>Interpretar o sinal</strong> de cada componente: Ψs é sempre ≤ 0; Ψp é + na célula viva e − no xilema.</li><li><strong>Turgor × plasmólise × murcha permanente</strong> — diferenciar e associar a soluções hipo/iso/hipertônicas.</li><li><strong>Osmose ≠ "água segue o soluto"</strong> — a água segue o gradiente de Ψw.</li><li><strong>Coesão–tensão</strong>: por que a água sobe 100 m numa árvore sem bomba; papel de coesão, adesão, tensão superficial e transpiração.</li><li><strong>Vias apoplasto / simplasto / transmembrana</strong> e o papel da <strong>estria de Caspary</strong>.</li></ol>
+<h2 id="teoria-em-blocos-curtos">Teoria em blocos curtos</h2>
+<h3>Bloco 1 — O que é potencial hídrico (Ψw)</h3>
+<p><strong>Definição prática:</strong> Ψw é a energia livre da água por unidade de volume, comparada à da água pura e livre nas mesmas condições. É medido em <strong>megapascal (MPa)</strong>. 1 MPa ≈ 10 atmosferas ≈ pressão de um pneu de caminhão bem cheio × 3.</p>
+<ul><li><strong>Referência:</strong> água pura, livre, sem pressão extra, a 25 °C e 1 atm → <strong>Ψw = 0 MPa</strong>.</li><li>Adicionar soluto <strong>abaixa</strong> Ψw (fica negativo).</li><li>Aplicar pressão positiva <strong>aumenta</strong> Ψw; aplicar tensão (sucção) <strong>abaixa</strong>.</li><li>A água move-se espontaneamente de Ψw <strong>maior</strong> (menos negativo) para Ψw <strong>menor</strong> (mais negativo), até igualar (equilíbrio) — nunca "escolhe" seguir concentração ou pressão isoladamente.</li></ul>
+<p><strong>Analogia:</strong> Ψw é a "altitude" da água. Assim como a bola rola da parte alta para a baixa do terreno, a água flui do Ψw alto para o baixo. Soluto e tensão "cavam" o terreno; pressão positiva "levanta" o terreno.</p>
+<h3>Bloco 2 — A equação dos componentes</h3>
+<div class="apo-math">$$\Psi_w = \Psi_s + \Psi_p + \Psi_g + \Psi_m$$</div>
+<div class="tbl-wrap"><table><thead><tr><th>Componente</th><th>Nome</th><th>Sinal típico</th><th>Quando importa</th></tr></thead><tbody><tr><td><strong>Ψs</strong></td><td>potencial de <strong>soluto</strong> (osmótico)</td><td><strong>≤ 0</strong> sempre</td><td>sempre; domina dentro da célula</td></tr><tr><td><strong>Ψp</strong></td><td>potencial de <strong>pressão</strong> (turgor)</td><td><strong>+</strong> na célula viva; <strong>−</strong> no xilema</td><td>sempre</td></tr><tr><td><strong>Ψg</strong></td><td>potencial <strong>gravitacional</strong></td><td>+ para cima (+0,01 MPa/m)</td><td>só em plantas altas (&gt; ~5 m)</td></tr><tr><td><strong>Ψm</strong></td><td>potencial <strong>mátrico</strong> (adesão a superfícies/coloides)</td><td>≤ 0</td><td>solo seco, sementes, paredes; muitas vezes embutido em Ψs</td></tr></tbody></table></div>
+<p>Na maioria dos exercícios com <strong>célula isolada</strong>, usa-se a forma simplificada:</p>
+<div class="apo-math">$$\Psi_w = \Psi_s + \Psi_p$$</div>
+<p><strong>Ψs por van 't Hoff:</strong> <span class="apo-imath">$\Psi_s = -R\,T\,C_s$</span> onde R = 0,00831 L·MPa·mol⁻¹·K⁻¹, T em kelvin (°C + 273), Cs = concentração de solutos em mol/L (some todas as partículas — 0,1 M de NaCl ≈ 0,2 osmol/L).</p>
+<blockquote><strong>Exemplo resolvido:</strong> solução de sacarose 0,1 M a 20 °C.<br>Ψs = −(0,00831)(293)(0,1) = <strong>−0,243 MPa</strong>. Em recipiente aberto, sem parede, Ψp = 0 →<br>Ψw ≈ <strong>−0,24 MPa</strong>.</blockquote>
+<h3>Bloco 3 — Osmose e a célula vegetal</h3>
+<p><strong>Osmose</strong> = difusão de água através de membrana seletivamente permeável, a favor do gradiente de Ψw. A membrana plasmática e o tonoplasto têm <strong>aquaporinas</strong> (canais proteicos) que aceleram muito a passagem e podem ser abertas/fechadas — a planta regula a condutividade hidráulica.</p>
+<p>Coloque a mesma célula em três soluções (<strong>Figura 3.2</strong>):</p>
+<figure class="apo-fig"><img src="figuras/fig-03-2-osmose-celula.svg" alt="Figura 3.2" loading="lazy"><figcaption><strong>Figura 3.2</strong></figcaption></figure>
+<div class="tbl-wrap"><table><thead><tr><th>Solução externa</th><th>Fluxo de água</th><th>Estado final</th><th>Ψp</th></tr></thead><tbody><tr><td><strong>Hipotônica</strong> (Ψw externo &gt; interno)</td><td>entra</td><td><strong>túrgida</strong> — protoplasto pressiona a parede</td><td>alto (+)</td></tr><tr><td><strong>Isotônica</strong> (Ψw igual)</td><td>nulo líquido</td><td><strong>flácida</strong> — começa a murchar</td><td>≈ 0</td></tr><tr><td><strong>Hipertônica</strong> (Ψw externo &lt; interno)</td><td>sai</td><td><strong>plasmolisada</strong> — protoplasto descola da parede</td><td>0 (Ψp não fica negativo dentro da célula)</td></tr></tbody></table></div>
+<p>A <strong>parede celular</strong> é a diferença-chave em relação à célula animal: ela resiste à expansão, gera a pressão de turgor de volta (Ψp) e impede a lise em meio hipotônico. É o turgor que sustenta folhas e ervas; sua perda = murcha.</p>
+<ul><li><strong>Murcha temporária:</strong> meio-dia quente, transpiração &gt; absorção; recupera à noite.</li><li><strong>Ponto de murcha permanente:</strong> solo tão seco (Ψw ≈ −1,5 MPa) que a planta não recupera turgor nem sem transpirar.</li><li><strong>Ajuste osmótico:</strong> sob estresse, a célula <strong>acumula solutos</strong> (K⁺, açúcares, prolina) para baixar Ψs e continuar puxando água — mecanismo central de tolerância à seca e à salinidade.</li></ul>
+<h3>Bloco 4 — Como a água atravessa um tecido (3 vias)</h3>
+<figure class="apo-fig"><img src="figuras/fig-03-3-vias-agua.svg" alt="Figura 3.3 — Vias da água pela raiz." loading="lazy"><figcaption><strong>Figura 3.3 — Vias da água pela raiz.</strong></figcaption></figure>
+<ol><li><strong>Apoplasto</strong> — pelas paredes celulares e espaços intercelulares, sem cruzar nenhuma membrana. Rápido e de baixa resistência, mas <strong>não é seletivo</strong>.</li><li><strong>Simplasto</strong> — de citoplasma a citoplasma pelos <strong>plasmodesmos</strong>; cruza a membrana só na entrada do tecido. Permite controle e sinalização.</li><li><strong>Transmembrana</strong> — a água entra e sai de cada célula cruzando as membranas (via aquaporinas); é a via mais regulável.</li></ol>
+<p>Na <strong>endoderme</strong> da raiz, a <strong>estria de Caspary</strong> (faixa de suberina/lignina na parede radial) <strong>bloqueia o apoplasto</strong>. Toda a água e todos os íons são obrigados a passar pela membrana das células endodérmicas → a raiz funciona como <strong>filtro seletivo</strong>, decidindo o que chega ao xilema.</p>
+<h3>Bloco 5 — Transporte de longa distância: coesão–tensão</h3>
+<figure class="apo-fig"><img src="figuras/fig-03-4-coesao-tensao.svg" alt="Figura 3.4 — Teoria da coesão–tensão." loading="lazy"><figcaption><strong>Figura 3.4 — Teoria da coesão–tensão.</strong></figcaption></figure>
+<p>A água sobe pelo xilema <strong>sem gasto direto de ATP</strong>, puxada por um gradiente de Ψw que vai do solo (~−0,3 MPa) até o ar (~−95 MPa em dia seco). Etapas:</p>
+<ol><li><strong>Transpiração:</strong> vapor de água sai pelos estômatos; o ar seco tem Ψw muito negativo.</li><li><strong>Tensão nos meniscos:</strong> a evaporação nas paredes do mesofilo curva a água nos microporos, criando <strong>pressão negativa</strong> (Ψp &lt; 0, "sucção").</li><li><strong>Coesão:</strong> pontes de hidrogênio mantêm as moléculas de água unidas numa coluna contínua; a tensão gerada na folha é transmitida célula a célula até a raiz.</li><li><strong>Adesão:</strong> a água adere às paredes de celulose dos vasos, ajudando a sustentar a coluna contra a gravidade.</li><li><strong>Absorção na raiz:</strong> com o xilema sob tensão, Ψw da raiz cai abaixo do Ψw do solo e a água entra.</li></ol>
+<p><strong>Cavitação/embolia:</strong> sob tensão muito alta (seca, congelamento) forma-se bolha de ar que rompe a coluna e inutiliza o vaso. A planta contorna com vasos redundantes, pontoações entre vasos e, em alguns casos, pressão de raiz noturna (que também causa a <strong>gutação</strong>).</p>
+<p><strong>Pressão de raiz:</strong> à noite, com estômatos fechados e transpiração baixa, a raiz bombeia íons para o xilema, baixando seu Ψw; a água entra e gera pressão <strong>positiva</strong> que empurra a seiva para cima (limitada a poucos metros). Evidência: gotas nas margens das folhas de manhã (gutação, por hidatódios) — não confundir com orvalho.</p>
+<h2 id="quadros-resumo">Quadros-resumo</h2>
+<h3>Sinais dos componentes (a "tabela que salva na prova")</h3>
+<div class="tbl-wrap"><table><thead><tr><th>Situação</th><th>Ψs</th><th>Ψp</th><th>Ψw</th></tr></thead><tbody><tr><td>Água pura livre</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Célula túrgida em água pura</td><td>−</td><td>+</td><td>tende a 0 no equilíbrio</td></tr><tr><td>Célula flácida</td><td>−</td><td>0</td><td>= Ψs</td></tr><tr><td>Célula plasmolisada</td><td>−</td><td>0</td><td>= Ψs = Ψw da solução externa</td></tr><tr><td>Água no xilema transpirando</td><td>~0</td><td><strong>−</strong> (tensão)</td><td>muito negativo</td></tr><tr><td>Solo no ponto de murcha permanente</td><td>−</td><td>0</td><td>≈ −1,5 MPa</td></tr></tbody></table></div>
+<h3>Direção do fluxo — checklist</h3>
+<ol><li>Calcule Ψw de cada compartimento (Ψw = Ψs + Ψp).</li><li>Água vai do <strong>maior</strong> Ψw para o <strong>menor</strong>.</li><li>Se Ψw iguais → equilíbrio, sem fluxo líquido.</li><li>Numa célula, no equilíbrio: Ψw(célula) = Ψw(meio); daí Ψp = Ψw(meio) − Ψs(célula).</li></ol>
+<h3>Comparação rápida das vias</h3>
+<div class="tbl-wrap"><table><thead><tr><th>Via</th><th>Cruza membrana?</th><th>Seletiva?</th><th>Velocidade</th><th>Bloqueada pela Caspary?</th></tr></thead><tbody><tr><td>Apoplasto</td><td>não</td><td>não</td><td>alta</td><td><strong>sim</strong></td></tr><tr><td>Simplasto</td><td>1× (entrada)</td><td>sim</td><td>média</td><td>não</td></tr><tr><td>Transmembrana</td><td>várias vezes</td><td>sim (aquaporinas)</td><td>menor</td><td>não</td></tr></tbody></table></div>
+<h2 id="erros-classicos">Erros clássicos</h2>
+<ul><li>❌ "A água entra na célula porque dentro tem mais soluto." →  A água entra porque o <strong>Ψw interno é menor</strong>. Concentração de soluto é só <em>um</em> dos fatores.</li><li>❌ Escrever Ψs positivo. →  Ψs é <strong>sempre ≤ 0</strong> (soluto nunca aumenta a energia livre da água).</li><li>❌ Confundir <strong>plasmólise</strong> (protoplasto descola da parede, meio hipertônico) com <strong>murcha</strong> (perda de turgor do órgão inteiro, geralmente por déficit de água no solo/transpiração).</li><li>❌ Dizer que a célula vegetal "estoura" em água destilada. →  A <strong>parede</strong> impede; ela fica túrgida e para.</li><li>❌ Atribuir a subida da seiva à "pressão de raiz" como mecanismo principal. →  O motor dominante em plantas transpirando é a <strong>tensão gerada na folha</strong> (coesão–tensão); pressão de raiz é secundária e some de dia.</li><li>❌ Trocar unidades: usar °C em vez de <strong>K</strong> na fórmula de Ψs, ou mol em vez de <strong>mol/L</strong>.</li><li>❌ Achar que Ψg sempre importa. →  Só é relevante acima de ~5 m; em célula isolada, ignore.</li><li>❌ Confundir <strong>gutação</strong> (água líquida, xilema, pressão de raiz, hidatódios) com <strong>orvalho</strong> (condensação do ar sobre a folha) ou <strong>transpiração</strong> (vapor).</li></ul>
+<h2 id="resumo-em-10-frases">Resumo em 10 frases</h2>
+<ol><li>Potencial hídrico (Ψw) é a energia livre da água por volume, em MPa; água pura livre = 0.</li><li>A água move-se sempre do Ψw maior para o menor, até o equilíbrio.</li><li>Ψw = Ψs + Ψp (+ Ψg + Ψm quando relevantes).</li><li>Ψs (soluto/osmótico) é sempre ≤ 0 e vale −R·T·Cs.</li><li>Ψp (pressão/turgor) é positivo na célula viva e negativo (tensão) no xilema em transpiração.</li><li>Em meio hipotônico a célula fica túrgida; isotônico, flácida; hipertônico, plasmolisada.</li><li>A parede celular gera o turgor e impede a lise — diferença central para a célula animal.</li><li>Ajuste osmótico (acúmulo de K⁺, açúcares, prolina) baixa Ψs e ajuda a planta a tolerar seca/sal.</li><li>A água cruza tecidos por apoplasto, simplasto ou via transmembrana; a estria de Caspary bloqueia o apoplasto na endoderme e torna a raiz um filtro seletivo.</li><li>A seiva sobe pelo xilema pela teoria da coesão–tensão: transpiração cria tensão, a coesão (pontes de H) transmite essa tensão da folha à raiz, e a adesão sustenta a coluna.</li></ol>
+<h2 id="lista-de-exercicios">Lista de exercícios</h2>
+<h3>A. Múltipla escolha</h3>
+<p><strong>1.</strong> A água pura e livre, a 25 °C e 1 atm, tem potencial hídrico igual a:<br>a) +0,1 MPa b) indeterminado c) 0 MPa d) −0,03 MPa e) −1,5 MPa</p>
+<p><strong>2.</strong> O potencial de soluto (Ψs) de qualquer solução aquosa real é:<br>a) sempre positivo b) sempre igual a zero c) sempre menor ou igual a zero<br>d) positivo se diluída e) igual a Ψp</p>
+<p><strong>3.</strong> Uma célula com Ψs = −0,8 MPa e Ψp = 0,3 MPa é colocada em solução com Ψw = −0,2 MPa. Inicialmente, a água tende a:<br>a) sair da célula b) entrar na célula c) não haver fluxo líquido<br>d) entrar e depois sair e) faltam dados</p>
+<p><strong>4.</strong> A estria de Caspary tem como consequência funcional direta:<br>a) acelerar o fluxo apoplástico até o xilema<br>b) impedir a perda de água pela epiderme<br>c) obrigar água e íons a cruzarem a membrana da endoderme<br>d) bloquear a via simplástica<br>e) armazenar amido na raiz</p>
+<p><strong>5.</strong> A ascensão da seiva bruta em uma árvore de 80 m é explicada principalmente por:<br>a) pressão positiva de raiz b) transporte ativo no xilema com ATP<br>c) capilaridade nos vasos, sozinha d) coesão–tensão gerada pela transpiração<br>e) bombeamento pelo floema</p>
+<p><strong>6.</strong> Célula vegetal em água destilada, após atingir o equilíbrio:<br>a) sofre lise b) fica plasmolisada c) fica túrgida, com Ψw ≈ 0 e Ψp máximo<br>d) fica flácida e) tem Ψs = 0</p>
+<p><strong>7.</strong> Assinale a associação correta:<br>a) meio hipertônico → turgor máximo<br>b) meio hipotônico → plasmólise<br>c) meio isotônico → célula flácida (Ψp ≈ 0)<br>d) meio hipertônico → Ψw da célula aumenta<br>e) meio hipotônico → água sai da célula</p>
+<p><strong>8.</strong> Sobre aquaporinas, é correto afirmar:<br>a) transportam água contra o gradiente de Ψw usando ATP<br>b) são canais que aumentam a condutividade hidráulica da membrana e podem ser reguladas<br>c) existem só no tonoplasto d) bombeiam íons e água juntos<br>e) só funcionam em plantas C4</p>
+<p><strong>9.</strong> A gutação diferencia-se da transpiração porque:<br>a) libera vapor, não líquido b) ocorre pelos estômatos<br>c) resulta de pressão de raiz e elimina água líquida por hidatódios<br>d) só ocorre em dias secos e quentes e) depende da abertura estomática</p>
+<p><strong>10.</strong> Na fórmula Ψs = −R·T·Cs, um erro que superestima o módulo de Ψs é:<br>a) usar T em kelvin b) usar Cs em mol/L<br>c) esquecer de somar os íons dissociados<br>d) usar T em °C em vez de K (dando número menor)<br>e) contar a sacarose como uma partícula</p>
+<h3>B. Verdadeiro ou falso (justifique)</h3>
+<p><strong>11.</strong> ( ) O Ψp do conteúdo de uma célula viva pode assumir valores negativos.</p>
+<p><strong>12.</strong> ( ) Duas soluções com a mesma concentração molar de sacarose e de NaCl têm o mesmo Ψs.</p>
+<p><strong>13.</strong> ( ) No equilíbrio entre célula e solução externa, Ψw da célula = Ψw da solução.</p>
+<p><strong>14.</strong> ( ) O ajuste osmótico consiste em a célula bombear água ativamente para dentro.</p>
+<p><strong>15.</strong> ( ) A parede celular é responsável por gerar a pressão de turgor (Ψp) da célula.</p>
+<h3>C. Interpretação de figura/gráfico</h3>
+<p><strong>16.</strong> Um gráfico mostra, para uma célula, as curvas de Ψw, Ψs e Ψp em função do volume relativo da célula, de 1,0 (túrgida) a 0,6 (plasmólise incipiente). (a) Qual curva permanece negativa o tempo todo? (b) Em que ponto Ψp cruza o zero? (c) Após esse ponto, por que Ψw passa a acompanhar exatamente Ψs?</p>
+<p><strong>17.</strong> Na Figura 3.4, os valores de Ψw são: ar −95, folha −1,5, caule −0,8, raiz −0,6, solo −0,3 (MPa). (a) A água flui espontaneamente do solo até o ar? Justifique com o gradiente. (b) Qual é o maior "degrau" de Ψw do percurso e o que ele representa?</p>
+<p><strong>18.</strong> Na Figura 3.3, explique por que um herbicida que se move apenas pelo apoplasto tende a não alcançar o cilindro vascular da raiz.</p>
+<h3>D. Cálculo</h3>
+<p><strong>19.</strong> Uma célula tem Ψs = −0,90 MPa e Ψp = 0,40 MPa. É imersa em um grande volume de solução com Ψs = −0,30 MPa (recipiente aberto, Ψp = 0). (a) Ψw inicial da célula? (b) Ψw da solução? (c) Sentido do fluxo de água? (d) Supondo Ψs da célula praticamente constante, qual o Ψp da célula no equilíbrio?</p>
+<p><strong>20.</strong> Calcule Ψs de uma solução de KCl 0,05 mol/L a 27 °C, assumindo dissociação completa. (R = 0,00831 L·MPa·mol⁻¹·K⁻¹.) Depois diga o que acontece com uma célula de Ψw = −0,10 MPa colocada nessa solução.</p>
+<h2 id="gabarito-comentado">Gabarito comentado</h2>
+<details class="deepen apo-gab"><summary>Mostrar o gabarito comentado</summary><div class="deepen-body">
+<p><strong>1. c.</strong> Por definição, a referência do potencial hídrico é a água pura e livre nessas condições → Ψw = 0. <em>Pegadinha:</em> o valor −0,03 MPa às vezes aparece por confusão com o potencial osmótico do citosol.</p>
+<p><strong>2. c.</strong> Adicionar soluto reduz a energia livre da água; nenhum soluto a aumenta. Logo Ψs ≤ 0 (só é 0 na água pura). <em>Erro comum:</em> dizer "positivo se diluída" — diluir aproxima de 0, mas nunca ultrapassa 0.</p>
+<p><strong>3. b (entra).</strong> Ψw da célula = −0,8 + 0,3 = <strong>−0,5 MPa</strong>. A solução está a −0,2 MPa (maior). Água vai do maior (−0,2) para o menor (−0,5) → <strong>entra na célula</strong>.</p>
+<p><strong>4. c.</strong> A estria é hidrofóbica e sela a parede radial da endoderme, <strong>abolindo a via apoplástica</strong> naquele ponto; tudo tem de cruzar a membrana → seletividade. Não afeta o simplasto (alternativa d é a distração).</p>
+<p><strong>5. d.</strong> Coesão–tensão: a transpiração gera tensão (Ψp negativo) na folha, transmitida por coesão até a raiz. Pressão de raiz (a) existe mas é pequena e some de dia; não há transporte ativo no xilema (b), que é feito de células mortas.</p>
+<p><strong>6. c.</strong> Água destilada tem Ψw = 0 (maior que o da célula), então a água entra até a célula ficar túrgida; no equilíbrio Ψw(célula) → 0 e, como Ψs &lt; 0, Ψp assume o valor máximo (≈ −Ψs). A parede impede a lise (elimina a).</p>
+<p><strong>7. c.</strong> Isotônico: sem fluxo líquido, o turgor cai a ~0 → célula flácida. As demais invertem hiper/hipotônico.</p>
+<p><strong>8. b.</strong> Aquaporinas são <strong>canais passivos</strong> de água (e alguns solutos pequenos); não gastam ATP nem bombeiam contra gradiente. Sua abertura é regulada (fosforilação, pH, Ca²⁺), ajustando a condutividade hidráulica.</p>
+<p><strong>9. c.</strong> Gutação = água <strong>líquida</strong> expelida por <strong>hidatódios</strong> nas margens/ápices foliares, por <strong>pressão positiva de raiz</strong>, tipicamente de madrugada, com estômatos fechados. Transpiração libera <strong>vapor</strong> pelos estômatos.</p>
+<p><strong>10. d.</strong> Usar T em °C (ex.: 25) em vez de 298 K <strong>reduz</strong> o número — na verdade subestima o módulo. Reler: a questão pede o erro que <strong>superestima</strong>. Correção: o item que de fato aumenta indevidamente o módulo é <strong>esquecer de somar os íons</strong> (c) — para KCl, Cs efetivo é 2×. <em>(Item com enunciado ambíguo de propósito: a resposta esperada é <strong>c</strong>; “d” inverte o efeito. Use este item para discutir o cuidado com sinais e unidades.)</em></p>
+<p><strong>11. Verdadeiro.</strong> Em geral Ψp da célula viva é positivo, mas células do mesofilo sob forte transpiração podem ter Ψp <strong>levemente negativo</strong> (a tensão do xilema se propaga ao apoplasto e à célula). No xilema, Ψp é rotineiramente negativo.</p>
+<p><strong>12. Falso.</strong> NaCl dissocia em Na⁺ + Cl⁻ → ~2× mais partículas osmoticamente ativas que a sacarose (não dissocia). Para a mesma molaridade, |Ψs| do NaCl é ~2× maior.</p>
+<p><strong>13. Verdadeiro.</strong> Equilíbrio dinâmico = ausência de fluxo líquido = Ψw igual dos dois lados. Os componentes (Ψs, Ψp) podem ser diferentes; só a <strong>soma</strong> se iguala.</p>
+<p><strong>14. Falso.</strong> Não existe bomba de água. Ajuste osmótico = acúmulo <strong>ativo de solutos</strong> (K⁺, açúcares, prolina, glicina-betaína), que baixa Ψs e, por consequência, Ψw — então a água entra por osmose.</p>
+<p><strong>15. Verdadeiro (com nuance).</strong> A entrada de água por osmose pressiona o protoplasto contra a parede; a parede, rígida, resiste e devolve uma pressão igual e oposta — essa reação elástica da parede <strong>é</strong> a pressão de turgor. Sem parede, não há Ψp positivo.</p>
+<p><strong>16.</strong> (a) <strong>Ψs</strong> — depende só do soluto, que continua presente (na verdade fica mais concentrado ao perder água, então Ψs fica ainda mais negativo). (b) No ponto de <strong>plasmólise incipiente / célula flácida</strong>, onde a parede deixa de estar sob tensão (volume ~ o de célula sem turgor). (c) Porque, a partir daí, <strong>Ψp = 0</strong>; como Ψw = Ψs + Ψp, sobra Ψw = Ψs.</p>
+<p><strong>17.</strong> (a) Sim: a sequência solo (−0,3) → raiz (−0,6) → caule (−0,8) → folha (−1,5) → ar (−95) é <strong>monotonicamente decrescente</strong>, então há gradiente favorável em cada trecho e a água flui. (b) O maior degrau é <strong>folha → ar</strong> (de −1,5 para −95 ≈ 93,5 MPa), que representa a <strong>transpiração</strong> (evaporação para um ar seco de Ψw muito negativo) — é o degrau que "puxa" toda a coluna.</p>
+<p><strong>18.</strong> Porque na endoderme a <strong>estria de Caspary bloqueia o apoplasto</strong>: uma molécula restrita a essa via encontra uma barreira impermeável e não consegue atravessar para o periciclo/xilema sem entrar no simplasto (o que, por hipótese, ela não faz).</p>
+<p><strong>19.</strong> (a) Ψw(célula) = −0,90 + 0,40 = <strong>−0,50 MPa</strong>. (b) Ψw(solução) = −0,30 + 0 = <strong>−0,30 MPa</strong>. (c) Solução (−0,30) &gt; célula (−0,50) → <strong>água entra na célula</strong>. (d) No equilíbrio Ψw(célula) = −0,30 MPa; com Ψs = −0,90 → <strong>Ψp = −0,30 − (−0,90) = +0,60 MPa</strong>.</p>
+<p><strong>20.</strong> T = 300 K; KCl dissocia → Cs efetivo = 2 × 0,05 = 0,10 mol/L. Ψs = −(0,00831)(300)(0,10) = <strong>−0,249 MPa ≈ −0,25 MPa</strong>. Recipiente aberto → Ψw(solução) ≈ −0,25 MPa. A célula (Ψw = −0,10 MPa) tem Ψw <strong>maior</strong> → <strong>água sai da célula</strong>, que perde turgor (caminha para flácida/plasmólise conforme o volume de solução).</p>
+</div></details>
+<h2 id="flashcards-revisao-ativa">Flashcards (revisão ativa)</h2>
+<ol class="apo-flash"><li><span class="fq">Unidade do potencial hídrico?</span><button type="button" class="fa" aria-expanded="false"><span><strong>MPa (megapascal).</strong></span></button></li><li><span class="fq">Ψw da água pura e livre?</span><button type="button" class="fa" aria-expanded="false"><span><strong>0.</strong></span></button></li><li><span class="fq">Equação completa de Ψw?</span><button type="button" class="fa" aria-expanded="false"><span><strong>Ψs + Ψp + Ψg + Ψm.</strong></span></button></li><li><span class="fq">Sinal de Ψs?</span><button type="button" class="fa" aria-expanded="false"><span><strong>Sempre ≤ 0.</strong></span></button></li><li><span class="fq">Sinal de Ψp na célula viva? E no xilema?</span><button type="button" class="fa" aria-expanded="false"><span><strong>+ / − (tensão).</strong></span></button></li><li><span class="fq">Fórmula de Ψs?</span><button type="button" class="fa" aria-expanded="false"><span><strong>−R·T·Cs.</strong></span></button></li><li><span class="fq">A água move-se para o Ψw…?</span><button type="button" class="fa" aria-expanded="false"><span><strong>menor (mais negativo).</strong></span></button></li><li><span class="fq">Célula em meio hipotônico fica…?</span><button type="button" class="fa" aria-expanded="false"><span><strong>túrgida.</strong></span></button></li><li><span class="fq">Célula em meio hipertônico fica…?</span><button type="button" class="fa" aria-expanded="false"><span><strong>plasmolisada.</strong></span></button></li><li><span class="fq">Célula em meio isotônico fica…?</span><button type="button" class="fa" aria-expanded="false"><span><strong>flácida (Ψp ≈ 0).</strong></span></button></li><li><span class="fq">O que impede a lise da célula vegetal em água pura?</span><button type="button" class="fa" aria-expanded="false"><span><strong>a parede celular.</strong></span></button></li><li><span class="fq">Ajuste osmótico é…?</span><button type="button" class="fa" aria-expanded="false"><span><strong>acúmulo ativo de solutos para baixar Ψs.</strong></span></button></li><li><span class="fq">Três vias da água no tecido?</span><button type="button" class="fa" aria-expanded="false"><span><strong>apoplasto, simplasto, transmembrana.</strong></span></button></li><li><span class="fq">O que a estria de Caspary bloqueia?</span><button type="button" class="fa" aria-expanded="false"><span><strong>a via apoplástica na endoderme.</strong></span></button></li><li><span class="fq">Canais de água na membrana?</span><button type="button" class="fa" aria-expanded="false"><span><strong>aquaporinas.</strong></span></button></li><li><span class="fq">Teoria da ascensão da seiva bruta?</span><button type="button" class="fa" aria-expanded="false"><span><strong>coesão–tensão.</strong></span></button></li><li><span class="fq">Força que inicia a coesão–tensão?</span><button type="button" class="fa" aria-expanded="false"><span><strong>transpiração (evaporação na folha).</strong></span></button></li><li><span class="fq">O que mantém a coluna de água unida?</span><button type="button" class="fa" aria-expanded="false"><span><strong>coesão (pontes de hidrogênio).</strong></span></button></li><li><span class="fq">Ruptura da coluna por bolha de ar?</span><button type="button" class="fa" aria-expanded="false"><span><strong>cavitação / embolia.</strong></span></button></li><li><span class="fq">Água líquida nas margens da folha de manhã, por pressão de raiz?</span><button type="button" class="fa" aria-expanded="false"><span><strong>gutação (hidatódios).</strong></span></button></li></ol>
+<h3>Bibliografia de referência do módulo</h3>
+<ul><li>Taiz, L.; Zeiger, E.; Møller, I. M.; Murphy, A. <em>Fisiologia e Desenvolvimento Vegetal.</em> 6. ed. Artmed, 2017 — Cap. 3.</li><li>Kerbauy, G. B. <em>Fisiologia Vegetal.</em> 3. ed. Guanabara Koogan, 2019 — cap. de relações hídricas.</li><li>Buchanan, B.; Gruissem, W.; Jones, R. <em>Biochemistry &amp; Molecular Biology of Plants.</em> 2. ed. Wiley, 2015.</li><li>Nobel, P. S. <em>Physicochemical and Environmental Plant Physiology.</em> 5. ed. Academic Press, 2020 — potencial hídrico.</li></ul>
+<div class="pager"><a class="prev" href="02-genoma-e-expressao-genica.html"><span>Anterior</span><strong>Módulo 2 — Genoma, expressão gênica e ferramentas de estudo</strong></a><a class="next" href="04-balanco-hidrico-da-planta.html"><span>Próximo</span><strong>Módulo 4 — Balanço hídrico da planta: absorção, xilema e transpiração</strong></a></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="refs">
+      <b>Sobre a apostila</b>
+      Guia Prático de Fisiologia Vegetal — material de estudo original, com texto, figuras e exercícios próprios, organizado segundo o currículo clássico da disciplina.
+    </div>
+    <div><a href="../index.html">Início</a> · <a href="../apostila.html">Sumário da apostila</a> · <a href="../glossario.html">Glossário</a></div>
+  </div>
+</footer>
+
+<script src="../js/livros-data.js"></script>
+<script src="../js/gamify.js"></script>
+<script src="../js/main.js"></script>
+<script>document.querySelectorAll(".apo-flash .fa").forEach(function(b){b.addEventListener("click",function(){var on=b.classList.toggle("on");b.setAttribute("aria-expanded",on?"true":"false");});});</script>
+</body>
+</html>

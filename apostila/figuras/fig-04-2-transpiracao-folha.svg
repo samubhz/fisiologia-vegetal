@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18">Corte da folha: o caminho do vapor e as resistências</text>
+
+  <!-- cuticle top -->
+  <rect x="120" y="60" width="480" height="14" fill="#e08a2e"/>
+  <text x="610" y="72" class="t">cutícula (quase impermeável)</text>
+  <!-- upper epidermis -->
+  <rect x="120" y="74" width="480" height="34" fill="#eafaef" stroke="#2f7d3b"/>
+  <text x="610" y="96" class="t">epiderme superior</text>
+  <!-- palisade -->
+  <g fill="#bfe3c9" stroke="#2f7d3b">
+    <rect x="130" y="108" width="26" height="70"/><rect x="162" y="108" width="26" height="70"/>
+    <rect x="194" y="108" width="26" height="70"/><rect x="226" y="108" width="26" height="70"/>
+    <rect x="258" y="108" width="26" height="70"/><rect x="290" y="108" width="26" height="70"/>
+    <rect x="322" y="108" width="26" height="70"/><rect x="354" y="108" width="26" height="70"/>
+    <rect x="386" y="108" width="26" height="70"/><rect x="418" y="108" width="26" height="70"/>
+    <rect x="450" y="108" width="26" height="70"/><rect x="482" y="108" width="26" height="70"/>
+    <rect x="514" y="108" width="26" height="70"/><rect x="546" y="108" width="26" height="70"/>
+  </g>
+  <text x="610" y="150" class="t">parênquima paliçádico</text>
+  <!-- spongy -->
+  <g fill="#d7ead9" stroke="#2f7d3b">
+    <circle cx="150" cy="205" r="16"/><circle cx="200" cy="220" r="16"/><circle cx="250" cy="200" r="16"/>
+    <circle cx="300" cy="225" r="16"/><circle cx="360" cy="205" r="16"/><circle cx="420" cy="222" r="16"/>
+    <circle cx="480" cy="203" r="16"/><circle cx="540" cy="220" r="16"/>
+  </g>
+  <text x="610" y="215" class="t">parênquima lacunoso</text>
+  <text x="610" y="231" class="t">(espaços de ar saturados</text>
+  <text x="610" y="247" class="t">de vapor: Ψw ≈ folha)</text>
+  <!-- lower epidermis with stoma -->
+  <rect x="120" y="250" width="480" height="30" fill="#eafaef" stroke="#2f7d3b"/>
+  <!-- guard cells -->
+  <path d="M330 250 q-16 15 0 30" fill="none" stroke="#2f7d3b" stroke-width="6"/>
+  <path d="M390 250 q16 15 0 30" fill="none" stroke="#2f7d3b" stroke-width="6"/>
+  <text x="360" y="300" text-anchor="middle" class="t">estômato (poro entre células-guarda)</text>
+
+  <!-- vapor arrows out -->
+  <g stroke="#2f6fb0" stroke-width="2" fill="none" marker-end="url(#v)">
+    <line x1="360" y1="285" x2="360" y2="330"/>
+    <line x1="345" y1="300" x2="330" y2="335"/>
+    <line x1="375" y1="300" x2="390" y2="335"/>
+  </g>
+  <defs><marker id="v" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#2f6fb0"/></marker></defs>
+
+  <!-- boundary layer -->
+  <path d="M120 345 q240 40 480 0" fill="none" stroke="#7b4ea3" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="360" y="378" text-anchor="middle" class="t" fill="#7b4ea3">camada limite (ar parado; espessa com folha grande e vento fraco)</text>
+
+  <!-- resistance list -->
+  <rect x="40" y="392" width="640" height="40" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="416" text-anchor="middle" class="t">Resistências à saída do vapor: <tspan font-weight="bold">estomática</tspan> (regulável, dominante) &gt; <tspan font-weight="bold">camada limite</tspan> &gt;&gt; cuticular (fixa, pequena)</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Estrutura da semente e tipos de germinação</text>
+
+  <!-- dicot exalbuminous (bean) -->
+  <g transform="translate(30,40)">
+    <path d="M20 60 q60 -55 120 0 q10 60 -60 90 q-70 -30 -60 -90 z" fill="#f3ead6" stroke="#8a6d3b" stroke-width="3"/>
+    <path d="M40 60 q40 -35 80 0 q5 40 -40 60 q-45 -20 -40 -60 z" fill="#dff0e4" stroke="#2f7d3b"/>
+    <line x1="80" y1="20" x2="80" y2="120" stroke="#2f7d3b" stroke-width="1"/>
+    <circle cx="80" cy="95" r="6" fill="#e08a2e"/>
+    <text x="80" y="150" text-anchor="middle" class="tb">Feijão (eudicot)</text>
+    <text x="80" y="166" text-anchor="middle" class="t">EXALBUMINOSA: reserva</text>
+    <text x="80" y="180" text-anchor="middle" class="t">nos 2 cotilédones carnosos</text>
+    <text x="170" y="30" class="t">testa (tegumento)</text>
+    <text x="170" y="70" class="t">cotilédone</text>
+    <text x="170" y="105" class="t">eixo embrionário</text>
+  </g>
+
+  <!-- monocot albuminous (corn) -->
+  <g transform="translate(280,40)">
+    <path d="M20 20 h110 v110 h-110 z" rx="8" fill="#fff6e0" stroke="#8a6d3b" stroke-width="3"/>
+    <path d="M95 25 q10 40 0 100" stroke="#e08a2e" stroke-width="12" fill="none"/>
+    <line x1="95" y1="45" x2="95" y2="110" stroke="#2f7d3b" stroke-width="6"/>
+    <text x="75" y="150" text-anchor="middle" class="tb">Milho (monocot)</text>
+    <text x="75" y="166" text-anchor="middle" class="t">ALBUMINOSA: reserva no</text>
+    <text x="75" y="180" text-anchor="middle" class="t">ENDOSPERMA (amiláceo)</text>
+    <text x="140" y="40" class="t">endosperma</text>
+    <text x="140" y="80" class="t">escutelo (cotilédone)</text>
+    <text x="140" y="110" class="t">eixo: coleóptilo/coleorriza</text>
+  </g>
+
+  <!-- germination types -->
+  <g transform="translate(500,40)">
+    <text x="90" y="12" text-anchor="middle" class="tb">Germinação</text>
+    <line x1="20" y1="120" x2="20" y2="60" stroke="#2f7d3b" stroke-width="4"/>
+    <path d="M20 60 q-12 -10 -22 -2" stroke="#2f7d3b" stroke-width="4" fill="none"/>
+    <ellipse cx="10" cy="45" rx="14" ry="8" fill="#bfe3c9" stroke="#2f7d3b"/>
+    <text x="20" y="140" text-anchor="middle" class="t" font-size="10">EPÍGEA: hipocótilo</text>
+    <text x="20" y="153" text-anchor="middle" class="t" font-size="10">alonga, cotilédones</text>
+    <text x="20" y="166" text-anchor="middle" class="t" font-size="10">SOBEM (feijão, mamona)</text>
+
+    <line x1="120" y1="120" x2="120" y2="55" stroke="#2f7d3b" stroke-width="4"/>
+    <circle cx="120" cy="95" r="8" fill="#f3ead6" stroke="#8a6d3b"/>
+    <path d="M120 55 q-10 -12 -20 -6 M120 55 q10 -12 20 -6" stroke="#2f7d3b" stroke-width="4" fill="none"/>
+    <text x="120" y="140" text-anchor="middle" class="t" font-size="10">HIPÓGEA: epicótilo</text>
+    <text x="120" y="153" text-anchor="middle" class="t" font-size="10">alonga, cotilédones</text>
+    <text x="120" y="166" text-anchor="middle" class="t" font-size="10">FICAM no solo (ervilha, milho)</text>
+  </g>
+
+  <rect x="30" y="245" width="660" height="145" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="267" text-anchor="middle" class="tb">Glossário da semente (cai na prova)</text>
+  <text x="45" y="288" class="t">• <tspan font-weight="bold">Testa</tspan>: casca (do tegumento do óvulo). <tspan font-weight="bold">Hilo</tspan>: cicatriz de fixação. <tspan font-weight="bold">Micrópila</tspan>: poro por onde entra água e sai a radícula.</text>
+  <text x="45" y="306" class="t">• <tspan font-weight="bold">Endosperma</tspan> (3n, triploide): reserva; abundante em milho, mamona, trigo; consumido no feijão/ervilha (fica só a lupa).</text>
+  <text x="45" y="324" class="t">• <tspan font-weight="bold">Cotilédone</tspan>: 1ª(s) folha(s) do embrião — reserva e/ou fotossíntese. <tspan font-weight="bold">Escutelo</tspan>: cotilédone das gramíneas (absorve reserva).</text>
+  <text x="45" y="342" class="t">• Eixo embrionário: <tspan font-weight="bold">radícula</tspan> (→ raiz), <tspan font-weight="bold">hipocótilo</tspan> (abaixo dos cotilédones), <tspan font-weight="bold">epicótilo</tspan> (acima), <tspan font-weight="bold">plúmula</tspan> (1ª gema).</text>
+  <text x="45" y="360" class="t">• <tspan font-weight="bold">Perisperma</tspan>: reserva de origem nucelar (2n) — beterraba, café, pimenta. <tspan font-weight="bold">Carúncula/arilo</tspan>: apêndices para dispersão.</text>
+  <text x="45" y="378" class="t">• Sementes <tspan font-weight="bold">ortodoxas</tspan> toleram dessecação e armazenam bem; <tspan font-weight="bold">recalcitrantes</tspan> (abacate, seringueira, muitas tropicais) não.</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="380" y="22" text-anchor="middle" class="tb" font-size="18">Como um soluto cruza a membrana</text>
+
+  <!-- membrane band -->
+  <rect x="30" y="120" width="700" height="34" fill="#e7edf2" stroke="#5b6470"/>
+  <text x="20" y="115" class="t">FORA (apoplasto)</text>
+  <text x="20" y="180" class="t">DENTRO (citosol)</text>
+
+  <!-- 1 simple diffusion -->
+  <line x1="90" y1="70" x2="90" y2="210" stroke="#2f7d3b" stroke-width="2" marker-end="url(#a)"/>
+  <text x="90" y="60" text-anchor="middle" class="tb">1. Difusão simples</text>
+  <text x="90" y="235" text-anchor="middle" class="t">O₂, CO₂, NH₃</text>
+  <text x="90" y="250" text-anchor="middle" class="t">a favor do gradiente</text>
+  <text x="90" y="265" text-anchor="middle" class="t">sem proteína</text>
+
+  <!-- 2 channel -->
+  <rect x="210" y="118" width="26" height="38" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <line x1="223" y1="70" x2="223" y2="210" stroke="#2f6fb0" stroke-width="2" marker-end="url(#a)"/>
+  <text x="223" y="60" text-anchor="middle" class="tb">2. Canal</text>
+  <text x="223" y="235" text-anchor="middle" class="t">K⁺, aquaporina</text>
+  <text x="223" y="250" text-anchor="middle" class="t">passivo, rápido,</text>
+  <text x="223" y="265" text-anchor="middle" class="t">seletivo, "gated"</text>
+
+  <!-- 3 carrier / uniporter -->
+  <circle cx="360" cy="137" r="17" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <line x1="360" y1="80" x2="360" y2="205" stroke="#2f7d3b" stroke-width="2" marker-end="url(#a)"/>
+  <text x="360" y="60" text-anchor="middle" class="tb">3. Carregador</text>
+  <text x="360" y="74" text-anchor="middle" class="tb">(uniporte)</text>
+  <text x="360" y="235" text-anchor="middle" class="t">muda de conformação;</text>
+  <text x="360" y="250" text-anchor="middle" class="t">passivo se a favor do</text>
+  <text x="360" y="265" text-anchor="middle" class="t">gradiente; saturável</text>
+
+  <!-- 4 primary active pump -->
+  <rect x="487" y="116" width="30" height="42" rx="4" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+  <text x="502" y="141" text-anchor="middle" fill="#c0392b" font-size="10" font-weight="bold">ATP</text>
+  <line x1="502" y1="205" x2="502" y2="75" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+  <text x="502" y="60" text-anchor="middle" class="tb">4. Bomba (ativo</text>
+  <text x="502" y="74" text-anchor="middle" class="tb">primário)</text>
+  <text x="502" y="235" text-anchor="middle" class="t">H⁺-ATPase, Ca²⁺-ATPase</text>
+  <text x="502" y="250" text-anchor="middle" class="t">gasta ATP; bombeia</text>
+  <text x="502" y="265" text-anchor="middle" class="t">CONTRA o gradiente</text>
+
+  <!-- 5 secondary active cotransport -->
+  <circle cx="650" cy="137" r="18" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+  <line x1="642" y1="70" x2="642" y2="205" stroke="#7b4ea3" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="660" y1="205" x2="660" y2="70" stroke="#7b4ea3" stroke-width="2" marker-end="url(#a)"/>
+  <text x="650" y="60" text-anchor="middle" class="tb">5. Cotransporte</text>
+  <text x="650" y="74" text-anchor="middle" class="tb">(ativo secundário)</text>
+  <text x="650" y="235" text-anchor="middle" class="t">simporte (mesmo sentido):</text>
+  <text x="650" y="250" text-anchor="middle" class="t">NO₃⁻/H⁺, sacarose/H⁺</text>
+  <text x="650" y="265" text-anchor="middle" class="t">antiporte: Na⁺/H⁺</text>
+
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+
+  <rect x="40" y="300" width="680" height="120" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="380" y="322" text-anchor="middle" class="tb">Chave de leitura</text>
+  <text x="55" y="344" class="t">• <tspan font-weight="bold">Passivo</tspan> (1,2,3): a favor do gradiente eletroquímico — não gasta energia. Canais &gt;&gt; carregadores em velocidade.</text>
+  <text x="55" y="364" class="t">• <tspan font-weight="bold">Ativo primário</tspan> (4): usa ATP direto para bombear contra o gradiente e CRIAR o gradiente de H⁺.</text>
+  <text x="55" y="384" class="t">• <tspan font-weight="bold">Ativo secundário</tspan> (5): usa a energia do gradiente de H⁺ (feito pela bomba) para carregar outro soluto contra o dele.</text>
+  <text x="55" y="404" class="t">• Carregadores e cotransportadores <tspan font-weight="bold">saturam</tspan> (cinética de Michaelis–Menten); canais não saturam na faixa fisiológica.</text>
+</svg>

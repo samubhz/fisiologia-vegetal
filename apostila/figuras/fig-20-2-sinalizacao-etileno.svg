@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">Sinalização do etileno: uma via de "dupla negativa"</text>
+
+  <!-- no ethylene -->
+  <rect x="20" y="45" width="330" height="330" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+  <text x="185" y="66" text-anchor="middle" class="tb" fill="#c0392b">SEM etileno</text>
+  <text x="35" y="90" class="t">• receptores <tspan font-weight="bold">ETR1/ERS1/ETR2/EIN4</tspan> (no RE)</text>
+  <text x="35" y="106" class="t">  estão ATIVOS (usam cobre como cofator)</text>
+  <text x="35" y="126" class="t">• receptor ativo → ativa a quinase <tspan font-weight="bold">CTR1</tspan></text>
+  <text x="35" y="146" class="t">• CTR1 fosforila e INIBE o <tspan font-weight="bold">EIN2</tspan></text>
+  <text x="35" y="166" class="t">• EIN3/EIL1 (fatores de transcrição) são</text>
+  <text x="35" y="182" class="t">  DEGRADADOS pelo proteassomo (EBF1/2)</text>
+  <text x="35" y="206" class="tb" fill="#c0392b">→ genes de resposta DESLIGADOS</text>
+  <text x="35" y="228" class="t">o receptor REPRIME a via (é o "normal")</text>
+
+  <!-- with ethylene -->
+  <rect x="370" y="45" width="330" height="330" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="535" y="66" text-anchor="middle" class="tb" fill="#2f7d3b">COM etileno</text>
+  <text x="385" y="90" class="t">• etileno LIGA o receptor (sítio de Cu)</text>
+  <text x="385" y="106" class="t">• receptor fica INATIVO → CTR1 desliga</text>
+  <text x="385" y="126" class="t">• EIN2 não é mais inibido →</text>
+  <text x="385" y="142" class="t">  sua porção C-terminal é clivada e vai ao núcleo</text>
+  <text x="385" y="162" class="t">• EIN3/EIL1 param de ser degradados → ACUMULAM</text>
+  <text x="385" y="182" class="t">• EIN3 liga genes → ativa os <tspan font-weight="bold">ERF</tspan></text>
+  <text x="385" y="206" class="tb" fill="#2f7d3b">→ RESPOSTAS ao etileno LIGADAS</text>
+  <text x="385" y="228" class="t">amadurecimento, senescência, tríplice resposta...</text>
+
+  <rect x="40" y="255" width="660" height="120" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="277" text-anchor="middle" class="tb">Por que "dupla negativa" e o que isso explica</text>
+  <text x="55" y="298" class="t">• O receptor NORMALMENTE reprime a via (via CTR1 → inibe EIN2). O etileno DESLIGA o receptor → DESREPRIME.</text>
+  <text x="55" y="316" class="t">• Mutantes com receptor SEM ligação de etileno (ETR1 dominante, "etr1-1") são INSENSÍVEIS ao etileno (nunca "desliga").</text>
+  <text x="55" y="334" class="t">• Mutantes ctr1 (perda de função) têm resposta CONSTITUTIVA (tríplice resposta sem etileno).</text>
+  <text x="55" y="352" class="t">• 1-MCP ocupa o sítio do receptor e o TRAVA no estado ativo → bloqueia a resposta (uso pós-colheita).</text>
+  <text x="55" y="370" class="t">• É o mesmo motivo lógico do ABA (Mód. 10): "inibir o inibidor". Herança: receptor = histidina-quinase (dois componentes).</text>
+</svg>

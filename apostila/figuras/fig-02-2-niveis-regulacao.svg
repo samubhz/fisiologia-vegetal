@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="26" text-anchor="middle" class="tb" font-size="18">Onde a expressão gênica é controlada</text>
+
+  <!-- pipeline -->
+  <g text-anchor="middle">
+    <rect x="40" y="60" width="150" height="50" rx="6" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+    <text x="115" y="82" class="tb">DNA / cromatina</text><text x="115" y="99" class="t">(no núcleo)</text>
+    <rect x="40" y="160" width="150" height="50" rx="6" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="115" y="182" class="tb">pré-mRNA → mRNA</text><text x="115" y="199" class="t">transcrição</text>
+    <rect x="40" y="260" width="150" height="50" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="115" y="282" class="tb">mRNA maduro</text><text x="115" y="299" class="t">no citoplasma</text>
+    <rect x="40" y="360" width="150" height="50" rx="6" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+    <text x="115" y="382" class="tb">proteína</text><text x="115" y="399" class="t">ativa</text>
+  </g>
+  <g stroke="#5b6470" stroke-width="2" marker-end="url(#a)">
+    <line x1="115" y1="110" x2="115" y2="158"/>
+    <line x1="115" y1="210" x2="115" y2="258"/>
+    <line x1="115" y1="310" x2="115" y2="358"/>
+  </g>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+
+  <!-- controls on the right -->
+  <g>
+    <text x="230" y="70" class="tb">1. Nível de cromatina/epigenético</text>
+    <text x="230" y="88" class="t">metilação do DNA, modificação de histonas,</text>
+    <text x="230" y="104" class="t">remodelamento → gene "ligável" ou silenciado</text>
+
+    <text x="230" y="150" class="tb">2. Nível transcricional (o principal)</text>
+    <text x="230" y="168" class="t">fatores de transcrição ligam-se a promotores/</text>
+    <text x="230" y="184" class="t">enhancers; hormônios e luz agem aqui</text>
+
+    <text x="230" y="230" class="tb">3. Pós-transcricional</text>
+    <text x="230" y="248" class="t">splicing alternativo, estabilidade do mRNA,</text>
+    <text x="230" y="264" class="t">miRNA/siRNA degradam ou bloqueiam o mRNA</text>
+
+    <text x="230" y="330" class="tb">4. Traducional e pós-traducional</text>
+    <text x="230" y="348" class="t">eficiência de tradução; fosforilação,</text>
+    <text x="230" y="364" class="t">ubiquitinação → degradação no proteassomo</text>
+    <text x="230" y="380" class="t">(central na sinalização hormonal!)</text>
+  </g>
+  <text x="360" y="445" text-anchor="middle" class="t">Regra: a planta controla "quanto de proteína ativa" em CADA etapa — não só ligando/desligando o gene.</text>
+</svg>

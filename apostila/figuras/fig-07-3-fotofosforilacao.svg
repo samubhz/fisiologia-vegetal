@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18">Fotofosforilação: o gradiente de H⁺ no tilacoide faz ATP</text>
+
+  <!-- membrane -->
+  <rect x="40" y="150" width="640" height="40" fill="#e7edf2" stroke="#5b6470"/>
+  <text x="360" y="115" text-anchor="middle" class="t">ESTROMA — pH ~8 (pobre em H⁺)</text>
+  <text x="360" y="240" text-anchor="middle" class="t">LÚMEN do tilacoide — pH ~5 (rico em H⁺, ácido)</text>
+
+  <!-- PSII -->
+  <rect x="90" y="145" width="60" height="50" rx="4" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="120" y="175" text-anchor="middle" class="tb">FSII</text>
+  <text x="120" y="270" text-anchor="middle" class="t" fill="#2f6fb0">2H₂O → O₂ + 4H⁺</text>
+  <text x="120" y="286" text-anchor="middle" class="t" fill="#2f6fb0">(H⁺ liberados NO lúmen)</text>
+
+  <!-- b6f pumping -->
+  <rect x="280" y="145" width="60" height="50" rx="4" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="310" y="175" text-anchor="middle" class="tb">b6f</text>
+  <line x1="310" y1="140" x2="310" y2="205" stroke="#e08a2e" stroke-width="2" marker-end="url(#d)"/>
+  <text x="310" y="125" text-anchor="middle" class="t" fill="#e08a2e">bombeia H⁺</text>
+  <text x="310" y="222" text-anchor="middle" class="t" fill="#e08a2e">do estroma p/ o lúmen</text>
+
+  <!-- PSI -->
+  <rect x="430" y="145" width="60" height="50" rx="4" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="460" y="175" text-anchor="middle" class="tb">FSI</text>
+  <text x="460" y="125" text-anchor="middle" class="t">NADP⁺ + H⁺ → NADPH</text>
+  <text x="460" y="270" text-anchor="middle" class="t">(consome H⁺ do estroma)</text>
+
+  <!-- ATP synthase -->
+  <rect x="590" y="140" width="46" height="60" rx="4" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+  <circle cx="613" cy="120" r="16" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+  <text x="613" y="124" text-anchor="middle" class="tb" font-size="11">CF₁</text>
+  <line x1="613" y1="210" x2="613" y2="135" stroke="#7b4ea3" stroke-width="3" marker-end="url(#d)"/>
+  <text x="613" y="250" text-anchor="middle" class="t" fill="#7b4ea3">H⁺ volta ao estroma</text>
+  <text x="613" y="266" text-anchor="middle" class="t" fill="#7b4ea3">pela ATP-sintase</text>
+  <text x="613" y="98" text-anchor="middle" class="tb" fill="#7b4ea3">ADP + Pi → ATP</text>
+
+  <defs><marker id="d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+
+  <rect x="60" y="300" width="600" height="115" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="322" text-anchor="middle" class="tb">Três fontes de H⁺ no lúmen (quimiosmose de Mitchell)</text>
+  <text x="75" y="344" class="t">1. Fotólise da água pelo FSII libera H⁺ <tspan font-weight="bold">dentro</tspan> do lúmen.</text>
+  <text x="75" y="362" class="t">2. O complexo b6f <tspan font-weight="bold">bombeia</tspan> H⁺ do estroma para o lúmen (acoplado ao transporte de elétrons).</text>
+  <text x="75" y="380" class="t">3. O FSI <tspan font-weight="bold">retira</tspan> H⁺ do estroma para formar NADPH → aumenta ainda mais o ΔpH.</text>
+  <text x="75" y="402" class="t">Resultado: ΔpH ~3 unidades → H⁺ retorna pela ATP-sintase → <tspan font-weight="bold">ATP</tspan>. Estequiometria ~ 4 H⁺ por ATP; ~3 ATP : 2 NADPH.</text>
+</svg>

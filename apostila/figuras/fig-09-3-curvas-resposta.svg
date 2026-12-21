@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 380" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}.ax{stroke:#5b6470;stroke-width:1.5}</style>
+  <text x="370" y="20" text-anchor="middle" class="tb" font-size="16">Curvas de resposta da fotossíntese</text>
+
+  <!-- LIGHT curve -->
+  <text x="185" y="46" text-anchor="middle" class="tb">A) Resposta à LUZ</text>
+  <line x1="60" y1="300" x2="330" y2="300" class="ax"/>
+  <line x1="60" y1="300" x2="60" y2="60" class="ax"/>
+  <text x="195" y="330" text-anchor="middle" class="t">irradiância (µmol fótons m⁻² s⁻¹)</text>
+  <text x="30" y="180" text-anchor="middle" class="t" transform="rotate(-90 30 180)">fotossíntese líquida (A)</text>
+  <line x1="60" y1="240" x2="330" y2="240" stroke="#c0392b" stroke-dasharray="4 3"/>
+  <text x="335" y="243" class="t" fill="#c0392b">A = 0</text>
+  <!-- C3 curve -->
+  <path d="M60 262 C110 262, 120 150, 200 120 S 300 100, 330 98" fill="none" stroke="#2f7d3b" stroke-width="2.5"/>
+  <text x="250" y="92" class="t" fill="#2f7d3b">C3 (satura ~600–800)</text>
+  <!-- C4 curve -->
+  <path d="M60 262 C120 262, 150 120, 260 80 S 320 70, 330 68" fill="none" stroke="#2f6fb0" stroke-width="2.5"/>
+  <text x="255" y="62" class="t" fill="#2f6fb0">C4 (não satura à plena luz)</text>
+  <circle cx="82" cy="240" r="3.5" fill="#5b6470"/>
+  <text x="86" y="256" class="t">ponto de compensação de luz</text>
+  <text x="66" y="278" class="t">respiração no escuro (A negativa)</text>
+
+  <!-- CO2 curve -->
+  <text x="545" y="46" text-anchor="middle" class="tb">B) Resposta ao CO₂ interno (Ci)</text>
+  <line x1="420" y1="300" x2="700" y2="300" class="ax"/>
+  <line x1="420" y1="300" x2="420" y2="60" class="ax"/>
+  <text x="560" y="330" text-anchor="middle" class="t">CO₂ intercelular Ci (ppm)</text>
+  <text x="392" y="180" text-anchor="middle" class="t" transform="rotate(-90 392 180)">fotossíntese líquida (A)</text>
+  <line x1="420" y1="240" x2="700" y2="240" stroke="#c0392b" stroke-dasharray="4 3"/>
+  <!-- C3 -->
+  <path d="M420 268 C470 250, 500 150, 580 110 S 670 92, 700 90" fill="none" stroke="#2f7d3b" stroke-width="2.5"/>
+  <text x="610" y="86" class="t" fill="#2f7d3b">C3</text>
+  <circle cx="452" cy="240" r="3.5" fill="#5b6470"/>
+  <text x="430" y="230" class="t">Γ (compensação de CO₂)</text>
+  <text x="430" y="255" class="t">C3 ~50 ppm</text>
+  <!-- C4 -->
+  <path d="M420 250 C440 150, 470 95, 520 88 S 640 86, 700 86" fill="none" stroke="#2f6fb0" stroke-width="2.5"/>
+  <text x="560" y="80" class="t" fill="#2f6fb0">C4 (Γ ≈ 0; satura cedo)</text>
+
+  <text x="370" y="360" text-anchor="middle" class="t">Ponto de compensação = irradiância (ou CO₂) em que fotossíntese bruta = respiração → A líquida = 0. C4 tem Γ quase nulo por suprimir a fotorrespiração.</text>
+</svg>

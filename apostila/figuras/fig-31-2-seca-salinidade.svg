@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Déficit hídrico e salinidade</text>
+
+  <rect x="20" y="34" width="340" height="345" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="190" y="52" text-anchor="middle" class="tb" fill="#e08a2e">SECA (déficit hídrico)</text>
+  <text x="33" y="72" class="tb">Respostas rápidas (minutos–horas):</text>
+  <text x="33" y="88" class="t">• ABA (raiz + folha) → FECHA ESTÔMATOS (Mód. 10/21)</text>
+  <text x="33" y="104" class="t">• ↓ condutância hidráulica (aquaporinas) · ↓ expansão foliar</text>
+  <text x="33" y="120" class="t">• enrolamento/inclinação da folha, ↑ reflexão (ceras, pelos)</text>
+  <text x="33" y="140" class="tb">Respostas de aclimatação (dias):</text>
+  <text x="33" y="156" class="t">• AJUSTE OSMÓTICO: acúmulo de prolina, glicina-betaína,</text>
+  <text x="33" y="172" class="t">  açúcares, K⁺ → ↓ Ψs → mantém turgor com menos água</text>
+  <text x="33" y="188" class="t">• proteínas LEA / DEHIDRINAS protegem membranas e proteínas</text>
+  <text x="33" y="204" class="t">• ↑ razão RAIZ:parte aérea (aprofunda — Mód. 25)</text>
+  <text x="33" y="220" class="t">• cutícula mais espessa, menos estômatos nas folhas novas</text>
+  <text x="33" y="236" class="t">• antioxidantes (a seca gera ROS ao fechar o estômato)</text>
+  <text x="33" y="256" class="tb">Estratégias (história de vida):</text>
+  <text x="33" y="272" class="t">• EVASÃO ("escape"): ciclo curto, floresce antes da seca (efêmeras)</text>
+  <text x="33" y="288" class="t">• EVASÃO por conservação: raiz profunda, poucos estômatos, CAM</text>
+  <text x="33" y="304" class="t">• TOLERÂNCIA à dessecação: plantas "da ressurreição"</text>
+  <text x="33" y="320" class="t">  (Selaginella, Craterostigma) revivem quase secas — raras</text>
+  <text x="33" y="340" class="t">Melhoramento: WUE, enraizamento, "stay-green", genes DREB,</text>
+  <text x="33" y="356" class="t">osmoprotetores; manejo: mulch, plantio direto, irrigação deficitária</text>
+
+  <rect x="380" y="34" width="320" height="345" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="540" y="52" text-anchor="middle" class="tb" fill="#2f6fb0">SALINIDADE (excesso de NaCl)</text>
+  <text x="393" y="72" class="tb">Duas fases do dano:</text>
+  <text x="393" y="88" class="t">1. FASE OSMÓTICA (imediata): o sal no solo baixa o Ψw →</text>
+  <text x="393" y="104" class="t">   "seca fisiológica" → fecha estômato, para o crescimento</text>
+  <text x="393" y="120" class="t">2. FASE IÔNICA (dias–semanas): Na⁺ e Cl⁻ ACUMULAM nas folhas →</text>
+  <text x="393" y="136" class="t">   tóxicos: Na⁺ compete com K⁺ (enzimas), desorganiza</text>
+  <text x="393" y="152" class="t">   fotossíntese → clorose e necrose das folhas VELHAS</text>
+  <text x="393" y="172" class="tb">Como a planta lida com o Na⁺:</text>
+  <text x="393" y="188" class="t">• EXCLUSÃO na raiz: antiporte SOS1 (Na⁺/H⁺) joga Na⁺ de volta</text>
+  <text x="393" y="204" class="t">  ao solo — ativado pela via SOS (SOS3–SOS2/CIPK–SOS1; Ca²⁺)</text>
+  <text x="393" y="220" class="t">• RETENÇÃO no caule (HKT1) — impede o Na⁺ de chegar à folha</text>
+  <text x="393" y="236" class="t">• COMPARTIMENTAÇÃO no vacúolo (antiporte NHX) — usa o Na⁺</text>
+  <text x="393" y="252" class="t">  como osmólito "barato" (e sintetiza osmólitos compatíveis no citosol)</text>
+  <text x="393" y="268" class="t">• manutenção de K⁺ alto (transportadores HAK/AKT) e razão K⁺/Na⁺</text>
+  <text x="393" y="288" class="tb">Glicófitas × Halófitas:</text>
+  <text x="393" y="304" class="t">• glicófitas (a maioria das culturas): sensíveis; arroz, feijão muito</text>
+  <text x="393" y="320" class="t">• tolerantes: cevada, beterraba, tamareira, algodão</text>
+  <text x="393" y="336" class="t">• halófitas (Salicornia, mangue, Atriplex): crescem em água do mar;</text>
+  <text x="393" y="352" class="t">  glândulas/pelos de sal, suculência, exclusão eficiente</text>
+</svg>

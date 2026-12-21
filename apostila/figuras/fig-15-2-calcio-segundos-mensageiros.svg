@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 420" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18">Cálcio: o segundo mensageiro central da planta</text>
+
+  <!-- resting -->
+  <rect x="20" y="45" width="220" height="150" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="130" y="66" text-anchor="middle" class="tb" fill="#2f6fb0">Repouso: [Ca²⁺] citosol MUITO baixa</text>
+  <text x="130" y="88" text-anchor="middle" class="t">~100 nM no citosol</text>
+  <text x="130" y="106" text-anchor="middle" class="t">vs ~1 mM no apoplasto,</text>
+  <text x="130" y="122" text-anchor="middle" class="t">vacúolo e RE (10 000×!)</text>
+  <text x="130" y="146" text-anchor="middle" class="t">mantida por bombas Ca²⁺-ATPase</text>
+  <text x="130" y="162" text-anchor="middle" class="t">e antiportes Ca²⁺/H⁺ (CAX)</text>
+  <text x="130" y="182" text-anchor="middle" class="t">→ "gatilho pronto para disparar"</text>
+
+  <!-- signal -->
+  <rect x="270" y="45" width="200" height="150" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="370" y="66" text-anchor="middle" class="tb" fill="#e08a2e">Estímulo abre canais de Ca²⁺</text>
+  <text x="370" y="88" text-anchor="middle" class="t">na membrana plasmática, no</text>
+  <text x="370" y="104" text-anchor="middle" class="t">tonoplasto e no RE</text>
+  <text x="370" y="126" text-anchor="middle" class="t">→ Ca²⁺ ENTRA no citosol</text>
+  <text x="370" y="142" text-anchor="middle" class="t">→ pico/oscilações ("assinatura de Ca²⁺":</text>
+  <text x="370" y="158" text-anchor="middle" class="t">amplitude, frequência, duração, local)</text>
+  <text x="370" y="180" text-anchor="middle" class="t">gatilhos: ABA, frio, toque, patógeno, Nod, pólen</text>
+
+  <!-- sensors -->
+  <rect x="500" y="45" width="220" height="150" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="610" y="66" text-anchor="middle" class="tb" fill="#2f7d3b">Sensores de Ca²⁺ "leem" a assinatura</text>
+  <text x="515" y="88" class="t">• Calmodulina (CaM) → ativa alvos</text>
+  <text x="515" y="106" class="t">• CDPK / CPK (quinase + EF-hand): sensor</text>
+  <text x="515" y="120" class="t">  e efetor no mesmo peptídeo</text>
+  <text x="515" y="138" class="t">• CBL–CIPK (ex.: via SOS de sal)</text>
+  <text x="515" y="156" class="t">→ fosforilam canais, bombas,</text>
+  <text x="515" y="172" class="t">  fatores de transcrição</text>
+
+  <g stroke="#5b6470" stroke-width="2" marker-end="url(#a)">
+    <line x1="240" y1="120" x2="268" y2="120"/>
+    <line x1="470" y1="120" x2="498" y2="120"/>
+  </g>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+
+  <rect x="20" y="210" width="700" height="200" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="370" y="232" text-anchor="middle" class="tb">Outros segundos mensageiros / mensageiros da planta</text>
+  <text x="35" y="255" class="t">• <tspan font-weight="bold">ROS</tspan> (H₂O₂, superóxido) — via NADPH oxidases (RBOH); onda sistêmica de defesa; conversa com o Ca²⁺ (loop ROS–Ca²⁺).</text>
+  <text x="35" y="275" class="t">• <tspan font-weight="bold">Lipídeos</tspan> — fosfolipase C → IP₃/InsP6 e DAG; fosfolipase D → ácido fosfatídico (PA), central em estresse.</text>
+  <text x="35" y="295" class="t">• <tspan font-weight="bold">pH citosólico</tspan> e <tspan font-weight="bold">potencial de membrana</tspan> — mudam em segundos e modulam canais/enzimas.</text>
+  <text x="35" y="315" class="t">• <tspan font-weight="bold">Óxido nítrico (NO)</tspan> — S-nitrosilação de proteínas; germinação, fechamento estomático, imunidade.</text>
+  <text x="35" y="335" class="t">• <tspan font-weight="bold">cGMP / cAMP</tspan> — presentes, papéis mais restritos que em animais.</text>
+  <text x="35" y="357" class="t">• <tspan font-weight="bold">Proteínas G</tspan> — plantas têm poucas (uma subunidade α canônica); atuam em desenvolvimento e defesa.</text>
+  <text x="35" y="379" class="t">• <tspan font-weight="bold">Cascatas MAPK</tspan> (MAPKKK → MAPKK → MAPK) — amplificam e integram sinais de estresse, hormônios e imunidade.</text>
+  <text x="35" y="399" class="t">• Retorno ao repouso: bombas de Ca²⁺, catalase/peroxidases (ROS), fosfatases (PP2C, PP2A) desligam a via.</text>
+</svg>

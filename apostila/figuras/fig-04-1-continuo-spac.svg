@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18">Contínuo solo–planta–atmosfera (SPAC): a água num circuito</text>
+
+  <!-- vertical bar of Ψw -->
+  <rect x="70" y="55" width="40" height="360" fill="url(#gg)" stroke="#5b6470"/>
+  <defs><linearGradient id="gg" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#2f6fb0"/><stop offset="1" stop-color="#c0392b"/></linearGradient></defs>
+  <text x="90" y="45" text-anchor="middle" class="t">Ψw</text>
+  <text x="60" y="410" text-anchor="end" class="t">−0,3 (solo)</text>
+  <text x="60" y="300" text-anchor="end" class="t">−0,8 (raiz/caule)</text>
+  <text x="60" y="150" text-anchor="end" class="t">−1,5 (folha)</text>
+  <text x="60" y="70" text-anchor="end" class="t">−50 a −100 (ar)</text>
+
+  <!-- circuit analogy -->
+  <g text-anchor="middle">
+    <rect x="180" y="360" width="150" height="46" rx="6" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="255" y="380" class="tb">SOLO</text><text x="255" y="398" class="t">reservatório de água</text>
+
+    <rect x="180" y="280" width="150" height="46" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="255" y="300" class="tb">RAIZ</text><text x="255" y="318" class="t">R: córtex + endoderme</text>
+
+    <rect x="180" y="200" width="150" height="46" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="255" y="220" class="tb">XILEMA</text><text x="255" y="238" class="t">R baixa (tubos)</text>
+
+    <rect x="180" y="120" width="150" height="46" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="255" y="140" class="tb">FOLHA (mesofilo)</text><text x="255" y="158" class="t">evaporação nas paredes</text>
+
+    <rect x="180" y="55" width="150" height="40" rx="6" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+    <text x="255" y="79" class="tb">ATMOSFERA</text>
+  </g>
+  <g stroke="#2f6fb0" stroke-width="3" marker-end="url(#ar)">
+    <line x1="255" y1="360" x2="255" y2="328"/>
+    <line x1="255" y1="280" x2="255" y2="248"/>
+    <line x1="255" y1="200" x2="255" y2="168"/>
+    <line x1="255" y1="120" x2="255" y2="97"/>
+  </g>
+  <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#2f6fb0"/></marker></defs>
+
+  <!-- resistances / notes -->
+  <text x="360" y="300" class="t">maior resistência do trajeto líquido:</text>
+  <text x="360" y="317" class="t">a passagem pela <tspan font-weight="bold">raiz</tspan> (endoderme)</text>
+
+  <text x="360" y="135" class="t">maior queda de Ψw:</text>
+  <text x="360" y="152" class="t">a passagem <tspan font-weight="bold">folha → ar</tspan> (fase vapor)</text>
+
+  <rect x="360" y="360" width="330" height="60" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="525" y="382" text-anchor="middle" class="tb">Analogia de Ohm</text>
+  <text x="525" y="402" text-anchor="middle" class="t">Fluxo = ΔΨw / Σ resistências (como I = V/R)</text>
+
+  <text x="525" y="200" class="t">A transpiração na folha "puxa"; o solo</text>
+  <text x="525" y="217" class="t">"empurra" pouco. O gradiente de Ψw</text>
+  <text x="525" y="234" class="t">move a água por todo o circuito.</text>
+</svg>

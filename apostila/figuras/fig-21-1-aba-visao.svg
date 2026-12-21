@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">Ácido abscísico (ABA): síntese, transporte e degradação</text>
+
+  <rect x="20" y="45" width="360" height="180" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="200" y="66" text-anchor="middle" class="tb" fill="#2f7d3b">Biossíntese (a partir de carotenoides!)</text>
+  <text x="35" y="88" class="t">• no PLASTÍDIO: zeaxantina → ... → violaxantina →</text>
+  <text x="35" y="104" class="t">  9-cis-epoxicarotenoide</text>
+  <text x="35" y="124" class="t">• <tspan font-weight="bold">NCED</tspan> (9-cis-epoxicarotenoid dioxigenase) cliva →</text>
+  <text x="35" y="140" class="t">  <tspan font-weight="bold">xantoxina</tspan>  — PASSO LIMITANTE, induzido por seca</text>
+  <text x="35" y="160" class="t">• no CITOSOL: xantoxina → ABA-aldeído → <tspan font-weight="bold">ABA</tspan></text>
+  <text x="35" y="176" class="t">  (enzimas ABA2 e AAO3; AAO3 usa cofator de Mo)</text>
+  <text x="35" y="198" class="t">→ ABA é um <tspan font-weight="bold">sesquiterpeno</tspan> (15 C), apesar da origem C40</text>
+  <text x="35" y="214" class="t">síntese: tecido vascular, células-guarda, coifa, semente</text>
+
+  <rect x="400" y="45" width="300" height="180" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="550" y="66" text-anchor="middle" class="tb" fill="#2f6fb0">Transporte e inativação</text>
+  <text x="415" y="88" class="t">• transporte pelo <tspan font-weight="bold">xilema E floema</tspan> (ambos)</text>
+  <text x="415" y="104" class="t">• transportadores ABCG (efluxo/influxo)</text>
+  <text x="415" y="120" class="t">• pH do xilema sobe sob seca → mais ABA fica</text>
+  <text x="415" y="136" class="t">  na forma que entra na folha ("sinal de raiz")</text>
+  <text x="415" y="158" class="t">• degradação: <tspan font-weight="bold">CYP707A</tspan> (8'-hidroxilase) →</text>
+  <text x="415" y="174" class="t">  ácido faseico → ácido dihidrofaseico (inativos)</text>
+  <text x="415" y="196" class="t">• conjugação reversível: <tspan font-weight="bold">ABA-glicosil éster</tspan></text>
+  <text x="415" y="212" class="t">  (reserva no vacúolo/apoplasto; β-glicosidase libera)</text>
+
+  <rect x="40" y="245" width="640" height="125" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="267" text-anchor="middle" class="tb">Papéis principais (o "hormônio do estresse e da dormência")</text>
+  <text x="55" y="289" class="t">• Fechamento estomático e tolerância à seca / frio / salinidade (regula centenas de genes de estresse: LEA, RD29...)</text>
+  <text x="55" y="307" class="t">• Maturação da semente: acúmulo de reservas, proteínas LEA, tolerância à dessecação, IMPOSIÇÃO da dormência</text>
+  <text x="55" y="325" class="t">• Inibe a germinação (antagonista da GA) e a floração precoce; dormência de gemas no outono</text>
+  <text x="55" y="343" class="t">• Sob seca moderada: FAVORECE crescimento da raiz e inibe o da parte aérea (ajuste da razão)</text>
+  <text x="55" y="361" class="t">• "abscísico" é um nome enganoso: o ABA NÃO é o principal indutor de abscisão (esse é o etileno)</text>
+</svg>

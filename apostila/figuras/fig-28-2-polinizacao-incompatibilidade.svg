@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Polinização e barreiras à autofecundação</text>
+
+  <rect x="20" y="34" width="340" height="150" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="190" y="52" text-anchor="middle" class="tb" fill="#e08a2e">Síndromes de polinização</text>
+  <text x="33" y="72" class="t">• BIÓTICA (zoofilia): abelha (azul/amarelo, néctar, guia de mel),</text>
+  <text x="33" y="88" class="t">  ave (vermelho, sem cheiro, muito néctar), morcego/mariposa</text>
+  <text x="33" y="104" class="t">  (branco, noturno, cheiro forte), mosca (cor/cheiro de carniça)</text>
+  <text x="33" y="122" class="t">• ABIÓTICA: anemofilia (vento: gramíneas, pínus — pólen leve,</text>
+  <text x="33" y="138" class="t">  estigma plumoso, sem pétala/néctar); hidrofilia (rara)</text>
+  <text x="33" y="158" class="t">recompensas: néctar, pólen, óleo, resina, calor, engano (orquídeas)</text>
+  <text x="33" y="176" class="t">coevolução planta–polinizador; "serviço ecossistêmico" agrícola</text>
+
+  <rect x="20" y="194" width="340" height="190" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="190" y="212" text-anchor="middle" class="tb" fill="#2f6fb0">Interação pólen–pistilo (etapas)</text>
+  <text x="33" y="232" class="t">1. adesão e HIDRATAÇÃO do grão no estigma (reconhecimento)</text>
+  <text x="33" y="248" class="t">2. germinação → TUBO POLÍNICO (crescimento apical, muito rápido)</text>
+  <text x="33" y="264" class="t">3. crescimento pelo estilete (guiado por gradientes: Ca²⁺, GABA,</text>
+  <text x="33" y="280" class="t">   peptídeos LURE das sinérgides)</text>
+  <text x="33" y="296" class="t">4. entrada no óvulo pela micrópila → descarga das espermáticas</text>
+  <text x="33" y="316" class="t">tubo: parede de calose, tampões de calose atrás do ápice,</text>
+  <text x="33" y="332" class="t">vesículas de parede no ápice (exocitose dirigida por Ca²⁺ e ROP)</text>
+  <text x="33" y="352" class="t">competição entre tubos ("corrida") → seleção de pólen</text>
+  <text x="33" y="370" class="t">"double fertilization recovery": 2º tubo se o 1º falha</text>
+
+  <rect x="380" y="34" width="320" height="350" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="540" y="52" text-anchor="middle" class="tb" fill="#2f7d3b">Autoincompatibilidade (AI) — evita autofecundação</text>
+  <text x="393" y="74" class="t">controlada pelo LOCO S (múltiplos alelos). Pólen com alelo S</text>
+  <text x="393" y="90" class="t">igual a um dos alelos do pistilo → REJEITADO.</text>
+  <text x="393" y="116" class="tb">AI GAMETOFÍTICA (GSI) — ex.: Solanaceae, Rosaceae, Papaver</text>
+  <text x="393" y="132" class="t">• o alelo S do PRÓPRIO grão (haploide) define</text>
+  <text x="393" y="148" class="t">• pistilo secreta S-RNase → DEGRADA o RNA do tubo "próprio"</text>
+  <text x="393" y="164" class="t">  (tubos "não próprios" protegem seu RNA via SLF/F-box)</text>
+  <text x="393" y="180" class="t">• Papaver: via de Ca²⁺ → morte celular programada do tubo</text>
+  <text x="393" y="204" class="tb">AI ESPOROFÍTICA (SSI) — ex.: Brassicaceae, Asteraceae</text>
+  <text x="393" y="220" class="t">• o fenótipo do pólen é dado pelo GENÓTIPO (2n) da planta-pai</text>
+  <text x="393" y="236" class="t">• proteína SP11/SCR na exina + receptor SRK no estigma →</text>
+  <text x="393" y="252" class="t">  bloqueia a HIDRATAÇÃO do grão (rejeição na superfície)</text>
+  <text x="393" y="278" class="t">Outras estratégias contra autofecundação:</text>
+  <text x="393" y="294" class="t">• dicogamia (protandria/protoginia — maturação em tempos diferentes)</text>
+  <text x="393" y="310" class="t">• hercogamia (separação espacial de anteras e estigma)</text>
+  <text x="393" y="326" class="t">• heterostilia (distilia: pin/thrum)  • dioicia (plantas separadas)</text>
+  <text x="393" y="348" class="t">Autogamia (obrigatória em algumas: trigo, ervilha, tomate) →</text>
+  <text x="393" y="364" class="t">garante semente sem polinizador, mas reduz variabilidade</text>
+</svg>

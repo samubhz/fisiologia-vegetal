@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="26" text-anchor="middle" class="tb" font-size="18">Uma célula vegetal, três genomas</text>
+
+  <rect x="40" y="50" width="640" height="300" rx="12" fill="#f6fbf7" stroke="#2f7d3b" stroke-width="4"/>
+
+  <!-- nuclear -->
+  <circle cx="180" cy="180" r="70" fill="#f4eefa" stroke="#7b4ea3" stroke-width="3"/>
+  <text x="180" y="150" text-anchor="middle" class="tb" fill="#7b4ea3">Genoma NUCLEAR</text>
+  <text x="180" y="172" text-anchor="middle" class="t">~25 000–60 000 genes</text>
+  <text x="180" y="190" text-anchor="middle" class="t">linear, histonas, íntrons</text>
+  <text x="180" y="208" text-anchor="middle" class="t">herança biparental</text>
+  <text x="180" y="226" text-anchor="middle" class="t">a maior parte das proteínas</text>
+
+  <!-- chloroplast -->
+  <ellipse cx="400" cy="150" rx="80" ry="45" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="3"/>
+  <text x="400" y="140" text-anchor="middle" class="tb" fill="#2f7d3b">Genoma do CLOROPLASTO</text>
+  <text x="400" y="160" text-anchor="middle" class="t">circular, ~120–130 genes (fotossíntese)</text>
+  <text x="400" y="178" text-anchor="middle" class="t">herança materna · ribossomo 70S</text>
+
+  <!-- mito -->
+  <ellipse cx="420" cy="270" rx="80" ry="42" fill="#fdf1e6" stroke="#e08a2e" stroke-width="3"/>
+  <text x="420" y="262" text-anchor="middle" class="tb" fill="#e08a2e">Genoma MITOCONDRIAL</text>
+  <text x="420" y="282" text-anchor="middle" class="t">circular/complexo, respiração</text>
+  <text x="420" y="300" text-anchor="middle" class="t">herança materna (em geral)</text>
+
+  <text x="600" y="170" text-anchor="middle" class="t">Muitas proteínas das</text>
+  <text x="600" y="188" text-anchor="middle" class="t">organelas são codificadas</text>
+  <text x="600" y="206" text-anchor="middle" class="t">no NÚCLEO e importadas</text>
+  <text x="600" y="224" text-anchor="middle" class="t">(ex.: pequena subunidade</text>
+  <text x="600" y="242" text-anchor="middle" class="t">da Rubisco).</text>
+
+  <text x="360" y="382" text-anchor="middle" class="t">Genomas de plantas variam &gt; 2000× em tamanho; poliploidia é comum (trigo é hexaploide).</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}.lead{stroke:#5b6470;stroke-width:1}</style>
+  <text x="360" y="26" text-anchor="middle" class="tb" font-size="18">A célula vegetal: o que a torna diferente da animal</text>
+
+  <!-- cell wall -->
+  <rect x="150" y="55" width="420" height="380" rx="10" fill="#eafaef" stroke="#2f7d3b" stroke-width="9"/>
+  <!-- plasma membrane -->
+  <rect x="163" y="68" width="394" height="354" rx="6" fill="#f6fbf7" stroke="#2f7d3b" stroke-width="1.5" stroke-dasharray="3 2"/>
+
+  <!-- vacuole -->
+  <rect x="250" y="130" width="240" height="230" rx="16" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2.5"/>
+  <text x="370" y="250" text-anchor="middle" class="tb" fill="#2f6fb0">Vacúolo central</text>
+  <text x="370" y="268" text-anchor="middle" class="t" fill="#2f6fb0">(até 90% do volume; turgor, estoque, pH)</text>
+
+  <!-- nucleus -->
+  <circle cx="205" cy="150" r="34" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2.5"/>
+  <circle cx="205" cy="150" r="12" fill="#d9c4ec"/>
+  <text x="205" y="200" text-anchor="middle" class="t">núcleo</text>
+
+  <!-- chloroplasts -->
+  <ellipse cx="520" cy="150" rx="30" ry="18" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
+  <line x1="500" y1="150" x2="540" y2="150" stroke="#2f7d3b" stroke-width="1"/>
+  <line x1="500" y1="144" x2="540" y2="144" stroke="#2f7d3b" stroke-width="1"/>
+  <line x1="500" y1="156" x2="540" y2="156" stroke="#2f7d3b" stroke-width="1"/>
+  <text x="520" y="188" text-anchor="middle" class="t">cloroplasto (plastídio)</text>
+
+  <!-- mitochondria -->
+  <ellipse cx="300" cy="400" rx="22" ry="12" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="300" y="425" text-anchor="middle" class="t">mitocôndria</text>
+
+  <!-- ER / golgi -->
+  <path d="M420 380 q20 -10 40 0 q-20 10 0 20 q-20 -10 -40 0" fill="none" stroke="#5b6470" stroke-width="2"/>
+  <text x="450" y="420" text-anchor="middle" class="t">RE / complexo de Golgi</text>
+
+  <!-- plasmodesmata -->
+  <line x1="150" y1="250" x2="120" y2="250" stroke="#2f7d3b" stroke-width="4"/>
+  <circle cx="150" cy="250" r="4" fill="#7b4ea3"/>
+  <text x="60" y="240" class="t">plasmodesmos</text>
+  <text x="60" y="255" class="t">(conectam o</text>
+  <text x="60" y="270" class="t">simplasto)</text>
+
+  <!-- labels right -->
+  <text x="590" y="240" class="tb" fill="#2f7d3b">Parede celular</text>
+  <text x="590" y="256" class="t">celulose; dá forma,</text>
+  <text x="590" y="271" class="t">resiste ao turgor</text>
+  <text x="590" y="300" class="tb" fill="#2f7d3b">Membrana plasmática</text>
+  <text x="590" y="316" class="t">controla o que entra/sai</text>
+
+  <rect x="60" y="450" width="600" height="56" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="470" text-anchor="middle" class="tb">Exclusivos vegetais: parede celular · vacúolo central · plastídios (cloroplasto,</text>
+  <text x="360" y="490" text-anchor="middle" class="tb">amiloplasto, cromoplasto) · plasmodesmos. Sem centríolos e sem lisossomos típicos.</text>
+</svg>

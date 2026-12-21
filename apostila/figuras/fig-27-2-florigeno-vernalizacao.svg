@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">O florígeno (FT) e a vernalização</text>
+
+  <!-- leaf -->
+  <ellipse cx="130" cy="120" rx="90" ry="45" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="130" y="80" text-anchor="middle" class="tb" fill="#2f7d3b">FOLHA (percebe o fotoperíodo)</text>
+  <text x="130" y="112" text-anchor="middle" class="t">relógio circadiano + luz →</text>
+  <text x="130" y="128" text-anchor="middle" class="t">proteína <tspan font-weight="bold">CO</tspan> só é estável se a</text>
+  <text x="130" y="144" text-anchor="middle" class="t">luz coincide com o pico de CO</text>
+  <text x="130" y="160" text-anchor="middle" class="t">("modelo de coincidência externa")</text>
+
+  <text x="130" y="190" text-anchor="middle" class="t">CO ativa o gene <tspan font-weight="bold">FT</tspan></text>
+  <text x="130" y="206" text-anchor="middle" class="t">FT (proteína pequena) entra no floema</text>
+
+  <!-- phloem arrow -->
+  <line x1="220" y1="120" x2="470" y2="120" stroke="#7b4ea3" stroke-width="4" marker-end="url(#a)"/>
+  <text x="345" y="110" text-anchor="middle" class="t" fill="#7b4ea3">FT viaja pelo FLOEMA até o ápice</text>
+
+  <!-- SAM -->
+  <circle cx="530" cy="120" r="55" fill="#dff0e4" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="530" y="90" text-anchor="middle" class="tb">ÁPICE (SAM)</text>
+  <text x="530" y="118" text-anchor="middle" class="t">FT + <tspan font-weight="bold">FD</tspan> →</text>
+  <text x="530" y="134" text-anchor="middle" class="t">ativa AP1, SOC1, LFY</text>
+  <text x="530" y="150" text-anchor="middle" class="t">→ meristema vira FLORAL</text>
+  <text x="530" y="200" text-anchor="middle" class="t">("evocação floral" — irreversível)</text>
+
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#7b4ea3"/></marker></defs>
+
+  <rect x="30" y="230" width="660" height="160" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="252" text-anchor="middle" class="tb">Vernalização (frio prolongado que HABILITA a floração)</text>
+  <text x="45" y="273" class="t">• muitas plantas de inverno (trigo/centeio de inverno, beterraba, cenoura, couve) só florescem APÓS semanas de frio (0–10 °C).</text>
+  <text x="45" y="291" class="t">• o frio SILENCIA epigeneticamente o repressor floral <tspan font-weight="bold">FLC</tspan> (em Arabidopsis): VIN3 + complexo PRC2 → metilação H3K27 → FLC "desligado".</text>
+  <text x="45" y="309" class="t">• o estado silenciado é MANTIDO por mitoses após o inverno (memória celular) — mas é REINICIADO na próxima geração (nova semente).</text>
+  <text x="45" y="327" class="t">• com FLC desligado, os genes CO→FT e SOC1 podem agir → a planta responde ao dia longo da primavera e floresce.</text>
+  <text x="45" y="349" class="t">• percepção do frio: na PRÓPRIA planta (ápice/folhas), não na semente. NÃO é o mesmo que estratificação (dormência de semente).</text>
+  <text x="45" y="371" class="t">• GA pode substituir parcialmente a vernalização em algumas espécies. "Devernalização": calor logo após o frio anula o efeito.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">Semente oleaginosa germinando: gordura → açúcar</text>
+
+  <rect x="30" y="45" width="150" height="80" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="105" y="66" text-anchor="middle" class="tb" fill="#e08a2e">CORPO LIPÍDICO</text>
+  <text x="105" y="86" text-anchor="middle" class="t">triacilglicerol (TAG)</text>
+  <text x="105" y="104" text-anchor="middle" class="t">lipase → glicerol + 3 ácidos graxos</text>
+
+  <line x1="180" y1="85" x2="225" y2="85" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="225" y="45" width="180" height="110" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="315" y="66" text-anchor="middle" class="tb" fill="#2f7d3b">GLIOXISSOMO</text>
+  <text x="315" y="86" text-anchor="middle" class="t">β-oxidação: ácido graxo →</text>
+  <text x="315" y="102" text-anchor="middle" class="t">acetil-CoA (+ NADH, sem ATP direto)</text>
+  <text x="315" y="122" text-anchor="middle" class="t">CICLO DO GLIOXILATO:</text>
+  <text x="315" y="138" text-anchor="middle" class="t">2 acetil-CoA → succinato</text>
+  <text x="315" y="152" text-anchor="middle" class="t">(isocitrato-liase, malato-sintase)</text>
+
+  <line x1="405" y1="100" x2="450" y2="100" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="450" y="55" width="150" height="90" rx="8" fill="#fce9d6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="525" y="76" text-anchor="middle" class="tb">MITOCÔNDRIA</text>
+  <text x="525" y="96" text-anchor="middle" class="t">succinato → malato →</text>
+  <text x="525" y="112" text-anchor="middle" class="t">oxaloacetato</text>
+  <text x="525" y="130" text-anchor="middle" class="t">(parte do ciclo de Krebs)</text>
+
+  <line x1="525" y1="145" x2="525" y2="185" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="360" y="185" width="330" height="90" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="525" y="206" text-anchor="middle" class="tb" fill="#2f6fb0">CITOSOL — GLICONEOGÊNESE</text>
+  <text x="525" y="226" text-anchor="middle" class="t">oxaloacetato → PEP (PEP-carboxiquinase) →</text>
+  <text x="525" y="242" text-anchor="middle" class="t">... → frutose-6-P → glicose-6-P → <tspan font-weight="bold">SACAROSE</tspan></text>
+  <text x="525" y="262" text-anchor="middle" class="t">(via glicolítica "de trás para frente")</text>
+
+  <path d="M360 230 q-160 20 -230 -80" stroke="#7b4ea3" stroke-width="2" fill="none" marker-end="url(#b)"/>
+  <rect x="30" y="185" width="300" height="90" rx="8" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+  <text x="180" y="206" text-anchor="middle" class="tb" fill="#7b4ea3">EIXO EMBRIONÁRIO (dreno)</text>
+  <text x="180" y="226" text-anchor="middle" class="t">sacarose transportada pelo floema</text>
+  <text x="180" y="242" text-anchor="middle" class="t">→ energia + esqueletos de C para</text>
+  <text x="180" y="258" text-anchor="middle" class="t">o crescimento da plântula no escuro</text>
+
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker>
+    <marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#7b4ea3"/></marker>
+  </defs>
+
+  <rect x="30" y="295" width="660" height="120" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="317" text-anchor="middle" class="tb">Pontos que caem na prova</text>
+  <text x="45" y="338" class="t">• O <tspan font-weight="bold">ciclo do glioxilato</tspan> é a "ponte" que converte gordura em açúcar — os animais NÃO têm (não engordam vira glicose líquida).</text>
+  <text x="45" y="356" class="t">• Duas enzimas exclusivas: <tspan font-weight="bold">isocitrato-liase</tspan> e <tspan font-weight="bold">malato-sintase</tspan> (marcadores do glioxissomo).</text>
+  <text x="45" y="374" class="t">• Atravessa 3 compartimentos: glioxissomo → mitocôndria → citosol. O glioxissomo depois se converte em peroxissomo foliar.</text>
+  <text x="45" y="392" class="t">• Sementes amiláceas (cereais) usam <tspan font-weight="bold">amilases</tspan> (α e β) no endosperma, ativadas por giberelina (Módulo 24).</text>
+  <text x="45" y="408" class="t">• β-oxidação vegetal ocorre no glioxissomo/peroxissomo (não na mitocôndria como nos animais).</text>
+</svg>

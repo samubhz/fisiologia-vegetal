@@ -380,7 +380,7 @@
     }
 
     /* Demais páginas: bloco "Livros recomendados" antes do rodapé / paginação */
-    if (slug === "livros" || slug === "glossario" || slug === "progresso") return;
+    if (slug === "livros" || slug === "glossario" || slug === "progresso" || slug === "apostila") return;
     var books = booksForSlug(slug);
     if (!books.length) return;
 

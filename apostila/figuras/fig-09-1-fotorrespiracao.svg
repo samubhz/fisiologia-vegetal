@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 440" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18">Fotorrespiração (ciclo C2 oxidativo): o "erro" da Rubisco custa caro</text>
+
+  <!-- start -->
+  <rect x="20" y="60" width="200" height="70" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="120" y="82" text-anchor="middle" class="tb" fill="#2f7d3b">CLOROPLASTO</text>
+  <text x="120" y="102" text-anchor="middle" class="t">RuBP + O₂ →[Rubisco]</text>
+  <text x="120" y="118" text-anchor="middle" class="t">1 3-PGA (3C) + 1 <tspan font-weight="bold">2-fosfoglicolato</tspan> (2C)</text>
+
+  <line x1="120" y1="130" x2="120" y2="170" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="20" y="170" width="200" height="60" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="120" y="192" text-anchor="middle" class="t">2-fosfoglicolato → glicolato</text>
+  <text x="120" y="210" text-anchor="middle" class="t">(fosfatase; glicolato sai)</text>
+
+  <line x1="220" y1="200" x2="270" y2="200" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="270" y="150" width="200" height="110" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="370" y="172" text-anchor="middle" class="tb" fill="#e08a2e">PEROXISSOMO</text>
+  <text x="370" y="192" text-anchor="middle" class="t">glicolato →(O₂)→ glioxilato</text>
+  <text x="370" y="208" text-anchor="middle" class="t">+ H₂O₂ (catalase decompõe)</text>
+  <text x="370" y="226" text-anchor="middle" class="t">glioxilato + amino → glicina</text>
+  <text x="370" y="244" text-anchor="middle" class="t">(2 glicina seguem →)</text>
+
+  <line x1="470" y1="205" x2="520" y2="205" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="520" y="140" width="205" height="130" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="622" y="162" text-anchor="middle" class="tb" fill="#2f6fb0">MITOCÔNDRIA</text>
+  <text x="622" y="182" text-anchor="middle" class="t">2 glicina (2C) → 1 serina (3C)</text>
+  <text x="622" y="200" text-anchor="middle" class="t" fill="#c0392b">+ 1 CO₂ liberado</text>
+  <text x="622" y="216" text-anchor="middle" class="t" fill="#c0392b">+ 1 NH₃ liberado</text>
+  <text x="622" y="234" text-anchor="middle" class="t">(NH₃ é recuperado gastando</text>
+  <text x="622" y="250" text-anchor="middle" class="t">ATP + ferredoxina no cloroplasto)</text>
+
+  <!-- return -->
+  <path d="M622 270 q-40 90 -300 90 q-200 0 -222 -140" stroke="#5b6470" stroke-width="2" fill="none" marker-end="url(#a)" stroke-dasharray="5 4"/>
+  <text x="370" y="352" text-anchor="middle" class="t">serina → glicerato → (volta ao cloroplasto) → 3-PGA (recupera 3 dos 4 C)</text>
+
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+
+  <rect x="20" y="375" width="705" height="58" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="372" y="395" text-anchor="middle" class="tb">Saldo: de 2 glicolato (4C) recupera-se 1 3-PGA (3C) — perde-se 25% do carbono como CO₂; gasta ATP e poder redutor.</text>
+  <text x="372" y="414" text-anchor="middle" class="t">Piora com CALOR (O₂ mais solúvel que CO₂; Rubisco menos seletiva) e com estômato fechado (CO₂ interno baixo). Reduz a fotossíntese líquida em ~20–30% nas C3.</text>
+</svg>

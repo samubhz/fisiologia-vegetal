@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Câmbio vascular: uma fábrica bidirecional de tecido</text>
+
+  <!-- cross section rings -->
+  <g transform="translate(180,190)">
+    <circle r="150" fill="#f0e6d2" stroke="#8a6d3b" stroke-width="2"/>
+    <circle r="150" fill="none" stroke="#c8b58f"/>
+    <circle r="120" fill="#e7d9bd" stroke="#c8b58f"/>
+    <circle r="95" fill="#ddc9a4" stroke="#c8b58f"/>
+    <circle r="70" fill="#c9a878" stroke="#a8895f"/>
+    <circle r="40" fill="#a8895f"/>
+    <circle r="8" fill="#7a5f3c"/>
+    <text x="0" y="4" text-anchor="middle" class="t" fill="#fff">medula</text>
+    <circle r="122" fill="none" stroke="#2f7d3b" stroke-width="3" stroke-dasharray="3 3"/>
+  </g>
+  <text x="180" y="30" text-anchor="middle" class="tb">Corte transversal de um caule lenhoso</text>
+  <text x="345" y="70" class="t" fill="#2f7d3b">← CÂMBIO VASCULAR (fino, verde tracejado)</text>
+  <text x="345" y="90" class="t">para DENTRO: xilema 2º (LENHO) — acumula, forma anéis</text>
+  <text x="345" y="108" class="t">para FORA: floema 2º (líber) — fica junto à casca, é</text>
+  <text x="345" y="122" class="t">esmagado e renovado (não se acumula muito)</text>
+
+  <text x="345" y="150" class="tb">Dois tipos de célula inicial no câmbio:</text>
+  <text x="345" y="168" class="t">• iniciais FUSIFORMES (alongadas) → elementos</text>
+  <text x="345" y="182" class="t">  condutores e fibras (sistema axial)</text>
+  <text x="345" y="198" class="t">• iniciais RADIAIS → raios parenquimáticos (sistema</text>
+  <text x="345" y="212" class="t">  radial: transporte lateral, estoque, cicatrização)</text>
+
+  <text x="345" y="240" class="tb">Anéis de crescimento (clima sazonal):</text>
+  <text x="345" y="258" class="t">• LENHO INICIAL (primavera): vasos largos, parede fina</text>
+  <text x="345" y="274" class="t">• LENHO TARDIO (verão/outono): vasos estreitos, denso</text>
+  <text x="345" y="290" class="t">→ 1 anel ≈ 1 ano → DENDROCRONOLOGIA (clima do passado)</text>
+  <text x="345" y="308" class="t">• trópico úmido sem estação: anéis fracos ou ausentes</text>
+
+  <rect x="30" y="330" width="660" height="60" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="352" text-anchor="middle" class="t">Ativação: na primavera, a AUXINA do ápice (com giberelina e citocinina) reativa a divisão do câmbio.</text>
+  <text x="360" y="370" text-anchor="middle" class="t">Em eudicotiledôneas e gimnospermas há câmbio; a maioria das MONOCOTILEDÔNEAS NÃO tem crescimento secundário típico.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18">Gradiente eletroquímico: duas forças agem sobre um íon</text>
+
+  <!-- membrane -->
+  <rect x="340" y="50" width="30" height="320" fill="#e7edf2" stroke="#5b6470"/>
+  <text x="200" y="45" text-anchor="middle" class="tb">FORA (apoplasto)</text>
+  <text x="520" y="45" text-anchor="middle" class="tb">DENTRO (citosol)</text>
+
+  <!-- charges -->
+  <text x="300" y="90" class="t">potencial ≈ 0 mV</text>
+  <text x="400" y="90" class="t" fill="#c0392b">potencial ≈ −120 a −160 mV (negativo)</text>
+  <g fill="#c0392b" font-weight="bold" font-size="14">
+    <text x="470" y="130">–</text><text x="500" y="150">–</text><text x="450" y="170">–</text>
+    <text x="520" y="190">–</text><text x="480" y="210">–</text>
+  </g>
+
+  <!-- cation example -->
+  <circle cx="250" cy="150" r="12" fill="#2f6fb0"/><text x="250" y="154" text-anchor="middle" fill="#fff" font-size="10">K⁺</text>
+  <text x="150" y="200" class="tb" fill="#2f6fb0">Força 1 — QUÍMICA</text>
+  <text x="150" y="218" class="t">(gradiente de concentração)</text>
+  <text x="150" y="234" class="t">empurra o íon do lado</text>
+  <text x="150" y="250" class="t">concentrado para o diluído</text>
+
+  <text x="150" y="290" class="tb" fill="#c0392b">Força 2 — ELÉTRICA</text>
+  <text x="150" y="308" class="t">o interior negativo ATRAI</text>
+  <text x="150" y="324" class="t">cátions (K⁺, Ca²⁺) e</text>
+  <text x="150" y="340" class="t">REPELE ânions (NO₃⁻, Cl⁻)</text>
+
+  <g stroke="#2f6fb0" stroke-width="2" marker-end="url(#a)"><line x1="270" y1="150" x2="330" y2="150"/></g>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#2f6fb0"/></marker></defs>
+
+  <rect x="400" y="250" width="300" height="150" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="550" y="272" text-anchor="middle" class="tb">Equação de Nernst (25 °C)</text>
+  <text x="550" y="296" text-anchor="middle" class="t">E_ion = (−59 / z) · log₁₀ ([dentro]/[fora]) mV</text>
+  <text x="418" y="320" class="t">• Se o potencial de membrana (Vm) é MAIS</text>
+  <text x="418" y="336" class="t">  negativo que E_ion → o cátion entra passivamente.</text>
+  <text x="418" y="352" class="t">• Cátions costumam ENTRAR só por gradiente elétrico;</text>
+  <text x="418" y="368" class="t">  ânions precisam ser BOMBEADOS ou co-transportados</text>
+  <text x="418" y="384" class="t">  (entram contra os dois componentes da força).</text>
+</svg>

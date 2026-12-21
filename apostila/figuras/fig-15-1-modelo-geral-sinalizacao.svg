@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 380" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18">Modelo geral de transdução de sinal</text>
+
+  <g text-anchor="middle">
+    <rect x="20" y="60" width="120" height="70" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+    <text x="80" y="88" class="tb">SINAL</text>
+    <text x="80" y="106" class="t">luz, hormônio,</text>
+    <text x="80" y="120" class="t">frio, patógeno,</text>
+
+    <rect x="170" y="60" width="130" height="70" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="235" y="84" class="tb">PERCEPÇÃO</text>
+    <text x="235" y="102" class="t">receptor específico</text>
+    <text x="235" y="118" class="t">(membrana ou intracelular)</text>
+
+    <rect x="330" y="45" width="180" height="100" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="420" y="68" class="tb">TRANSDUÇÃO</text>
+    <text x="420" y="86" class="t">2ºs mensageiros (Ca²⁺, ROS, lipídeos)</text>
+    <text x="420" y="102" class="t">cascatas de quinases (MAPK, CDPK)</text>
+    <text x="420" y="118" class="t">proteínas G, fosfatases</text>
+    <text x="420" y="134" class="t">→ AMPLIFICAÇÃO do sinal</text>
+
+    <rect x="540" y="45" width="180" height="100" rx="8" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+    <text x="630" y="68" class="tb">RESPOSTA</text>
+    <text x="630" y="86" class="t">rápida: abrir canal, mover</text>
+    <text x="630" y="100" class="t">organela, mudar turgor</text>
+    <text x="630" y="118" class="t">lenta: fatores de transcrição</text>
+    <text x="630" y="132" class="t">→ mudar expressão gênica</text>
+  </g>
+  <g stroke="#5b6470" stroke-width="2" marker-end="url(#a)">
+    <line x1="140" y1="95" x2="168" y2="95"/>
+    <line x1="300" y1="95" x2="328" y2="95"/>
+    <line x1="510" y1="95" x2="538" y2="95"/>
+  </g>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+
+  <rect x="20" y="175" width="700" height="190" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="370" y="197" text-anchor="middle" class="tb">Princípios que caem na prova</text>
+  <text x="35" y="220" class="t">• <tspan font-weight="bold">Especificidade</tspan>: cada sinal tem receptor próprio; a resposta depende do repertório de proteínas da célula (contexto).</text>
+  <text x="35" y="240" class="t">• <tspan font-weight="bold">Amplificação</tspan>: 1 receptor ativa muitas enzimas → cada enzima gera muitos 2ºs mensageiros → resposta grande a estímulo pequeno.</text>
+  <text x="35" y="260" class="t">• <tspan font-weight="bold">Integração / cross-talk</tspan>: várias vias convergem nos mesmos alvos (Ca²⁺, MAPK, fatores de transcrição).</text>
+  <text x="35" y="280" class="t">• <tspan font-weight="bold">Reversibilidade e dessensibilização</tspan>: fosfatases desligam quinases; bombas removem Ca²⁺; o sistema "reseta".</text>
+  <text x="35" y="300" class="t">• <tspan font-weight="bold">Assinatura</tspan> do 2º mensageiro: a forma/duração do pulso de Ca²⁺ (amplitude, frequência, local) codifica QUAL resposta.</text>
+  <text x="35" y="320" class="t">• Muitas vias hormonais terminam na <tspan font-weight="bold">degradação de um repressor</tspan> pelo proteassomo (ver fig. 15.3).</text>
+  <text x="35" y="342" class="t">• Escalas de tempo: canais iônicos (ms–s) · fosforilação (s–min) · transcrição/tradução (min–h) · desenvolvimento (h–dias).</text>
+</svg>

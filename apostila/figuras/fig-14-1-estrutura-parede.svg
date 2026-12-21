@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 430" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18">Arquitetura da parede celular vegetal</text>
+
+  <!-- composite model -->
+  <rect x="30" y="45" width="360" height="230" rx="8" fill="#f6fbf7" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="210" y="66" text-anchor="middle" class="tb" fill="#2f7d3b">Modelo de compósito (parede primária)</text>
+  <!-- cellulose microfibrils -->
+  <line x1="55" y1="100" x2="365" y2="100" stroke="#2f7d3b" stroke-width="6"/>
+  <line x1="55" y1="150" x2="365" y2="150" stroke="#2f7d3b" stroke-width="6"/>
+  <line x1="55" y1="200" x2="365" y2="200" stroke="#2f7d3b" stroke-width="6"/>
+  <text x="380" y="104" class="t" fill="#2f7d3b">microfibrilas de</text>
+  <text x="380" y="118" class="t" fill="#2f7d3b">CELULOSE (β-1,4-glicana</text>
+  <text x="380" y="132" class="t" fill="#2f7d3b">cristalina) — resistência à tração</text>
+  <!-- hemicellulose tethers -->
+  <path d="M120 100 q20 25 0 50 M240 100 q-20 25 0 50 M180 150 q20 25 0 50 M300 150 q-20 25 0 50" stroke="#e08a2e" stroke-width="2" fill="none"/>
+  <text x="120" y="235" class="t" fill="#e08a2e">HEMICELULOSE (xiloglucana): amarra as microfibrilas</text>
+  <!-- pectin gel -->
+  <rect x="55" y="90" width="310" height="120" fill="#2f6fb0" opacity="0.08"/>
+  <text x="120" y="255" class="t" fill="#2f6fb0">PECTINA (gel hidratado, ácido galacturônico): matriz, porosidade, adesão, Ca²⁺</text>
+
+  <!-- layers -->
+  <rect x="420" y="45" width="290" height="230" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="565" y="66" text-anchor="middle" class="tb">Camadas (de fora p/ dentro)</text>
+  <rect x="440" y="80" width="250" height="26" fill="#e08a2e"/>
+  <text x="565" y="98" text-anchor="middle" fill="#fff" font-size="11">lamela média (pectina) — compartilhada</text>
+  <rect x="440" y="110" width="250" height="34" fill="#d7ead9"/>
+  <text x="565" y="131" text-anchor="middle" font-size="11">parede PRIMÁRIA (fina, extensível)</text>
+  <rect x="440" y="148" width="250" height="60" fill="#bfe3c9"/>
+  <text x="565" y="170" text-anchor="middle" font-size="11">parede SECUNDÁRIA (S1,S2,S3)</text>
+  <text x="565" y="186" text-anchor="middle" font-size="10">muita celulose + LIGNINA · só após parar de crescer</text>
+  <text x="565" y="202" text-anchor="middle" font-size="10">rígida, impermeável (xilema, esclerênquima)</text>
+  <line x1="440" y1="208" x2="690" y2="208" stroke="#2f7d3b" stroke-width="2" stroke-dasharray="3 2"/>
+  <text x="565" y="224" text-anchor="middle" font-size="10">↑ membrana plasmática ↑</text>
+  <text x="565" y="250" text-anchor="middle" class="t">célula: turgor empurra a parede de dentro</text>
+
+  <rect x="30" y="290" width="680" height="130" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="370" y="312" text-anchor="middle" class="tb">Funções da parede</text>
+  <text x="45" y="333" class="t">• Resiste ao turgor e dá forma · define o eixo de expansão · sustentação (com lignina)</text>
+  <text x="45" y="351" class="t">• Barreira e defesa (fragmentos de pectina/oligogalacturonídeos = sinais de alarme; calose sela feridas)</text>
+  <text x="45" y="369" class="t">• Adesão entre células (lamela média) · via apoplástica · reserva (parede de reserva em tâmara, café)</text>
+  <text x="45" y="387" class="t">• Reconhecimento (glicoproteínas AGP) · interface com micróbios (simbiontes e patógenos)</text>
+  <text x="45" y="405" class="t">Composição típica primária: ~30% celulose, ~30% hemicelulose, ~35% pectina, ~5% proteína (base seca)</text>
+</svg>

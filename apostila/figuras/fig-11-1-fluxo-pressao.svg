@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">Hipótese do fluxo de pressão (Münch): o floema é empurrado, não puxado</text>
+
+  <!-- source top -->
+  <rect x="80" y="50" width="240" height="90" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="200" y="72" text-anchor="middle" class="tb" fill="#2f7d3b">FONTE (folha madura)</text>
+  <text x="200" y="92" text-anchor="middle" class="t">carga ATIVA de sacarose no floema</text>
+  <text x="200" y="110" text-anchor="middle" class="t">Ψs cai → água entra do xilema → Ψp ALTO</text>
+  <text x="200" y="128" text-anchor="middle" class="t">(pressão de turgor ~0,8–1,5 MPa)</text>
+
+  <!-- sink bottom -->
+  <rect x="80" y="300" width="240" height="90" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="200" y="322" text-anchor="middle" class="tb" fill="#e08a2e">DRENO (raiz, fruto, gema)</text>
+  <text x="200" y="342" text-anchor="middle" class="t">descarga de sacarose (uso/estoque)</text>
+  <text x="200" y="360" text-anchor="middle" class="t">Ψs sobe → água sai p/ o xilema → Ψp BAIXO</text>
+  <text x="200" y="378" text-anchor="middle" class="t">(~0,1–0,5 MPa)</text>
+
+  <!-- phloem tube -->
+  <rect x="180" y="140" width="40" height="160" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+  <text x="200" y="225" text-anchor="middle" class="t" fill="#7b4ea3" transform="rotate(-90 200 225)">tubo crivado</text>
+  <line x1="200" y1="150" x2="200" y2="290" stroke="#7b4ea3" stroke-width="3" marker-end="url(#a)"/>
+  <text x="255" y="220" class="tb" fill="#7b4ea3">fluxo de massa</text>
+  <text x="255" y="238" class="t">da alta p/ a baixa pressão</text>
+  <text x="255" y="256" class="t">(gradiente de Ψp), levando</text>
+  <text x="255" y="274" class="t">açúcar + aminoácidos + sinais</text>
+
+  <!-- xylem return -->
+  <rect x="400" y="140" width="30" height="160" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <line x1="415" y1="290" x2="415" y2="150" stroke="#2f6fb0" stroke-width="3" marker-end="url(#b)"/>
+  <text x="470" y="220" class="tb" fill="#2f6fb0">xilema</text>
+  <text x="470" y="238" class="t">recircula a água de volta</text>
+  <text x="470" y="256" class="t">à fonte (puxada por transpiração)</text>
+
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#7b4ea3"/></marker>
+    <marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#2f6fb0"/></marker>
+  </defs>
+
+  <rect x="60" y="405" width="600" height="30" rx="6" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="425" text-anchor="middle" class="t">A célula gasta ATP só nas PONTAS (carga na fonte, descarga no dreno). O trajeto no meio é passivo (fluxo de massa).</text>
+</svg>

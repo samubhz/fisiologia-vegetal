@@ -127,7 +127,7 @@
 
   /* ---------- pílula de progresso no cabeçalho ---------- */
   function progressoHref() {
-    return (location.pathname.indexOf("/modulos/") >= 0 ? "../" : "") + "progresso.html";
+    return (/\/(modulos|apostila)\//.test(location.pathname) ? "../" : "") + "progresso.html";
   }
   function refreshPill() {
     var pill = document.querySelector(".progress-pill");

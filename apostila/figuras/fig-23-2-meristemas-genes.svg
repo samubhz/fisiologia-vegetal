@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Os meristemas apicais e os circuitos que os mantêm</text>
+
+  <!-- SAM -->
+  <rect x="20" y="40" width="340" height="330" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="190" y="60" text-anchor="middle" class="tb" fill="#2f7d3b">Meristema apical CAULINAR (SAM)</text>
+  <ellipse cx="190" cy="120" rx="80" ry="45" fill="#dff0e4" stroke="#2f7d3b"/>
+  <text x="190" y="100" text-anchor="middle" class="t">zona central (células-tronco lentas)</text>
+  <text x="190" y="135" text-anchor="middle" class="t">zona periférica → primórdios de folha</text>
+  <text x="190" y="150" text-anchor="middle" class="t">zona medular → medula/caule</text>
+  <text x="35" y="195" class="t">Camadas: L1 (→ epiderme), L2, L3 (corpo)</text>
+  <text x="35" y="220" class="tb">Circuito WUS ⇄ CLV (retroalimentação):</text>
+  <text x="35" y="238" class="t">• centro organizador expressa <tspan font-weight="bold">WUSCHEL (WUS)</tspan></text>
+  <text x="35" y="254" class="t">• WUS mantém as células-tronco e induz <tspan font-weight="bold">CLV3</tspan></text>
+  <text x="35" y="270" class="t">• CLV3 (peptídeo) → receptor CLV1 → <tspan font-weight="bold">reprime WUS</tspan></text>
+  <text x="35" y="286" class="t">→ tamanho do meristema fica ESTÁVEL (homeostase)</text>
+  <text x="35" y="308" class="t"><tspan font-weight="bold">STM (KNOX)</tspan>: impede diferenciação precoce (mantém indiviso)</text>
+  <text x="35" y="326" class="t"><tspan font-weight="bold">citocinina</tspan> promove, <tspan font-weight="bold">auxina</tspan> posiciona os primórdios (PIN1)</text>
+  <text x="35" y="348" class="t">mutante clv: meristema GIGANTE (fasciação); mutante wus/stm: meristema aborta</text>
+
+  <!-- RAM -->
+  <rect x="380" y="40" width="320" height="330" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="540" y="60" text-anchor="middle" class="tb" fill="#2f6fb0">Meristema apical RADICULAR (RAM)</text>
+  <text x="395" y="86" class="t">• <tspan font-weight="bold">centro quiescente (QC)</tspan>: 4 células que quase não</text>
+  <text x="395" y="102" class="t">  se dividem; "organizam" as iniciais ao redor</text>
+  <text x="395" y="122" class="t">• <tspan font-weight="bold">WOX5</tspan> no QC (equivalente do WUS) mantém as iniciais</text>
+  <text x="395" y="142" class="t">• <tspan font-weight="bold">máximo de auxina</tspan> no QC/coifa (PIN convergentes) →</text>
+  <text x="395" y="158" class="t">  define o polo e a zona de divisão</text>
+  <text x="395" y="178" class="t">• zonas ao longo da raiz: divisão → alongamento →</text>
+  <text x="395" y="194" class="t">  maturação (pelos radiculares, xilema diferenciado)</text>
+  <text x="395" y="216" class="t">• <tspan font-weight="bold">coifa</tspan>: protege + percebe gravidade (estatólitos) +</text>
+  <text x="395" y="232" class="t">  secreta mucilagem</text>
+  <text x="395" y="252" class="t">• citocinina promove a DIFERENCIAÇÃO na zona de</text>
+  <text x="395" y="268" class="t">  transição → limita o tamanho do meristema</text>
+  <text x="395" y="290" class="tb">Meristemas laterais (2º crescimento — Mód. 26):</text>
+  <text x="395" y="308" class="t">câmbio vascular e felogênio</text>
+  <text x="395" y="330" class="t">Meristemas intercalares: base dos entrenós/folhas</text>
+  <text x="395" y="346" class="t">das gramíneas (rebrota após corte/pastejo)</text>
+</svg>

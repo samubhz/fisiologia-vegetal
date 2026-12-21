@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">A periderme substitui a epiderme — e o que é "casca"</text>
+
+  <!-- layered diagram -->
+  <g transform="translate(40,45)">
+    <rect x="0" y="0" width="260" height="26" fill="#8a6d3b"/>
+    <text x="130" y="18" text-anchor="middle" fill="#fff" font-size="11">SÚBER / felema (cortiça) — células mortas, SUBERINA, impermeável</text>
+    <rect x="0" y="26" width="260" height="20" fill="#2f7d3b"/>
+    <text x="130" y="40" text-anchor="middle" fill="#fff" font-size="11">FELOGÊNIO (câmbio da casca) — meristema lateral</text>
+    <rect x="0" y="46" width="260" height="20" fill="#bfe3c9"/>
+    <text x="130" y="60" text-anchor="middle" font-size="11">FELODERME — parênquima vivo (p/ dentro)</text>
+  </g>
+  <text x="170" y="130" text-anchor="middle" class="tb">PERIDERME = súber + felogênio + feloderme</text>
+
+  <text x="330" y="60" class="t">• 1º felogênio: surge na epiderme ou no córtex externo</text>
+  <text x="330" y="78" class="t">• a epiderme (sem crescer) racha e morre → é substituída</text>
+  <text x="330" y="96" class="t">• LENTICELAS: aberturas na periderme p/ trocas gasosas</text>
+  <text x="330" y="114" class="t">  (as "pintinhas" na casca; substituem os estômatos)</text>
+  <text x="330" y="140" class="t">• novos felogênios surgem mais para dentro ao longo</text>
+  <text x="330" y="156" class="t">  dos anos → peridermes sucessivas + floema morto =</text>
+  <text x="330" y="172" class="t">  RITIDOMA (a casca externa "de verdade", que descama)</text>
+
+  <rect x="30" y="200" width="660" height="80" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="222" text-anchor="middle" class="tb">Definição de CASCA (bark)</text>
+  <text x="45" y="243" class="t">CASCA = TUDO que está por FORA do câmbio vascular = floema secundário (vivo, interno) + peridermes + ritidoma (externo).</text>
+  <text x="45" y="261" class="t">"Casca interna" (floema funcional) × "casca externa" (ritidoma, tecidos mortos). Anelar o tronco remove a casca → mata a árvore.</text>
+  <text x="45" y="277" class="t">Cortiça comercial: felema do sobreiro (Quercus suber), extraído a cada ~9 anos sem matar a árvore.</text>
+
+  <rect x="30" y="292" width="660" height="80" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="314" text-anchor="middle" class="tb">Funções da periderme</text>
+  <text x="45" y="335" class="t">• Barreira à água (suberina + ceras) e a patógenos/insetos · isolamento térmico (proteção contra fogo em espécies de savana)</text>
+  <text x="45" y="353" class="t">• Cicatrização de feridas (periderme de ferida) · zona de abscisão de ramos · impede perda de água pelo caule velho</text>
+  <text x="45" y="369" class="t">• Trocas gasosas controladas pelas lenticelas (importante em raízes e caules submersos → aerênquima + lenticelas hipertróficas)</text>
+</svg>

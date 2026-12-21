@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">Biossíntese do etileno (via de Yang)</text>
+
+  <g text-anchor="middle">
+    <rect x="30" y="55" width="120" height="44" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="90" y="73" class="tb">Metionina</text>
+    <text x="90" y="90" class="t">(aminoácido)</text>
+
+    <rect x="190" y="55" width="120" height="44" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="250" y="73" class="tb">SAM</text>
+    <text x="250" y="90" class="t">(S-adenosil-Met)</text>
+
+    <rect x="350" y="55" width="150" height="44" rx="6" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+    <text x="425" y="73" class="tb">ACC</text>
+    <text x="425" y="90" class="t">(ác. 1-aminociclopropano-1-carboxílico)</text>
+
+    <rect x="540" y="55" width="150" height="44" rx="6" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="615" y="73" class="tb">ETILENO</text>
+    <text x="615" y="90" class="t">C₂H₄ (gás)</text>
+  </g>
+  <g stroke="#5b6470" stroke-width="2" marker-end="url(#a)">
+    <line x1="150" y1="77" x2="188" y2="77"/>
+    <line x1="310" y1="77" x2="348" y2="77"/>
+    <line x1="500" y1="77" x2="538" y2="77"/>
+  </g>
+  <text x="330" y="122" text-anchor="middle" class="t" fill="#c0392b">ACC-SINTASE (ACS) — passo LIMITANTE e MUITO regulado</text>
+  <text x="330" y="138" text-anchor="middle" class="t">(induzida por: auxina alta, ferida, frio, seca, amadurecimento, patógeno, o próprio etileno)</text>
+  <text x="615" y="122" text-anchor="middle" class="t" fill="#c0392b">ACC-OXIDASE (ACO) — precisa de O₂</text>
+  <text x="615" y="138" text-anchor="middle" class="t">(por isso alagamento/anoxia bloqueia a última etapa na raiz</text>
+  <text x="615" y="152" text-anchor="middle" class="t">e o ACC sobe pelo xilema p/ virar etileno na parte aérea)</text>
+
+  <!-- Yang cycle -->
+  <circle cx="200" cy="230" r="55" fill="none" stroke="#7b4ea3" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="200" y="228" text-anchor="middle" class="tb" fill="#7b4ea3">Ciclo de Yang</text>
+  <text x="200" y="246" text-anchor="middle" class="t" fill="#7b4ea3">recicla o enxofre (MTA →</text>
+  <text x="200" y="262" text-anchor="middle" class="t" fill="#7b4ea3">... → metionina)</text>
+  <text x="200" y="300" text-anchor="middle" class="t">permite alta produção de etileno sem esgotar o pool de Met</text>
+
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+
+  <rect x="330" y="185" width="360" height="150" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="510" y="207" text-anchor="middle" class="tb">Sistema 1 × Sistema 2 (amadurecimento)</text>
+  <text x="345" y="228" class="t">• <tspan font-weight="bold">Sistema 1</tspan>: basal, autoinibitório — vegetativo e frutos não climatéricos</text>
+  <text x="345" y="248" class="t">• <tspan font-weight="bold">Sistema 2</tspan>: autocatalítico (etileno induz ACS/ACO) —</text>
+  <text x="345" y="264" class="t">  dispara o <tspan font-weight="bold">pico climatérico</tspan> (banana, tomate, maçã, abacate)</text>
+  <text x="345" y="288" class="t">Inibidores/manejo: <tspan font-weight="bold">AVG, AOA</tspan> (inibem ACS); <tspan font-weight="bold">Co²⁺, baixa O₂</tspan> (inibem ACO);</text>
+  <text x="345" y="304" class="t"><tspan font-weight="bold">1-MCP</tspan> (bloqueia o receptor); atmosfera controlada (↑CO₂, ↓O₂) na câmara fria</text>
+  <text x="345" y="322" class="t">Fonte comercial: <tspan font-weight="bold">ethephon (ácido 2-cloroetilfosfônico)</tspan> libera etileno na planta</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18">Ferramentas para estudar a fisiologia molecular da planta</text>
+
+  <g>
+    <rect x="30" y="45" width="210" height="115" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="135" y="66" text-anchor="middle" class="tb">Arabidopsis thaliana</text>
+    <text x="135" y="86" text-anchor="middle" class="t">planta-modelo: ciclo ~6 sem.,</text>
+    <text x="135" y="102" text-anchor="middle" class="t">genoma pequeno (~135 Mb),</text>
+    <text x="135" y="118" text-anchor="middle" class="t">muitas sementes, transformável.</text>
+    <text x="135" y="138" text-anchor="middle" class="t">Também: milho, arroz, tomate</text>
+  </g>
+  <g>
+    <rect x="255" y="45" width="210" height="115" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="360" y="66" text-anchor="middle" class="tb">Transformação genética</text>
+    <text x="360" y="86" text-anchor="middle" class="t">Agrobacterium tumefaciens</text>
+    <text x="360" y="102" text-anchor="middle" class="t">insere o T-DNA no genoma;</text>
+    <text x="360" y="118" text-anchor="middle" class="t">também biobalística.</text>
+    <text x="360" y="138" text-anchor="middle" class="t">Cria transgênicos e mutantes</text>
+  </g>
+  <g>
+    <rect x="480" y="45" width="210" height="115" rx="8" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+    <text x="585" y="66" text-anchor="middle" class="tb">Genética direta × reversa</text>
+    <text x="585" y="86" text-anchor="middle" class="t">direta: fenótipo → gene</text>
+    <text x="585" y="102" text-anchor="middle" class="t">(mutagênese: EMS, T-DNA)</text>
+    <text x="585" y="118" text-anchor="middle" class="t">reversa: gene → fenótipo</text>
+    <text x="585" y="138" text-anchor="middle" class="t">(nocaute, RNAi, CRISPR)</text>
+  </g>
+  <g>
+    <rect x="30" y="180" width="210" height="120" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+    <text x="135" y="201" text-anchor="middle" class="tb">Genes-repórter</text>
+    <text x="135" y="221" text-anchor="middle" class="t">GUS (azul), LUC (luz),</text>
+    <text x="135" y="237" text-anchor="middle" class="t">GFP (fluorescência)</text>
+    <text x="135" y="257" text-anchor="middle" class="t">mostram ONDE e QUANDO</text>
+    <text x="135" y="273" text-anchor="middle" class="t">um promotor está ativo</text>
+  </g>
+  <g>
+    <rect x="255" y="180" width="210" height="120" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="360" y="201" text-anchor="middle" class="tb">Perfil de expressão</text>
+    <text x="360" y="221" text-anchor="middle" class="t">RT-qPCR (gene a gene),</text>
+    <text x="360" y="237" text-anchor="middle" class="t">RNA-seq (transcriptoma todo),</text>
+    <text x="360" y="257" text-anchor="middle" class="t">proteômica, metabolômica</text>
+    <text x="360" y="277" text-anchor="middle" class="t">→ "ômicas"</text>
+  </g>
+  <g>
+    <rect x="480" y="180" width="210" height="120" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="585" y="201" text-anchor="middle" class="tb">Edição de genoma</text>
+    <text x="585" y="221" text-anchor="middle" class="t">CRISPR/Cas9: corta um</text>
+    <text x="585" y="237" text-anchor="middle" class="t">alvo específico → nocaute</text>
+    <text x="585" y="253" text-anchor="middle" class="t">preciso ou troca de base.</text>
+    <text x="585" y="273" text-anchor="middle" class="t">Complementação = prova final</text>
+  </g>
+
+  <rect x="60" y="330" width="600" height="70" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="352" text-anchor="middle" class="tb">Lógica de prova de função de um gene</text>
+  <text x="360" y="372" text-anchor="middle" class="t">1) mutante perde a função → fenótipo · 2) reintroduzir o gene selvagem restaura (complementação)</text>
+  <text x="360" y="390" text-anchor="middle" class="t">3) superexpressão dá fenótipo oposto · 4) repórter mostra expressão no tecido esperado</text>
+</svg>

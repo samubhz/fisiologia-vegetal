@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18">O que abre e o que fecha os estômatos</text>
+
+  <!-- OPEN column -->
+  <rect x="30" y="50" width="320" height="300" rx="10" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="190" y="74" text-anchor="middle" class="tb" fill="#2f7d3b">ABRE (favorece fotossíntese)</text>
+  <text x="50" y="104" class="t">• <tspan font-weight="bold">Luz azul</tspan> — via fototropinas + H⁺-ATPase (rápida, específica)</text>
+  <text x="50" y="130" class="t">• <tspan font-weight="bold">Luz vermelha / alta fotossíntese</tspan> — via fotossíntese do mesofilo</text>
+  <text x="50" y="156" class="t">• <tspan font-weight="bold">CO₂ interno baixo</tspan> (Ci baixo) — "preciso de mais CO₂"</text>
+  <text x="50" y="182" class="t">• <tspan font-weight="bold">Alta umidade</tspan> (DPV baixo) — pouca perda de água</text>
+  <text x="50" y="208" class="t">• <tspan font-weight="bold">Amanhecer / relógio circadiano</tspan> — antecipa a luz</text>
+  <text x="50" y="234" class="t">• Boa hidratação da folha (turgor alto)</text>
+  <text x="50" y="270" class="t">Efeito: K⁺, Cl⁻, malato e água ENTRAM na guarda → turgor ↑</text>
+
+  <!-- CLOSE column -->
+  <rect x="370" y="50" width="320" height="300" rx="10" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+  <text x="530" y="74" text-anchor="middle" class="tb" fill="#c0392b">FECHA (economiza água / protege)</text>
+  <text x="390" y="104" class="t">• <tspan font-weight="bold">Déficit hídrico</tspan> → <tspan font-weight="bold">ABA</tspan> (o sinal dominante do fechamento)</text>
+  <text x="390" y="130" class="t">• <tspan font-weight="bold">CO₂ interno alto</tspan> (Ci alto) — "já tenho CO₂ de sobra"</text>
+  <text x="390" y="156" class="t">• <tspan font-weight="bold">Escuridão</tspan> — sem demanda por CO₂</text>
+  <text x="390" y="182" class="t">• <tspan font-weight="bold">Ar seco</tspan> (DPV alto) — resposta à umidade</text>
+  <text x="390" y="208" class="t">• Calor extremo, O₃/poluentes, ataque de patógeno (fechamento imune)</text>
+  <text x="390" y="234" class="t">• Fim da tarde / relógio circadiano</text>
+  <text x="390" y="270" class="t">Efeito: canais de ânion (SLAC1) abrem → despolariza → K⁺ SAI → turgor ↓</text>
+
+  <text x="360" y="368" text-anchor="middle" class="t">Depressão do meio-dia: mesmo de dia, se o DPV fica muito alto, o ABA fecha parcialmente os estômatos e A cai.</text>
+</svg>

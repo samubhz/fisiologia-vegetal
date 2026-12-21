@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18">Fototropismo e gravitropismo: hipótese de Cholodny–Went</text>
+
+  <!-- Phototropism -->
+  <rect x="20" y="40" width="340" height="350" rx="8" fill="#fdf7ee" stroke="#e08a2e" stroke-width="2"/>
+  <text x="190" y="62" text-anchor="middle" class="tb" fill="#e08a2e">FOTOTROPISMO (coleóptilo)</text>
+  <text x="60" y="90" class="t" fill="#e08a2e">luz →</text>
+  <g stroke="#e08a2e" stroke-width="2"><line x1="30" y1="110" x2="80" y2="110"/><line x1="30" y1="130" x2="80" y2="130"/></g>
+  <!-- coleoptile curving -->
+  <path d="M190 360 C190 260, 190 200, 250 160" stroke="#2f7d3b" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <text x="120" y="230" class="t">lado iluminado:</text>
+  <text x="120" y="246" class="t">MENOS auxina → alonga menos</text>
+  <text x="150" y="300" class="t" fill="#c0392b">lado sombreado:</text>
+  <text x="150" y="316" class="t" fill="#c0392b">MAIS auxina → alonga mais</text>
+  <text x="190" y="345" text-anchor="middle" class="t">→ curva EM DIREÇÃO à luz</text>
+  <text x="60" y="378" class="t">percepção: fototropina (phot1) no ápice · PIN3 realocado lateralmente</text>
+
+  <!-- Gravitropism -->
+  <rect x="380" y="40" width="340" height="350" rx="8" fill="#eef2f7" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="550" y="62" text-anchor="middle" class="tb" fill="#2f6fb0">GRAVITROPISMO (raiz deitada)</text>
+  <!-- root horizontal then bending down -->
+  <path d="M400 120 C520 120, 600 120, 640 200" stroke="#2f7d3b" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <text x="470" y="100" class="t">coifa: amiloplastos (estatólitos)</text>
+  <text x="470" y="116" class="t">sedimentam no lado de baixo (gravidade ↓)</text>
+  <text x="430" y="175" class="t">→ PIN se realocam → auxina desviada</text>
+  <text x="430" y="191" class="t">para o lado INFERIOR da raiz</text>
+  <text x="430" y="220" class="t" fill="#c0392b">na RAIZ, auxina em excesso INIBE o alongamento</text>
+  <text x="430" y="236" class="t" fill="#c0392b">→ lado de baixo alonga MENOS → raiz curva PARA BAIXO (+)</text>
+  <text x="430" y="266" class="t">no CAULE é o oposto: auxina no lado de baixo</text>
+  <text x="430" y="282" class="t">ESTIMULA alongamento → caule curva PARA CIMA (−)</text>
+  <text x="430" y="312" class="t">sensor: estatólitos na coifa (raiz) e na</text>
+  <text x="430" y="328" class="t">bainha amilífera (caule) · sinal via Ca²⁺, pH, PIN</text>
+  <text x="430" y="356" class="t">Cholodny–Went: tropismo = redistribuição LATERAL de auxina</text>
+
+  <text x="370" y="392" text-anchor="middle" class="t">Regra de sensibilidade: raiz &gt;&gt; caule em sensibilidade à auxina — a MESMA concentração faz efeitos opostos (ver fig. 17.3)</text>
+</svg>
