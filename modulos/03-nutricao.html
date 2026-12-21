@@ -64,24 +64,36 @@
       <div class="lab-body">
         <div class="lab-stage">
           <svg viewBox="0 0 300 320" role="img" aria-label="Planta com folha nova no topo e folha velha na base; os sintomas aparecem conforme o elemento e a disponibilidade.">
-            <line x1="150" y1="40" x2="150" y2="292" stroke="var(--c-verde)" stroke-width="6" stroke-linecap="round"/>
+            <path d="M50 306 Q150 278 236 306 V320 H50 Z" fill="url(#fvSoil)"/>
+            <rect x="147" y="40" width="6" height="262" rx="3" fill="url(#fvStem)"/>
+            <!-- folhas intermediárias -->
+            <g filter="url(#fvShadow)">
+              <path d="M150 172 C184 160 212 166 230 144 C200 130 162 138 150 172 Z" fill="url(#fvLeafB)"/>
+              <path d="M150 172 C174 162 200 154 224 145" fill="none" stroke="#eef9d6" stroke-opacity=".55" stroke-width="1.2"/>
+              <path d="M150 142 C122 132 100 136 86 118 C110 106 140 114 150 142 Z" fill="url(#fvLeaf)"/>
+              <path d="M150 142 C130 134 108 126 92 119" fill="none" stroke="#eef9d6" stroke-opacity=".55" stroke-width="1.2"/>
+            </g>
             <!-- folha nova (topo) -->
-            <g id="gNew">
-              <path id="lNew" d="M150 78 C112 66 84 74 66 44 C104 30 142 40 150 78 Z" fill="var(--c-verde)" stroke="var(--c-verde)" stroke-width="1.5"/>
-              <path id="vNew" d="M150 78 C130 70 104 60 70 44" stroke="var(--c-verde)" stroke-width="2" fill="none" opacity="0"/>
-              <circle id="ringNew" cx="105" cy="55" r="46" fill="none" stroke="var(--yellow)" stroke-width="3" stroke-dasharray="5 5" opacity="0"/>
+            <g id="gNew" filter="url(#fvShadow)">
+              <path id="lNew" d="M150 78 C112 66 84 74 66 44 C104 30 142 40 150 78 Z" fill="url(#fvLeaf)" stroke="#2d6b2c" stroke-width="1.2"/>
+              <path d="M150 78 C112 66 84 74 66 44 C104 30 142 40 150 78 Z" fill="url(#fvGloss)"/>
+              <path id="vNew" d="M150 78 C130 70 104 60 70 44 M132 71 l-10 -14 M112 63 l-9 -13 M94 55 l-7 -10 M126 69 l-4 12 M106 61 l-3 11" stroke="#2f7d2f" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0"/>
             </g>
-            <text x="182" y="52" text-anchor="end" font-family="var(--mono)" font-size="10" fill="var(--ink-soft)">folha nova</text>
+            <circle id="ringNew" cx="105" cy="55" r="46" fill="none" stroke="#f5c61b" stroke-width="3" stroke-dasharray="5 5" opacity="0"/>
             <!-- folha velha (base) -->
-            <g id="gOld">
-              <path id="lOld" d="M150 250 C104 234 70 244 46 208 C94 190 142 202 150 250 Z" fill="var(--c-verde)" stroke="var(--c-verde)" stroke-width="1.5"/>
-              <path id="vOld" d="M150 250 C124 240 92 226 50 208" stroke="var(--c-verde)" stroke-width="2" fill="none" opacity="0"/>
-              <circle id="ringOld" cx="96" cy="224" r="52" fill="none" stroke="var(--yellow)" stroke-width="3" stroke-dasharray="5 5" opacity="0"/>
+            <g id="gOld" filter="url(#fvShadow)">
+              <path id="lOld" d="M150 250 C104 234 70 244 46 208 C94 190 142 202 150 250 Z" fill="url(#fvLeaf)" stroke="#2d6b2c" stroke-width="1.2"/>
+              <path d="M150 250 C104 234 70 244 46 208 C94 190 142 202 150 250 Z" fill="url(#fvGloss)"/>
+              <path id="vOld" d="M150 250 C124 240 92 226 50 208 M128 242 l-12 -16 M106 232 l-11 -15 M84 222 l-9 -12 M120 239 l-5 13 M98 229 l-4 12" stroke="#2f7d2f" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0"/>
             </g>
-            <text x="182" y="236" text-anchor="end" font-family="var(--mono)" font-size="10" fill="var(--ink-soft)">folha velha</text>
+            <circle id="ringOld" cx="96" cy="224" r="52" fill="none" stroke="#f5c61b" stroke-width="3" stroke-dasharray="5 5" opacity="0"/>
+            <text class="g-lbl" x="162" y="46">folha nova</text>
+            <text class="g-lbl" x="162" y="266">folha velha</text>
             <!-- barra de crescimento -->
-            <rect x="250" y="60" width="16" height="220" rx="8" fill="var(--line)"/>
-            <rect id="grow" x="250" y="160" width="16" height="120" rx="8" fill="var(--c-verde)"/>
+            <text class="g-sub" x="258" y="50" text-anchor="middle">crescimento</text>
+            <rect x="250" y="60" width="16" height="220" rx="8" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-opacity=".6"/>
+            <rect id="grow" x="250" y="160" width="16" height="120" rx="8" fill="url(#fvStem)"/>
+            <rect x="253" y="64" width="4" height="212" rx="2" fill="#fff" fill-opacity=".3"/>
           </svg>
         </div>
 
@@ -211,9 +223,9 @@
   function paintLeaf(g, affected, def, pat) {
     var lamina = g.lamina, vein = g.vein, ring = g.ring;
     if (!affected || !def) {
-      lamina.setAttribute("fill", "var(--c-verde)");
+      lamina.setAttribute("fill", "url(#fvLeaf)");
       vein.setAttribute("opacity", "0");
-      lamina.setAttribute("stroke", "var(--c-verde)");
+      lamina.setAttribute("stroke", "#2d6b2c");
       ring.setAttribute("opacity", "0");
       return;
     }
@@ -221,7 +233,7 @@
     if (pat === "clorose internerval") {
       lamina.setAttribute("fill", "#E8D24B");
       vein.setAttribute("opacity", "1");
-      lamina.setAttribute("stroke", "var(--c-verde)");
+      lamina.setAttribute("stroke", "#2d6b2c");
     } else if (pat === "necrose marginal") {
       lamina.setAttribute("fill", "#9DBE72");
       vein.setAttribute("opacity", "0");
@@ -271,7 +283,7 @@
     var h = clamp(gi / 100 * 220, 8, 220);
     E.grow.setAttribute("y", (60 + (220 - h)).toFixed(1));
     E.grow.setAttribute("height", h.toFixed(1));
-    E.grow.setAttribute("fill", gi >= 90 ? "var(--c-verde)" : "var(--c-ambar)");
+    E.grow.setAttribute("fill", gi >= 90 ? "url(#fvStem)" : "url(#fvAmber)");
 
     var note;
     if (tox) note = d.name + " em excesso: consumo de luxo e, acima de ~92 %, queda do crescimento por toxicidade.";

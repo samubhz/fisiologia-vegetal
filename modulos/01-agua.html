@@ -64,34 +64,45 @@
       <div class="lab-head">Instrumento · fluxo no contínuo solo–planta–atmosfera</div>
       <div class="lab-body">
         <div class="lab-stage">
-          <svg viewBox="0 0 320 400" role="img" aria-label="Diagrama de uma planta com raízes no solo, caule com xilema e folha, mostrando o fluxo de água.">
-            <defs>
-              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="var(--c-agua)" stop-opacity="0.10"/>
-                <stop offset="1" stop-color="var(--c-agua)" stop-opacity="0.02"/>
-              </linearGradient>
-            </defs>
-            <rect x="0" y="0" width="320" height="270" fill="url(#sky)"/>
-            <!-- solo -->
-            <rect id="soil" x="0" y="270" width="320" height="130" fill="var(--c-terra)" fill-opacity="0.28"/>
-            <rect x="0" y="270" width="320" height="130" fill="url(#soilTint)"/>
-            <text x="12" y="292" font-family="var(--mono)" font-size="10" fill="var(--ink-soft)">SOLO</text>
-            <text x="270" y="24" font-family="var(--mono)" font-size="10" fill="var(--ink-soft)">AR</text>
-            <!-- caule / xilema -->
-            <rect id="xylem" x="150" y="120" width="20" height="160" rx="3" fill="var(--c-agua)" fill-opacity="0.35"/>
+          <svg viewBox="0 0 320 400" role="img" aria-label="Planta em corte: raízes no solo, xilema como tubo translúcido no caule e folhas; a água sobe e evapora.">
+            <!-- solo em corte -->
+            <path d="M0 276 Q80 266 160 274 T320 272 V400 H0 Z" fill="url(#fvSoil)"/>
+            <path d="M0 276 Q80 266 160 274 T320 272" fill="none" stroke="#d9b98c" stroke-opacity=".7" stroke-width="2"/>
+            <path d="M0 318 Q90 308 170 316 T320 312 M0 356 Q110 346 200 354 T320 350" fill="none" stroke="#fff" stroke-opacity=".12"/>
+            <g fill="#d9b98c" fill-opacity=".3"><circle cx="40" cy="322" r="5"/><circle cx="92" cy="362" r="4"/><circle cx="252" cy="326" r="6"/><circle cx="290" cy="374" r="4"/><circle cx="208" cy="388" r="3"/></g>
+            <!-- água do solo -->
+            <g stroke="#fff" stroke-opacity=".7"><circle cx="62" cy="344" r="8" fill="url(#fvBubble)"/><circle cx="246" cy="356" r="7" fill="url(#fvBubble)"/><circle cx="112" cy="384" r="5" fill="url(#fvBubble)"/><circle cx="278" cy="302" r="4" fill="url(#fvBubble)"/></g>
             <!-- raízes -->
-            <path d="M160 280 C140 320 120 330 108 372 M160 280 C180 315 200 335 214 375 M160 285 C160 330 158 350 156 378"
-                  fill="none" stroke="var(--c-terra)" stroke-width="4" stroke-linecap="round" stroke-opacity="0.7"/>
-            <!-- folha -->
-            <g id="leaf" transform="rotate(0 150 120)">
-              <path d="M150 120 C110 110 78 120 60 96 C92 78 132 84 150 120 Z" fill="var(--c-verde)" fill-opacity="0.8"/>
-              <path d="M150 120 C130 112 100 104 68 92" stroke="var(--c-verde)" stroke-width="1.5" fill="none" stroke-opacity="0.6"/>
-              <path d="M150 120 C190 110 222 120 240 96 C208 78 168 84 150 120 Z" fill="var(--c-verde)" fill-opacity="0.65"/>
-            </g>
-            <!-- gotas de transpiração -->
-            <g id="vapor"></g>
-            <!-- gotas subindo -->
+            <path d="M160 280 C140 320 120 330 108 372 M160 280 C180 315 200 335 214 375 M160 285 C160 330 158 350 156 378" fill="none" stroke="#ecd9b4" stroke-width="5" stroke-linecap="round"/>
+            <path d="M133 322 l-14 4 M122 346 l-13 -2 M189 322 l14 2 M203 349 l13 -3 M158 340 l-10 6 M157 362 l10 5" fill="none" stroke="#ecd9b4" stroke-opacity=".8" stroke-width="1.6" stroke-linecap="round"/>
+            <!-- caule e xilema (tubo translúcido) -->
+            <rect x="153" y="116" width="14" height="168" rx="7" fill="url(#fvStem)"/>
+            <rect id="xylem" x="150" y="120" width="20" height="160" rx="10" fill="#c6eafc" fill-opacity="0.4" stroke="#ffffff" stroke-opacity=".8" stroke-width="1.2"/>
             <g id="stream"></g>
+            <!-- folhas -->
+            <g id="leafL" filter="url(#fvShadow)">
+              <path d="M150 120 C110 110 78 120 60 96 C92 78 132 84 150 120 Z" fill="url(#fvLeaf)"/>
+              <path d="M150 120 C110 110 78 120 60 96 C92 78 132 84 150 120 Z" fill="url(#fvGloss)"/>
+              <path d="M150 120 C130 112 100 104 68 97 M128 111 l-9 -13 M108 105 l-8 -12 M90 100 l-6 -9 M122 110 l-5 9 M102 104 l-4 9" fill="none" stroke="#eef9d6" stroke-opacity=".6" stroke-width="1.2" stroke-linecap="round"/>
+            </g>
+            <g id="leafR" filter="url(#fvShadow)">
+              <path d="M150 120 C190 110 222 120 240 96 C208 78 168 84 150 120 Z" fill="url(#fvLeafB)"/>
+              <path d="M150 120 C190 110 222 120 240 96 C208 78 168 84 150 120 Z" fill="url(#fvGloss)"/>
+              <path d="M150 120 C170 112 200 104 232 97 M172 111 l9 -13 M192 105 l8 -12 M210 100 l6 -9 M178 110 l5 9 M198 104 l4 9" fill="none" stroke="#eef9d6" stroke-opacity=".6" stroke-width="1.2" stroke-linecap="round"/>
+            </g>
+            <path d="M158 122 C150 104 154 88 164 78 C172 94 170 110 158 122 Z" fill="url(#fvLeaf)"/>
+            <!-- fluxo -->
+            <path class="g-flow" d="M124 258 C108 222 110 176 128 142" marker-end="url(#fvArrow)" opacity=".5"/>
+            <path class="g-flow" d="M240 92 C252 86 260 80 264 74" marker-end="url(#fvArrow)" opacity=".55" style="stroke-width:3.5"/>
+            <g id="vapor"></g>
+            <circle cx="278" cy="54" r="18" fill="url(#fvBubble)" stroke="#fff" stroke-opacity=".8"/>
+            <ellipse cx="271" cy="46" rx="6" ry="3.5" fill="#fff" fill-opacity=".8"/>
+            <text class="g-mol" x="278" y="59">H₂O</text>
+            <!-- rótulos -->
+            <text class="g-lbl" x="12" y="22">atmosfera</text><text class="g-sub" x="12" y="35">Ψ muito negativo</text>
+            <path class="g-lead" d="M172 206 C186 204 196 200 204 196"/>
+            <text class="g-lbl" x="208" y="198">xilema</text><text class="g-sub" x="208" y="211">sob tensão</text>
+            <text class="g-lbl" x="12" y="296">solo</text><text class="g-sub" x="12" y="309">Ψ próximo de zero</text>
           </svg>
         </div>
 
@@ -214,7 +225,7 @@
     psiSoilV: $("psiSoilV"), rhV: $("rhV"), gsV: $("gsV"), hgtV: $("hgtV"),
     oPsiAir: $("oPsiAir"), oPsiLeaf: $("oPsiLeaf"), oE: $("oE"),
     oTens: $("oTens"), oState: $("oState"), oCav: $("oCav"), note: $("labNote"),
-    leaf: $("leaf"), xylem: $("xylem"), stream: $("stream"), vapor: $("vapor")
+    leafL: $("leafL"), leafR: $("leafR"), xylem: $("xylem"), stream: $("stream"), vapor: $("vapor")
   };
 
   var CAV_LIMIT = 2.0;      // MPa
@@ -272,7 +283,8 @@
 
     // folha murcha: rotaciona
     var droop = clamp((s.tension - (TLP - 0.5)) / 1.2, 0, 1) * 42;
-    els.leaf.setAttribute("transform", "rotate(" + droop.toFixed(1) + " 150 120)");
+    els.leafL.setAttribute("transform", "rotate(" + (-droop).toFixed(1) + " 150 120)");
+    els.leafR.setAttribute("transform", "rotate(" + droop.toFixed(1) + " 150 120)");
     // xilema fica mais "tenso" (opacidade menor / cor)
     els.xylem.setAttribute("fill-opacity", (0.5 - 0.3 * clamp(s.cavRatio, 0, 1)).toFixed(2));
 
@@ -296,7 +308,7 @@
       c.setAttribute("cx", 160 + (Math.random() * 8 - 4));
       c.setAttribute("cy", 278);
       c.setAttribute("r", 2.2);
-      c.setAttribute("fill", "var(--c-agua)");
+      c.setAttribute("fill", "url(#fvDrop)");
       c.setAttribute("fill-opacity", "0.85");
       els.stream.appendChild(c);
       stream.push({ el: c, y: 278, v: 0.4 + eNorm * 1.6 });
@@ -307,7 +319,7 @@
       v.setAttribute("cx", vx);
       v.setAttribute("cy", 108);
       v.setAttribute("r", 1.8);
-      v.setAttribute("fill", "var(--c-agua)");
+      v.setAttribute("fill", "#ffffff");
       v.setAttribute("fill-opacity", "0.5");
       els.vapor.appendChild(v);
       vapor.push({ el: v, y: 108, x: vx, v: 0.5 + eNorm * 1.2, drift: Math.random() * 0.6 - 0.3 });

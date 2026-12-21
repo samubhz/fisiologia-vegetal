@@ -4,6 +4,44 @@
 (function () {
   "use strict";
 
+  /* ---------- Gradientes, filtros e marcadores compartilhados pelas ilustrações ----------
+     Injetados uma vez no topo do <body>; os SVGs das páginas os usam por url(#id). */
+  (function () {
+    if (!document.body || document.getElementById("fv-defs")) return;
+    function lin(id, x1, y1, x2, y2, stops) {
+      return '<linearGradient id="' + id + '" x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '">' + stops + '</linearGradient>';
+    }
+    function rad(id, stops) {
+      return '<radialGradient id="' + id + '" cx=".35" cy=".3" r=".8">' + stops + '</radialGradient>';
+    }
+    function st(o, c, a) {
+      return '<stop offset="' + o + '" stop-color="' + c + '"' + (a == null ? '' : ' stop-opacity="' + a + '"') + '/>';
+    }
+    var defs =
+      lin("fvLeaf", 0, 0, 1, 1, st(0, "#bfe682") + st(.5, "#5fa843") + st(1, "#2a6629")) +
+      lin("fvLeafB", 1, 0, 0, 1, st(0, "#a6d96c") + st(.55, "#4c9438") + st(1, "#235726")) +
+      lin("fvGloss", 0, 0, 0, 1, st(0, "#fff", .42) + st(.6, "#fff", 0)) +
+      lin("fvStem", 0, 0, 1, 0, st(0, "#a6d96c") + st(.5, "#5fa843") + st(1, "#35782f")) +
+      lin("fvAmber", 0, 0, 1, 0, st(0, "#ffe09a") + st(.5, "#e9a33a") + st(1, "#b26c12")) +
+      lin("fvSoil", 0, 0, 0, 1, st(0, "#8f6c49") + st(1, "#3a281a")) +
+      lin("fvPot", 0, 0, 1, 0, st(0, "#d9925f") + st(.5, "#aa633a") + st(1, "#784124")) +
+      lin("fvDay", 0, 0, 0, 1, st(0, "#fff0a0") + st(1, "#f2bd17")) +
+      lin("fvNight", 0, 0, 0, 1, st(0, "#33488a") + st(1, "#111a3d")) +
+      rad("fvBubble", st(0, "#fff", .96) + st(.45, "#dcf0fb", .62) + st(1, "#8cc3e0", .38)) +
+      rad("fvDrop", st(0, "#f4fbff") + st(.5, "#7cc2ea") + st(1, "#2e86c1")) +
+      rad("fvSun", st(0, "#fff8c4") + st(.5, "#f8cf33") + st(1, "#e39a12")) +
+      rad("fvGold", st(0, "#fff3c4") + st(.5, "#f0b93a") + st(1, "#c58214")) +
+      rad("fvPink", st(0, "#ffe6ef") + st(.5, "#ee8db1") + st(1, "#bd4873")) +
+      rad("fvViolet", st(0, "#f4edff") + st(.5, "#b199e6") + st(1, "#6d49ba")) +
+      rad("fvCell", st(0, "#f5fcd8") + st(.5, "#b9df72") + st(1, "#6aa538")) +
+      rad("fvFruit", st(0, "#ffc2b0") + st(.5, "#e5553f") + st(1, "#9f271f")) +
+      '<filter id="fvShadow" x="-25%" y="-25%" width="150%" height="170%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0b1f10" flood-opacity=".38"/></filter>' +
+      '<filter id="fvGlow" filterUnits="userSpaceOnUse" x="-100" y="-100" width="700" height="700"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>' +
+      '<marker id="fvArrow" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="4" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#fff" fill-opacity=".85"/></marker>';
+    document.body.insertAdjacentHTML("afterbegin",
+      '<svg id="fv-defs" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;overflow:hidden"><defs>' + defs + '</defs></svg>');
+  })();
+
   /* ---------- Tema claro/escuro ---------- */
   var root = document.documentElement;
   try {

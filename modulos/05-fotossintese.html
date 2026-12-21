@@ -10,13 +10,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <style>:root { --module: var(--c-verde); }
-  .chart-grid line { stroke: var(--line); stroke-width: 1; }
-  .chart-axis { stroke: var(--line-firm); stroke-width: 1.5; }
-  .chart-lbl { font-family: var(--mono); font-size: 9px; fill: var(--ink-faint); }
-  .curve { fill: none; stroke: var(--c-verde); stroke-width: 2.5; }
-  .curve.dim { stroke: var(--ink-faint); stroke-width: 1.5; stroke-dasharray: 4 3; }
-  .prpatch { fill: var(--c-ambar); fill-opacity: .14; }
-  .nowdot { fill: var(--c-verde); }
+  .chart-grid line { stroke: rgba(255,255,255,.16); stroke-width: 1; }
+  .chart-axis { stroke: rgba(255,255,255,.75); stroke-width: 1.5; }
+  .chart-lbl { font-family: var(--mono); font-size: 9px; fill: rgba(244,248,238,.88); }
+  .curve { fill: none; stroke: #dcf391; stroke-width: 3; stroke-linecap: round; filter: url(#fvGlow); }
+  .curve.dim { stroke: rgba(255,255,255,.6); stroke-width: 1.5; stroke-dasharray: 4 3; filter: none; }
+  .prpatch { fill: #f5c61b; fill-opacity: .24; }
+  .nowdot { fill: url(#fvBubble); stroke: #fff; stroke-width: 1.5; }
 </style>
 </head>
 <body>
@@ -71,13 +71,15 @@
       <div class="lab-body">
         <div class="lab-stage">
           <svg viewBox="0 0 360 300" role="img" aria-label="Gráfico da assimilação líquida de CO2 em função do CO2 intercelular.">
+            <path d="M296 26 C320 28 338 46 340 72 C316 70 298 54 296 26 Z" fill="url(#fvLeaf)" opacity=".4"/>
+            <rect x="44" y="24" width="296" height="226" rx="6" fill="#fff" fill-opacity=".07"/>
             <g class="chart-grid" id="grid"></g>
             <line class="chart-axis" x1="44" y1="20" x2="44" y2="250"/>
-            <line class="chart-axis" x1="44" y1="210" x2="340" y2="210"/>
+            <line class="chart-axis" x1="44" y1="250" x2="340" y2="250"/>
             <path class="prpatch" id="prpatch" d=""/>
             <path class="curve dim" id="curveRef" d=""/>
             <path class="curve" id="curve" d=""/>
-            <circle class="nowdot" id="now" r="4" cx="0" cy="0"/>
+            <circle class="nowdot" id="now" r="5.5" cx="0" cy="0"/>
             <text class="chart-lbl" x="192" y="284" text-anchor="middle">CO₂ intercelular  Cᵢ  (ppm)</text>
             <text class="chart-lbl" x="14" y="135" transform="rotate(-90 14 135)" text-anchor="middle">A  (µmol CO₂ m⁻² s⁻¹)</text>
           </svg>
@@ -215,7 +217,7 @@
       g += '<text class="chart-lbl" x="' + (X0 - 6) + '" y="' + (y + 3) + '" text-anchor="end">' + a + '</text>';
     }
     // linha do zero
-    g += '<line x1="' + X0 + '" y1="' + pyLin(0) + '" x2="' + X1 + '" y2="' + pyLin(0) + '" stroke="var(--line-firm)" stroke-width="1.5"/>';
+    g += '<line x1="' + X0 + '" y1="' + pyLin(0) + '" x2="' + X1 + '" y2="' + pyLin(0) + '" stroke="rgba(255,255,255,.5)" stroke-width="1.5"/>';
     E.grid.innerHTML = g;
   })();
 

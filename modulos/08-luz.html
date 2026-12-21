@@ -63,30 +63,39 @@
       <div class="lab-head">Instrumento · comprimento da noite, quebra de noite e floração</div>
       <div class="lab-body">
         <div class="lab-stage">
-          <svg viewBox="0 0 320 300" role="img" aria-label="Barra de 24 horas com parte clara (dia) e escura (noite); planta floresce ou não conforme o regime.">
-            <text x="20" y="30" class="barlbl" font-family="var(--mono)" font-size="10" fill="var(--ink-soft)">CICLO DE 24 h</text>
-            <rect x="20" y="40" width="280" height="34" rx="6" fill="var(--yellow)"/>
-            <rect id="nightRect" x="180" y="40" width="120" height="34" rx="0" fill="#1B2A55"/>
-            <line id="nb" x1="240" y1="36" x2="240" y2="78" stroke="#E5484D" stroke-width="4" opacity="0"/>
-            <text x="20" y="92" class="barlbl" font-family="var(--mono)" font-size="9" fill="var(--ink-faint)">0 h</text>
-            <text x="286" y="92" class="barlbl" font-family="var(--mono)" font-size="9" fill="var(--ink-faint)">24 h</text>
+          <svg viewBox="0 0 320 300" role="img" aria-label="Barra de 24 horas com dia e noite, curva de decaimento do Pfr durante a noite e planta que floresce ou não.">
+            <defs><clipPath id="luzBarClip"><rect x="20" y="40" width="280" height="34" rx="9"/></clipPath></defs>
+            <circle cx="30" cy="24" r="8" fill="url(#fvSun)"/>
+            <path d="M296 15 A9 9 0 1 0 303 31 A7.5 7.5 0 1 1 296 15 Z" fill="#eef2ff"/>
+            <text class="g-lbl" x="160" y="28" text-anchor="middle">ciclo de 24 h</text>
+            <g clip-path="url(#luzBarClip)">
+              <rect x="20" y="40" width="280" height="34" fill="url(#fvDay)"/>
+              <rect id="nightRect" x="180" y="40" width="120" height="34" fill="url(#fvNight)"/>
+            </g>
+            <rect x="24" y="43" width="272" height="8" rx="4" fill="#fff" fill-opacity=".22"/>
+            <rect x="20" y="40" width="280" height="34" rx="9" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.2"/>
+            <line id="nb" x1="240" y1="34" x2="240" y2="80" stroke="#ff5d5d" stroke-width="4" stroke-linecap="round" opacity="0"/>
+            <text class="g-sub" x="20" y="92">0 h</text>
+            <text class="g-sub" x="300" y="92" text-anchor="end">24 h</text>
 
-            <!-- curva de Pfr -->
-            <text x="20" y="128" class="barlbl" font-family="var(--mono)" font-size="10" fill="var(--ink-soft)">Pfr / P total durante a noite</text>
-            <line x1="20" y1="220" x2="300" y2="220" stroke="var(--line-firm)"/>
-            <line x1="20" y1="140" x2="20" y2="220" stroke="var(--line-firm)"/>
-            <path id="pfrCurve" d="" fill="none" stroke="var(--c-violeta)" stroke-width="2.5"/>
-            <line id="critLine" x1="20" y1="185" x2="300" y2="185" stroke="var(--c-ambar)" stroke-dasharray="4 3" stroke-width="1.5"/>
-            <text x="304" y="188" class="barlbl" font-family="var(--mono)" font-size="8" fill="var(--c-ambar)">limiar</text>
+            <text class="g-lbl" x="20" y="126">Pfr / P total durante a noite</text>
+            <rect x="20" y="140" width="280" height="80" rx="4" fill="#fff" fill-opacity=".07"/>
+            <line x1="20" y1="220" x2="300" y2="220" stroke="#fff" stroke-opacity=".75"/>
+            <line x1="20" y1="140" x2="20" y2="220" stroke="#fff" stroke-opacity=".75"/>
+            <line id="critLine" x1="20" y1="185" x2="300" y2="185" stroke="#f5c61b" stroke-dasharray="4 3" stroke-width="1.5"/>
+            <text class="g-sub" x="298" y="180" text-anchor="end" style="fill:#f5c61b">limiar</text>
+            <path id="pfrCurve" d="" fill="none" stroke="#e6dbff" stroke-width="3" stroke-linecap="round" filter="url(#fvGlow)"/>
 
             <!-- planta -->
-            <line x1="160" y1="240" x2="160" y2="285" stroke="var(--c-verde)" stroke-width="5" stroke-linecap="round"/>
-            <path d="M160 262 q -20 -10 -30 -2 q 12 12 30 6 Z" fill="var(--c-verde)"/>
-            <path d="M160 254 q 20 -10 30 -2 q -12 12 -30 6 Z" fill="var(--c-verde)"/>
+            <path d="M112 292 Q160 278 208 292 V300 H112 Z" fill="url(#fvSoil)"/>
+            <rect x="157" y="242" width="6" height="46" rx="3" fill="url(#fvStem)"/>
+            <path d="M160 268 q -22 -12 -34 -2 q 14 14 34 6 Z" fill="url(#fvLeaf)"/>
+            <path d="M160 260 q 22 -12 34 -2 q -14 14 -34 6 Z" fill="url(#fvLeafB)"/>
             <g id="flower" opacity="0">
-              <circle cx="160" cy="238" r="7" fill="var(--yellow)"/>
-              <circle cx="150" cy="240" r="5" fill="var(--c-rosa)"/><circle cx="170" cy="240" r="5" fill="var(--c-rosa)"/>
-              <circle cx="160" cy="230" r="5" fill="var(--c-rosa)"/><circle cx="155" cy="246" r="5" fill="var(--c-rosa)"/><circle cx="165" cy="246" r="5" fill="var(--c-rosa)"/>
+              <g fill="url(#fvPink)" stroke="#fff" stroke-opacity=".5">
+                <circle cx="149" cy="240" r="6"/><circle cx="171" cy="240" r="6"/><circle cx="160" cy="229" r="6"/><circle cx="154" cy="248" r="6"/><circle cx="166" cy="248" r="6"/>
+              </g>
+              <circle cx="160" cy="240" r="6" fill="url(#fvSun)"/>
             </g>
           </svg>
         </div>

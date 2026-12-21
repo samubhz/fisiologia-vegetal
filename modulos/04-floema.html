@@ -63,29 +63,41 @@
       <div class="lab-head">Instrumento · fluxo de pressão e partição de fotoassimilados</div>
       <div class="lab-body">
         <div class="lab-stage">
-          <svg viewBox="0 0 300 340" role="img" aria-label="Folha-fonte no topo, tubo crivado central, fruto no meio e raiz na base, com açúcar fluindo da fonte para os drenos.">
-            <!-- tubo crivado -->
-            <rect x="141" y="52" width="18" height="250" rx="9" fill="var(--c-ambar)" fill-opacity="0.16" stroke="var(--c-ambar)" stroke-opacity="0.4"/>
-            <line x1="141" y1="110" x2="159" y2="110" stroke="var(--c-ambar)" stroke-opacity="0.5"/>
-            <line x1="141" y1="170" x2="159" y2="170" stroke="var(--c-ambar)" stroke-opacity="0.5"/>
-            <line x1="141" y1="230" x2="159" y2="230" stroke="var(--c-ambar)" stroke-opacity="0.5"/>
-            <!-- folha fonte -->
-            <g id="srcG">
-              <path d="M150 60 C112 46 78 56 58 24 C100 8 142 20 150 60 Z" fill="var(--c-verde)" fill-opacity="0.9"/>
-              <text x="70" y="12" font-family="var(--mono)" font-size="10" fill="var(--ink-soft)">fonte</text>
+          <svg viewBox="0 0 300 340" role="img" aria-label="Folha-fonte no topo, tubo crivado translúcido no centro, fruto ao lado e raiz na base, com açúcar fluindo da fonte para os drenos.">
+            <path d="M0 298 Q150 286 300 298 V340 H0 Z" fill="url(#fvSoil)"/>
+            <path d="M0 298 Q150 286 300 298" fill="none" stroke="#d9b98c" stroke-opacity=".7" stroke-width="2"/>
+            <path id="root" d="M150 300 C132 322 118 326 110 338 M150 300 C168 320 182 326 192 338 M150 302 C150 322 149 330 148 340"
+                  fill="none" stroke="#ecd9b4" stroke-width="5" stroke-linecap="round"/>
+            <!-- caule e tubo crivado -->
+            <rect x="146" y="50" width="8" height="252" rx="4" fill="url(#fvStem)"/>
+            <rect x="141" y="52" width="18" height="250" rx="9" fill="#ffe9a8" fill-opacity="0.22" stroke="#fff" stroke-opacity=".75" stroke-width="1.2"/>
+            <path d="M141 110 h18 M141 170 h18 M141 230 h18" stroke="#fff" stroke-opacity=".6" stroke-dasharray="2 2"/>
+            <!-- folha jovem (direita) -->
+            <g filter="url(#fvShadow)">
+              <path d="M152 112 C186 100 214 106 232 84 C200 70 164 78 152 112 Z" fill="url(#fvLeafB)"/>
+              <path d="M152 112 C176 102 202 94 226 85" fill="none" stroke="#eef9d6" stroke-opacity=".55" stroke-width="1.2"/>
+            </g>
+            <!-- folha-fonte -->
+            <g id="srcG" filter="url(#fvShadow)">
+              <path d="M150 60 C112 46 78 56 58 24 C100 8 142 20 150 60 Z" fill="url(#fvLeaf)"/>
+              <path d="M150 60 C112 46 78 56 58 24 C100 8 142 20 150 60 Z" fill="url(#fvGloss)"/>
+              <path d="M150 60 C128 50 98 38 64 26 M130 52 l-10 -15 M110 43 l-9 -13 M92 35 l-7 -10 M124 50 l-4 12 M104 41 l-3 11" fill="none" stroke="#eef9d6" stroke-opacity=".6" stroke-width="1.2" stroke-linecap="round"/>
             </g>
             <!-- fruto (dreno) -->
             <g id="fruitG">
-              <line x1="159" y1="175" x2="196" y2="175" stroke="var(--c-ambar)" stroke-opacity="0.4" stroke-width="5"/>
-              <circle id="fruit" cx="216" cy="175" r="20" fill="var(--c-rosa)" fill-opacity="0.85"/>
-              <text x="200" y="140" font-family="var(--mono)" font-size="10" fill="var(--ink-soft)">fruto</text>
+              <path d="M159 175 H198" stroke="#6fb24a" stroke-width="5" stroke-linecap="round"/>
+              <circle id="fruit" cx="216" cy="175" r="20" fill="url(#fvFruit)" stroke="#fff" stroke-opacity=".5"/>
+              <ellipse cx="210" cy="168" rx="4" ry="2.5" fill="#fff" fill-opacity=".65"/>
             </g>
-            <!-- raiz (dreno) -->
-            <path id="root" d="M150 300 C132 322 118 326 110 338 M150 300 C168 320 182 326 192 338 M150 302 C150 322 149 330 148 340"
-                  fill="none" stroke="var(--c-terra)" stroke-width="5" stroke-linecap="round" stroke-opacity="0.8"/>
-            <text x="196" y="326" font-family="var(--mono)" font-size="10" fill="var(--ink-soft)">raiz</text>
-            <!-- açúcar -->
+            <path class="g-flow" d="M122 92 C114 140 114 200 122 258" marker-end="url(#fvArrow)" opacity=".45"/>
             <g id="sug"></g>
+            <!-- rótulos -->
+            <path class="g-lead" d="M52 70 C60 62 70 54 82 46"/>
+            <text class="g-lbl" x="12" y="84">folha-fonte</text>
+            <text class="g-lbl" x="222" y="138">fruto · dreno</text>
+            <text class="g-lbl" x="200" y="328">raiz · dreno</text>
+            <circle cx="232" cy="22" r="6" fill="url(#fvGold)" stroke="#fff" stroke-opacity=".7"/>
+            <text class="g-sub" x="243" y="26">sacarose</text>
           </svg>
         </div>
 
@@ -242,7 +254,10 @@
       c.setAttribute("cx", 150 + (Math.random() * 8 - 4));
       c.setAttribute("cy", 56);
       c.setAttribute("r", 2.4);
-      c.setAttribute("fill", "var(--c-ambar)");
+      c.setAttribute("fill", "url(#fvGold)");
+      c.setAttribute("stroke", "#ffffff");
+      c.setAttribute("stroke-opacity", "0.6");
+      c.setAttribute("stroke-width", "0.6");
       E.sug.appendChild(c);
       sug.push({ el: c, x: 150, y: 56, phase: "down", toFruit: Math.random() < s.partF / 100, v: 0.7 + rate * 1.8 });
     }

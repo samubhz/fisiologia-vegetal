@@ -63,12 +63,25 @@
       <div class="lab-body">
         <div class="lab-stage">
           <svg viewBox="0 0 300 300" role="img" aria-label="Explante em placa de cultura formando raízes, calo ou parte aérea conforme a razão de hormônios.">
-            <ellipse cx="150" cy="250" rx="120" ry="20" fill="var(--c-verde)" fill-opacity="0.10"/>
-            <path d="M40 235 Q150 275 260 235 L255 250 Q150 288 45 250 Z" fill="var(--c-agua)" fill-opacity="0.12" stroke="var(--line-firm)"/>
-            <rect id="explant" x="128" y="150" width="44" height="40" rx="8" fill="#C9E29B" stroke="var(--c-verde)" stroke-width="1.5"/>
-            <g id="shoots"></g>
+            <!-- hormônios no meio -->
+            <circle id="auxB" cx="44" cy="52" r="16" fill="url(#fvPink)" stroke="#fff" stroke-opacity=".75"/>
+            <text class="g-lbl" x="74" y="56">auxina</text>
+            <circle id="ckB" cx="44" cy="106" r="16" fill="url(#fvViolet)" stroke="#fff" stroke-opacity=".75"/>
+            <text class="g-lbl" x="74" y="110">citocinina</text>
+            <!-- placa de cultura -->
+            <ellipse cx="150" cy="254" rx="126" ry="28" fill="#fff" fill-opacity=".10" stroke="#fff" stroke-opacity=".55"/>
+            <path d="M40 235 Q150 275 260 235 L255 250 Q150 288 45 250 Z" fill="#cdeeff" fill-opacity=".30" stroke="#fff" stroke-opacity=".5"/>
+            <path d="M62 247 Q150 277 238 247" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
             <g id="roots"></g>
+            <g filter="url(#fvShadow)">
+              <rect id="explant" x="128" y="150" width="44" height="40" rx="10" fill="url(#fvCell)" stroke="#f4fbe0" stroke-width="1.5"/>
+              <path d="M139 152 v36 M150 152 v36 M161 152 v36 M130 163 h40 M130 177 h40" stroke="#fff" stroke-opacity=".35"/>
+            </g>
             <g id="callus"></g>
+            <g id="shoots"></g>
+            <path class="g-lead" d="M176 170 h18"/>
+            <text class="g-lbl" x="198" y="174">explante</text>
+            <text class="g-sub" x="150" y="294" text-anchor="middle">meio de cultura (ágar)</text>
           </svg>
         </div>
 
@@ -169,6 +182,8 @@
     E.auxV.textContent = br(a, 2) + " µM";
     E.ckV.textContent = br(c, 2) + " µM";
     var R = a / Math.max(c, 0.01);
+    document.getElementById("auxB").setAttribute("r", (7 + 15 * (+E.aux.value) / 100).toFixed(1));
+    document.getElementById("ckB").setAttribute("r", (7 + 15 * (+E.ck.value) / 100).toFixed(1));
     var div = clamp(Math.sqrt((+E.aux.value / 100) * (+E.ck.value / 100)), 0, 1);
 
     var resp, app, cls;
@@ -190,18 +205,18 @@
       n = 3 + Math.round(clamp((R - 2) / 4, 0, 4));
       for (i = 0; i < n; i++) {
         var rx = 138 + i * (60 / n);
-        E.roots.innerHTML += '<path d="M' + rx + ' 190 q ' + (Math.random() * 16 - 8) + ' 30 ' + (Math.random() * 10 - 5) + ' 55" stroke="var(--c-terra)" stroke-width="3" fill="none" stroke-linecap="round"/>';
+        E.roots.innerHTML += '<path d="M' + rx + ' 190 q ' + (Math.random() * 16 - 8) + ' 30 ' + (Math.random() * 10 - 5) + ' 55" stroke="#ecd9b4" stroke-width="3.5" fill="none" stroke-linecap="round"/>';
       }
     } else if (cls === "shoots") {
       n = 3 + Math.round(clamp((0.45 - R) / 0.1, 0, 4));
       for (i = 0; i < n; i++) {
         var sx = 138 + i * (60 / n);
-        E.shoots.innerHTML += '<path d="M' + sx + ' 150 q ' + (Math.random() * 10 - 5) + ' -26 ' + (Math.random() * 8 - 4) + ' -46" stroke="var(--c-verde)" stroke-width="3" fill="none" stroke-linecap="round"/>' +
-          '<circle cx="' + (sx + (Math.random() * 8 - 4)) + '" cy="' + (100 + Math.random() * 6) + '" r="5" fill="var(--c-verde)"/>';
+        E.shoots.innerHTML += '<path d="M' + sx + ' 150 q ' + (Math.random() * 10 - 5) + ' -26 ' + (Math.random() * 8 - 4) + ' -46" stroke="#9bd066" stroke-width="3.5" fill="none" stroke-linecap="round"/>' +
+          '<circle cx="' + (sx + (Math.random() * 8 - 4)) + '" cy="' + (100 + Math.random() * 6) + '" r="6" fill="url(#fvLeaf)" stroke="#eef9d6" stroke-opacity=".6"/>';
       }
     } else if (cls === "callus") {
       for (i = 0; i < 7; i++) {
-        E.callus.innerHTML += '<circle cx="' + (150 + (Math.random() * 44 - 22)) + '" cy="' + (170 + (Math.random() * 30 - 15)) + '" r="' + (7 + Math.random() * 5) + '" fill="#C9E29B" stroke="var(--c-verde)" stroke-opacity="0.5"/>';
+        E.callus.innerHTML += '<circle cx="' + (150 + (Math.random() * 44 - 22)) + '" cy="' + (170 + (Math.random() * 30 - 15)) + '" r="' + (7 + Math.random() * 5) + '" fill="url(#fvCell)" stroke="#ffffff" stroke-opacity="0.6"/>';
       }
     }
 

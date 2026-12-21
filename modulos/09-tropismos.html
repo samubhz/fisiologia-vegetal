@@ -65,27 +65,29 @@
         <div class="lab-stage">
           <svg viewBox="0 0 300 320" role="img" aria-label="Plântula que se curva em resposta à luz lateral ou à inclinação do vaso.">
             <g id="sun" opacity="0">
-              <circle cx="36" cy="70" r="15" fill="var(--yellow)"/>
-              <g stroke="var(--yellow)" stroke-width="2.5" stroke-linecap="round"><path d="M36 46v-9M36 103v-9M11 70H2M70 70h-9M19 53l-6-6M53 87l6 6M53 53l6-6M19 87l-6 6"/></g>
+              <circle cx="36" cy="70" r="32" fill="url(#fvSun)" opacity=".28"/>
+              <circle cx="36" cy="70" r="15" fill="url(#fvSun)"/>
+              <g stroke="#ffe680" stroke-width="2.5" stroke-linecap="round"><path d="M36 46v-9M36 103v-9M11 70H2M70 70h-9M19 53l-6-6M53 87l6 6M53 53l6-6M19 87l-6 6"/></g>
             </g>
             <!-- solo -->
-            <rect x="0" y="236" width="300" height="84" fill="var(--c-terra)" fill-opacity="0.22"/>
-            <line x1="0" y1="236" x2="300" y2="236" stroke="var(--c-terra)" stroke-opacity="0.5" stroke-width="2"/>
+            <path d="M0 236 Q75 230 150 236 T300 234 V320 H0 Z" fill="url(#fvSoil)"/>
+            <path d="M0 236 Q75 230 150 236 T300 234" fill="none" stroke="#d9b98c" stroke-opacity=".7" stroke-width="2"/>
+            <g fill="#d9b98c" fill-opacity=".3"><circle cx="44" cy="268" r="5"/><circle cx="238" cy="262" r="6"/><circle cx="96" cy="300" r="4"/><circle cx="272" cy="302" r="4"/></g>
             <!-- eixo de crescimento original (só na gravidade) -->
-            <line id="axis0" x1="150" y1="236" x2="150" y2="120" stroke="var(--ink-faint)" stroke-width="1.5" stroke-dasharray="4 4" opacity="0"/>
+            <line id="axis0" x1="150" y1="236" x2="150" y2="120" stroke="#fff" stroke-opacity=".8" stroke-width="1.5" stroke-dasharray="4 4" opacity="0"/>
             <g id="scene">
-              <!-- semente / junção -->
-              <circle cx="150" cy="236" r="6" fill="var(--c-terra)"/>
-              <!-- indicador de auxina (atrás do órgão) -->
-              <path id="auxSide" d="" fill="none" stroke="var(--c-rosa)" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
-              <!-- órgão -->
-              <path id="organ" d="M150 236 Q150 150 150 64" fill="none" stroke="var(--c-verde)" stroke-width="11" stroke-linecap="round"/>
+              <ellipse cx="150" cy="237" rx="9" ry="7" fill="#b98352" stroke="#f1d9b5" stroke-opacity=".7"/>
+              <path id="auxSide" d="" fill="none" stroke="#ff9cc0" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+              <path id="organ" d="M150 236 Q150 150 150 64" fill="none" stroke="#7cc24e" stroke-width="11" stroke-linecap="round"/>
+              <path id="organHi" d="" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="2.5" stroke-linecap="round" transform="translate(-2.5 0)"/>
             </g>
             <g id="gArrow" opacity="0">
-              <line x1="274" y1="34" x2="274" y2="82" stroke="var(--ink-faint)" stroke-width="2.5"/>
-              <path d="M274 88 l-6 -10 h12 Z" fill="var(--ink-faint)"/>
-              <text x="252" y="28" font-family="var(--mono)" font-size="10" fill="var(--ink-faint)">g</text>
+              <line x1="274" y1="34" x2="274" y2="82" stroke="#fff" stroke-opacity=".85" stroke-width="3" stroke-linecap="round"/>
+              <path d="M274 92 l-7 -12 h14 Z" fill="#fff" fill-opacity=".85"/>
+              <text class="g-lbl" x="254" y="30">g</text>
             </g>
+            <circle cx="16" cy="303" r="5" fill="#ff9cc0" stroke="#fff" stroke-opacity=".6"/>
+            <text class="g-sub" x="26" y="306">auxina</text>
           </svg>
         </div>
 
@@ -191,7 +193,7 @@
   var E = {
     tilt: $("tilt"), tiltV: $("tiltV"),
     oAux: $("oAux"), oEff: $("oEff"), oElong: $("oElong"), oCurv: $("oCurv"), oTrop: $("oTrop"), note: $("note"),
-    organ: $("organ"), auxSide: $("auxSide"), sun: $("sun"), gArrow: $("gArrow"), scene: $("scene"),
+    organ: $("organ"), organHi: $("organHi"), auxSide: $("auxSide"), sun: $("sun"), gArrow: $("gArrow"), scene: $("scene"),
     axis0: $("axis0"), lightCtl: $("lightCtl"), gravCtl: $("gravCtl")
   };
   var organBtns = document.querySelectorAll("#organSel button");
@@ -311,7 +313,8 @@
       ax0 = Math.abs(sceneTilt) > 1 ? "0.7" : "0";
     }
     E.organ.setAttribute("d", d);
-    E.organ.setAttribute("stroke", isShoot ? "var(--c-verde)" : "var(--c-terra)");
+    E.organHi.setAttribute("d", d);
+    E.organ.setAttribute("stroke", isShoot ? "#7cc24e" : "#dcc296");
     E.auxSide.setAttribute("d", da);
     E.axis0.setAttribute("opacity", STIM === "grav" ? ax0 : "0");
     requestAnimationFrame(anim);

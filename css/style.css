@@ -568,3 +568,17 @@ tbody tr:hover { background: var(--panel-2); }
   html { scroll-behavior: auto; }
   .fv-toast { transition: none; }
 }
+
+/* ---------- Ilustrações (estilo botânico com volume) ----------
+   O palco tem fundo verde próprio, igual nos temas claro e escuro;
+   os gradientes/filtros vêm do <svg id="fv-defs"> injetado por js/main.js. */
+.lab-stage, .hero-art {
+  background:
+    radial-gradient(90% 60% at 50% 0%, rgba(214, 236, 178, .5), transparent 70%),
+    linear-gradient(180deg, #7fa56f 0%, #4f7b4b 45%, #27492d 100%);
+}
+.g-lbl  { font: 500 11px/1 var(--sans); fill: #f4f8ee; }
+.g-sub  { font: 400 9px/1 var(--mono); fill: rgba(244, 248, 238, .8); }
+.g-mol  { font: 600 10px/1 var(--sans); fill: #1d3b2a; text-anchor: middle; }
+.g-lead { fill: none; stroke: rgba(255, 255, 255, .85); stroke-width: 1.2; stroke-linecap: round; }
+.g-flow { fill: none; stroke: rgba(255, 255, 255, .8); stroke-width: 5; stroke-linecap: round; }

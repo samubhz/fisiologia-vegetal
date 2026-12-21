@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <style>:root { --module: var(--c-verde); }
-  .barlbl { font-family: var(--mono); font-size: 9px; fill: var(--ink-faint); }
+  .barlbl { font-family: var(--mono); font-size: 9px; fill: rgba(244,248,238,.9); }
 </style>
 </head>
 <body>
@@ -64,12 +64,20 @@
       <div class="lab-head">Instrumento · balanço de ATP da oxidação de substratos</div>
       <div class="lab-body">
         <div class="lab-stage">
-          <svg viewBox="0 0 300 300" role="img" aria-label="Barra empilhada mostrando a contribuição de ATP de cada etapa da respiração.">
-            <line x1="60" y1="20" x2="60" y2="260" stroke="var(--line-firm)" stroke-width="1.5"/>
-            <line x1="60" y1="260" x2="280" y2="260" stroke="var(--line-firm)" stroke-width="1.5"/>
+          <svg viewBox="0 0 300 300" role="img" aria-label="Barra empilhada com a contribuição de ATP de cada etapa da respiração, ao lado de uma mitocôndria.">
+            <rect x="60" y="24" width="160" height="236" rx="6" fill="#fff" fill-opacity=".07"/>
+            <line x1="60" y1="20" x2="60" y2="260" stroke="#fff" stroke-opacity=".75" stroke-width="1.5"/>
+            <line x1="60" y1="260" x2="220" y2="260" stroke="#fff" stroke-opacity=".75" stroke-width="1.5"/>
             <g id="bars"></g>
             <g id="scale"></g>
-            <text x="170" y="288" text-anchor="middle" class="barlbl">contribuição de ATP por etapa</text>
+            <!-- mitocôndria -->
+            <g filter="url(#fvShadow)">
+              <rect x="232" y="70" width="54" height="150" rx="27" fill="url(#fvGold)" fill-opacity=".38" stroke="#fff" stroke-opacity=".75" stroke-width="1.2"/>
+              <path d="M247 92 H271 Q277 100 271 108 H247 Q241 116 247 124 H271 Q277 132 271 140 H247 Q241 148 247 156 H271 Q277 164 271 172 H247 Q241 180 247 188 H271" fill="none" stroke="#ffe9a8" stroke-width="2.6" stroke-linecap="round"/>
+              <ellipse cx="246" cy="84" rx="7" ry="3" fill="#fff" fill-opacity=".5"/>
+            </g>
+            <text class="g-lbl" x="259" y="238" text-anchor="middle">mitocôndria</text>
+            <text x="140" y="288" text-anchor="middle" class="barlbl">contribuição de ATP por etapa</text>
           </svg>
         </div>
 
@@ -189,7 +197,7 @@
             hint: "Proteína — esqueletos carbônicos ao ciclo de Krebs; QR ≈ 0,8–0,9; libera NH₃." }
   };
   var LABELS = ["Glicólise\n(substrato)", "Glicólise\n(NADH)", "Oxid. piruvato\n(NADH)", "Krebs\n(GTP)", "Fosforilação\noxidativa"];
-  var COLS = ["#7FB23A", "#58A63A", "#3C9A3C", "#2E7D32", "#1E5730"];
+  var COLS = ["#e4f5b0", "#bfe37f", "#8fcb5e", "#5fa843", "#f5c61b"];
 
   function q10Rate(t) {
     var r = Math.pow(2, (t - 25) / 10);
@@ -204,12 +212,12 @@
     var maxTotal = 32;
 
     // barras empilhadas
-    var g = "", y0 = 260, x = 110, w = 90, acc = 0;
+    var g = "", y0 = 260, x = 96, w = 90, acc = 0;
     d.stages.forEach(function (v, i) {
       if (v <= 0) return;
       var h = v / maxTotal * 230;
       acc += h;
-      g += '<rect x="' + x + '" y="' + (y0 - acc).toFixed(1) + '" width="' + w + '" height="' + h.toFixed(1) + '" fill="' + COLS[i] + '"/>';
+      g += '<rect x="' + x + '" y="' + (y0 - acc).toFixed(1) + '" width="' + w + '" height="' + h.toFixed(1) + '" fill="' + COLS[i] + '" stroke="rgba(255,255,255,.65)"/>';
     });
     // rótulo total
     g += '<text x="' + (x + w / 2) + '" y="' + (y0 - acc - 8) + '" text-anchor="middle" class="barlbl" fill="var(--ink)" font-size="12">' +
