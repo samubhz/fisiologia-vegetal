@@ -247,6 +247,7 @@
   // animação: açúcar da fonte descendo e se repartindo
   var sug = [];
   function tick() {
+    if (FV.reduceMotion) return;   // sem partículas para quem pede menos movimento
     var s = st;
     var rate = clamp(s.tot / 12, 0, 1);
     if (s.isSource && Math.random() < 0.04 + rate * 0.28) {

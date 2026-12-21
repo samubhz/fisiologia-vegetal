@@ -283,8 +283,9 @@
   }
 
   function anim() {
-    cur += (targetDx - cur) * 0.08;
-    sceneTilt += (targetTilt - sceneTilt) * 0.1;
+    var ease = FV.reduceMotion ? 1 : 0.08;   // sem transição para quem pede menos movimento
+    cur += (targetDx - cur) * ease;
+    sceneTilt += (targetTilt - sceneTilt) * (FV.reduceMotion ? 1 : 0.1);
     var isShoot = ORGAN === "caule";
     var dir = isShoot ? -1 : 1;             // -1 cresce para cima, +1 para baixo
     var bx = 150, by = 236, L = isShoot ? 172 : 62;

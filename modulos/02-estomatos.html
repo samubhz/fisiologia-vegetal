@@ -286,6 +286,7 @@
   // animação: K+ entrando quando abre, gás trocando pelo poro
   var ions = [], gas = [];
   function tick() {
+    if (FV.reduceMotion) return;   // sem partículas para quem pede menos movimento
     var s = st;
     if (s.open > 0.2 && Math.random() < s.open * 0.25) {
       var c = document.createElementNS("http://www.w3.org/2000/svg", "text");

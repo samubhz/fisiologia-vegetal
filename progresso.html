@@ -88,7 +88,7 @@
   document.getElementById("ring").style.background =
     "conic-gradient(var(--green-bright) " + pct + "%, var(--line) 0)";
   document.getElementById("ring").innerHTML = "<span>" + pct + "%</span>";
-  if (s.modulesDone === 10) document.getElementById("pHint").textContent = "Você concluiu todos os módulos. 🌳";
+  if (s.modulesDone === 10) document.getElementById("pHint").textContent = "Você concluiu todos os módulos.";
 
   // livro por módulo (para sugerir nos não concluídos)
   function livroDe(slug) {
@@ -137,7 +137,7 @@
     bx.innerHTML += '<div class="badge earned"><span class="badge-ic">' + b.icon + '</span><div><b>' + b.nome + '</b><span>' + b.desc + '</span></div></div>';
   });
   s.badgesLocked.forEach(function (b) {
-    bx.innerHTML += '<div class="badge locked"><span class="badge-ic">🔒</span><div><b>' + b.nome + '</b><span>' + b.desc + '</span></div></div>';
+    bx.innerHTML += '<div class="badge locked"><span class="badge-ic">' + FVP.ICONS.lock + '</span><span class="sr-only">Bloqueada: </span><div><b>' + b.nome + '</b><span>' + b.desc + '</span></div></div>';
   });
 
   document.getElementById("reset").addEventListener("click", function () {

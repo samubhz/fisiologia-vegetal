@@ -582,3 +582,105 @@ tbody tr:hover { background: var(--panel-2); }
 .g-mol  { font: 600 10px/1 var(--sans); fill: #1d3b2a; text-anchor: middle; }
 .g-lead { fill: none; stroke: rgba(255, 255, 255, .85); stroke-width: 1.2; stroke-linecap: round; }
 .g-flow { fill: none; stroke: rgba(255, 255, 255, .8); stroke-width: 5; stroke-linecap: round; }
+
+
+/* =========================================================================
+   Acessibilidade e uso no celular (auditoria de UI/UX)
+   ========================================================================= */
+
+/* tinta para texto com significado: contraste ≥ 4.5:1 nos dois temas */
+:root {
+  --ink-faint: #627063;
+  --link: #2f6b23;
+  --ok-ink: #2f6b23;
+  --warn-ink: #8f5a0c;
+  --bad-ink: #a8325a;
+  --focus: #1f5f17;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ink-faint: #94a393; --link: #9bd47c; --ok-ink: #9bd47c; --warn-ink: #e6b56c; --bad-ink: #f0a3bd; --focus: #f5c61b;
+  }
+}
+:root[data-theme="dark"] {
+  --ink-faint: #94a393; --link: #9bd47c; --ok-ink: #9bd47c; --warn-ink: #e6b56c; --bad-ink: #f0a3bd; --focus: #f5c61b;
+}
+:root[data-theme="light"] {
+  --ink-faint: #627063; --link: #2f6b23; --ok-ink: #2f6b23; --warn-ink: #8f5a0c; --bad-ink: #a8325a; --focus: #1f5f17;
+}
+
+a, .control label .val, .module-card .tag, .book-rack-all, .prog-mod-go, .prog-mod-st,
+.objectives h2, thead th, .ex-score-big, .prog-count strong, .prog-ring span { color: var(--link); }
+a:hover, .book-rack-all:hover, .prog-mod-go:hover { color: var(--ink); }
+.readout .row .v.good { color: var(--ok-ink); }
+.readout .row .v.warn { color: var(--warn-ink); }
+/* links sobre fundo escuro ou botões mantêm a própria cor */
+.site-header a, .site-footer a, .brand, .btn, .btn:hover, .module-card, .module-card:hover,
+.book-meta h3 a, .prog-mod h3 a, .pager a { color: inherit; }
+.site-nav a { color: var(--on-dark-soft); }
+.site-nav a:hover { color: #fff; }
+.site-nav a[aria-current="page"] { color: var(--green-deeper); }
+.btn, .btn:hover { color: var(--on-yellow); }
+.btn--ghost, .btn--ghost:hover { color: inherit; }
+.band--dark a:not(.btn) { color: var(--yellow); }
+.site-footer a:hover { color: var(--yellow); }
+.pager a { color: var(--ink-soft); }
+
+/* foco de teclado sempre visível */
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
+.site-header :focus-visible, .module-hero :focus-visible, .band--dark :focus-visible,
+.site-footer :focus-visible, .lab-head :focus-visible { outline-color: var(--yellow); }
+.btn:focus-visible, .seg button:focus-visible { border-radius: var(--pill); }
+
+/* alvos de toque confortáveis */
+.site-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.theme-toggle { width: 44px; height: 44px; }
+.progress-pill { min-height: 44px; padding-inline: 12px 14px; }
+.seg button { min-height: 44px; padding-inline: 16px; }
+.control input[type="range"] { min-height: 32px; }
+.quiz .opts button { min-height: 48px; }
+.admin-list button { min-height: 40px; padding: 8px 14px !important; }
+.deepen > summary { min-height: 52px; }
+
+/* rótulo dos controles: o valor fica à direita sem quebrar o texto com índices */
+.control label { display: block; overflow: hidden; line-height: 1.4; }
+.control label .val { float: right; margin-left: 12px; padding-left: 0; }
+
+/* quiz: certo/errado não depende só de cor */
+.quiz .opts button.chosen-ok::after,
+.quiz .opts button.chosen-x::after { float: right; margin-left: 12px; font-weight: 700; }
+.quiz .opts button.chosen-ok::after { content: "\2713"; color: var(--ok-ink); }
+.quiz .opts button.chosen-x::after  { content: "\2715"; color: var(--bad-ink); }
+.quiz .opts button:disabled { opacity: .62; cursor: default; color: var(--ink); }
+.quiz .opts button:disabled:hover { background: var(--panel-2); border-color: var(--line-firm); }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ícones (SVG) das conquistas, da pílula e do aviso */
+.badge-ic, .fv-toast-ic { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; flex: none; font-size: 0; }
+.badge.earned .badge-ic, .fv-toast-ic { background: var(--yellow); color: var(--on-yellow); }
+.badge.locked .badge-ic { background: var(--panel-2); color: var(--ink-faint); }
+.badge.locked { opacity: 1; }
+.badge.locked b, .badge.locked span { color: var(--ink-faint); }
+.badge-ic svg, .fv-toast-ic svg { width: 22px; height: 22px; }
+.progress-pill .pp-leaf { display: grid; color: var(--lime); }
+.progress-pill .pp-leaf svg { width: 16px; height: 16px; }
+
+/* cabeçalho no celular: marca + progresso + tema na 1ª linha, links na 2ª */
+@media (max-width: 720px) {
+  .site-header .wrap { height: auto; flex-wrap: wrap; gap: 4px 8px; padding-block: 8px 6px; }
+  .site-nav { display: contents; }
+  .site-header { position: static; }
+  .brand { order: 0; flex: 1 1 0; min-width: 0; min-height: 44px; }
+  .progress-pill { order: 1; }
+  .theme-toggle { order: 2; }
+  .site-header .wrap::after { content: ""; order: 3; flex-basis: 100%; height: 0; }
+  .site-nav a:not(.progress-pill) { order: 4; flex: 1 1 auto; justify-content: center; padding-inline: 6px; font-size: .9rem; white-space: nowrap; }
+  section { scroll-margin-top: 16px; }
+  .pager { flex-direction: column; }
+  .pager a, .pager a.next { max-width: 100%; text-align: left; margin-left: 0; }
+  .lab-stage, .lab-controls { padding: 18px; }
+  .quiz { padding: 20px 16px; }
+}
+/* a pílula de progresso não vira "aba ativa" clara na própria página */
+.site-nav a.progress-pill[aria-current="page"] { background: color-mix(in srgb, var(--lime) 30%, transparent); }

@@ -225,7 +225,7 @@
         '<p class="ex-intro">' + N + " questões sorteadas de um banco de " + bank.length +
         '. Responda todas para ver o resultado — depois é só <em>Refazer</em> para um novo sorteio.</p>' +
         '<div class="ex-body"></div>' +
-        '<div class="ex-result" hidden></div>';
+        '<div class="ex-result" role="status" hidden></div>';
       sec.appendChild(head);
       var body = head.querySelector(".ex-body");
       var chosen = shuffle(bank).slice(0, N);
@@ -251,6 +251,9 @@
             locked = true;
             var ok = b.dataset.ok === "1";
             b.classList.add(ok ? "chosen-ok" : "chosen-x");
+            b.setAttribute("aria-pressed", "true");
+            b.insertAdjacentHTML("beforeend", '<span class="sr-only"> — ' + (ok ? "resposta correta" : "resposta incorreta") + "</span>");
+            btns.forEach(function (x) { if (x !== b) x.disabled = true; });
             answered++; if (ok) correct++;
             if (answered === chosen.length) finish(head, correct, chosen.length);
           });
@@ -287,7 +290,7 @@
       box.innerHTML = html;
       box.hidden = false;
       box.querySelector(".ex-redo").addEventListener("click", build);
-      box.scrollIntoView({ behavior: "smooth", block: "center" });
+      box.scrollIntoView({ behavior: window.FV && window.FV.reduceMotion ? "auto" : "smooth", block: "center" });
     }
 
     function pickLivro(slug) {
@@ -444,6 +447,7 @@
 
   /* ---------- Helper exposto p/ instrumentos ---------- */
   window.FV = {
+    reduceMotion: !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches),
     clamp: function (v, a, b) { return Math.max(a, Math.min(b, v)); },
     lerp: function (a, b, t) { return a + (b - a) * t; },
     fmt: function (v, d) { return (typeof d === "number" ? v.toFixed(d) : String(v)); }
