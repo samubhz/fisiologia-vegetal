@@ -34,14 +34,30 @@
 <main id="conteudo">
 
   <section class="module-hero">
-    <div class="wrap">
+    <div class="wrap hero-split">
+      <div>
       <p class="kicker">Módulo 02 · Funções internas</p>
       <h1>Estômatos e transpiração</h1>
       <p class="lead">Cada estômato aberto é uma aposta: deixar o CO<sub>2</sub> entrar para a fotossíntese custa perder água por difusão. As <span class="term" data-term="células-guarda">células-guarda</span> ajustam essa aposta minuto a minuto.</p>
+      </div>
+      <figure class="hero-fig">
+        <img src="../assets/img/02-estomatos.webp" alt="Superfície de uma folha vista de perto, com um estômato aberto: duas células-guarda com cloroplastos em volta do poro." width="1280" height="960" fetchpriority="high">
+        <span class="pin" style="left:38%;top:52%" aria-hidden="true">1</span><span class="pin" style="left:51%;top:47%" aria-hidden="true">2</span><span class="pin" style="left:58%;top:14%" aria-hidden="true">3</span><span class="pin" style="left:18%;top:78%" aria-hidden="true">4</span>
+      </figure>
     </div>
   </section>
 
   <div class="wrap prose">
+
+    <div class="fig-legend">
+      <h2>Na ilustração</h2>
+      <ol>
+        <li><strong>Células-guarda</strong> — ganham K⁺ e água, ficam túrgidas e se curvam, abrindo a fenda.</li>
+        <li><strong>Poro (ostíolo)</strong> — por aqui entra o CO₂ e sai o vapor d'água.</li>
+        <li><strong>Vapor e gases</strong> — a troca gasosa acontece nos dois sentidos pelo mesmo poro.</li>
+        <li><strong>Células epidérmicas</strong> — recobertas por cutícula, quase impermeáveis: a troca fica concentrada nos estômatos.</li>
+      </ol>
+    </div>
 
     <div class="objectives">
       <h2>Neste módulo você vai conseguir</h2>
@@ -62,38 +78,11 @@
       <div class="lab-head">Instrumento · abertura estomática vs. luz, CO₂ e ABA</div>
       <div class="lab-body">
         <div class="lab-stage">
-          <svg viewBox="0 0 320 320" role="img" aria-label="Estômato visto de cima: duas células-guarda com cloroplastos delimitam o poro, cercadas por células epidérmicas.">
-            <!-- células epidérmicas (vidro) -->
-            <g fill="#ffffff" fill-opacity=".11" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.2">
-              <path d="M16 30 Q60 20 104 34 Q112 70 100 104 Q60 116 20 100 Q10 66 16 30Z"/>
-              <path d="M112 32 Q160 18 208 32 Q214 60 206 86 Q160 76 114 86 Q106 60 112 32Z"/>
-              <path d="M216 34 Q260 20 304 30 Q310 66 300 100 Q260 116 220 104 Q208 70 216 34Z"/>
-              <path d="M16 290 Q60 300 104 286 Q112 250 100 216 Q60 204 20 220 Q10 254 16 290Z"/>
-              <path d="M112 288 Q160 302 208 288 Q214 260 206 234 Q160 244 114 234 Q106 260 112 288Z"/>
-              <path d="M216 286 Q260 300 304 290 Q310 254 300 220 Q260 204 220 216 Q208 250 216 286Z"/>
-              <path d="M14 112 Q44 124 60 150 Q62 160 60 170 Q44 196 14 208 Q8 160 14 112Z"/>
-              <path d="M306 112 Q276 124 260 150 Q258 160 260 170 Q276 196 306 208 Q312 160 306 112Z"/>
-            </g>
-            <!-- poro -->
-            <ellipse id="pore" cx="160" cy="160" rx="46" ry="6" fill="#0e2714" stroke="#eef9d6" stroke-opacity=".6" stroke-width="1"/>
-            <!-- células-guarda -->
-            <g filter="url(#fvShadow)">
-              <path id="gcTop" d="M70 150 C70 110 110 96 160 96 C210 96 250 110 250 150 C250 140 210 128 160 128 C110 128 70 140 70 150 Z"
-                    fill="url(#fvLeaf)" fill-opacity="0.8" stroke="#eef9d6" stroke-opacity=".85" stroke-width="1.5"/>
-              <path id="gcBot" d="M70 170 C70 210 110 224 160 224 C210 224 250 210 250 170 C250 180 210 192 160 192 C110 192 70 180 70 170 Z"
-                    fill="url(#fvLeafB)" fill-opacity="0.8" stroke="#eef9d6" stroke-opacity=".85" stroke-width="1.5"/>
-            </g>
-            <!-- cloroplastos -->
-            <g fill="url(#fvCell)" stroke="#2d6b2c" stroke-opacity=".6" stroke-width=".8">
-              <circle cx="108" cy="120" r="5"/><circle cx="134" cy="112" r="5"/><circle cx="160" cy="110" r="5"/><circle cx="186" cy="112" r="5"/><circle cx="212" cy="120" r="5"/>
-              <circle cx="108" cy="200" r="5"/><circle cx="134" cy="208" r="5"/><circle cx="160" cy="210" r="5"/><circle cx="186" cy="208" r="5"/><circle cx="212" cy="200" r="5"/>
-            </g>
-            <g id="ions"></g>
-            <g id="gas"></g>
-            <path class="g-lead" d="M160 64 V94"/>
-            <text class="g-lbl" x="160" y="58" text-anchor="middle">células-guarda</text>
-            <text class="g-sub" x="160" y="268" text-anchor="middle">vista da epiderme</text>
-          </svg>
+          <div class="state-stack" role="img" aria-label="Estômato visto de perto na superfície da folha; o poro abre e fecha conforme os controles.">
+            <img src="../assets/img/02-fechado.webp" alt="" width="1280" height="960">
+            <img id="stAberto" class="st-top" src="../assets/img/02-estomatos.webp" alt="" width="1280" height="960">
+            <div class="st-meter"><span>abertura do poro</span><div><i id="apFill"></i></div></div>
+          </div>
         </div>
 
         <div class="lab-controls">
@@ -266,13 +255,9 @@
     E.oSt.className = "v " + (s.st === "aberto" ? "good" : s.st === "fechado" ? "warn" : "");
     E.oWue.className = "v " + (s.A > 0.2 && s.wue >= 4 ? "good" : s.A > 0.2 ? "" : "warn");
 
-    // desenho do poro
-    var ry = 2 + s.open * 30;
-    E.pore.setAttribute("ry", ry.toFixed(1));
-    // células-guarda curvam-se: mais túrgidas => mais "gordas" (path fixo, mudamos opacidade + leve escala)
-    var fill = (0.62 + 0.38 * s.open).toFixed(2);
-    E.gcTop.setAttribute("fill-opacity", fill);
-    E.gcBot.setAttribute("fill-opacity", fill);
+    // a imagem do estômato aberto aparece por cima da do fechado conforme a abertura
+    document.getElementById("stAberto").style.opacity = s.open.toFixed(2);
+    document.getElementById("apFill").style.width = clamp(s.open * 100, 2, 100).toFixed(0) + "%";
 
     var note;
     if (s.aba > 0.5) note = "ABA alto: canais de ânions (SLAC1) abrem, K⁺ sai (GORK), o turgor cai e o poro fecha — luz e CO₂ perdem influência.";
@@ -331,7 +316,6 @@
 
   ["par", "co2", "aba", "vpd"].forEach(function (k) { E[k].addEventListener("input", render); });
   render();
-  requestAnimationFrame(tick);
 })();
 </script>
 </body>

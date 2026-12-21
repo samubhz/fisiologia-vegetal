@@ -684,3 +684,76 @@ a:hover, .book-rack-all:hover, .prog-mod-go:hover { color: var(--ink); }
 }
 /* a pílula de progresso não vira "aba ativa" clara na própria página */
 .site-nav a.progress-pill[aria-current="page"] { background: color-mix(in srgb, var(--lime) 30%, transparent); }
+
+
+/* =========================================================================
+   Ilustrações (imagens) — página inicial, capa de cada módulo e cartões
+   ========================================================================= */
+.hero-art { background: none; aspect-ratio: 4 / 3; border: 1px solid rgba(255, 255, 255, .14); }
+.hero-art img, .hero-fig img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.module-hero .hero-split { grid-template-columns: 1.08fr .92fr; }
+.hero-fig {
+  position: relative; margin: 0; aspect-ratio: 4 / 3; overflow: hidden;
+  border-radius: var(--radius-xl); box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255, 255, 255, .14);
+}
+.pin {
+  position: absolute; transform: translate(-50%, -50%);
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--yellow); color: var(--on-yellow);
+  font: 700 .82rem/1 var(--display); display: grid; place-items: center;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, .9), 0 4px 12px rgba(0, 0, 0, .4);
+}
+
+.fig-legend {
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-lg);
+  padding: 22px 26px; margin: 0 0 28px; box-shadow: var(--shadow);
+}
+.fig-legend h2 { margin: 0 0 .8em; font: 500 .82rem/1 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--link); }
+.fig-legend ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px 26px; counter-reset: pin; }
+.fig-legend li { counter-increment: pin; position: relative; padding-left: 38px; font-size: .95rem; line-height: 1.5; }
+.fig-legend li::before {
+  content: counter(pin); position: absolute; left: 0; top: 0;
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--yellow); color: var(--on-yellow);
+  font: 700 .8rem/1 var(--display); display: grid; place-items: center;
+}
+.fig-legend + .objectives { margin-top: 0; }
+
+/* cartões de módulo com imagem */
+.module-card { padding: 0; gap: 0; overflow: hidden; }
+.mc-img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform .45s ease; }
+.module-card:hover .mc-img { transform: scale(1.05); }
+.mc-body { display: flex; flex-direction: column; gap: 9px; padding: 20px 22px 22px; flex: 1; }
+.mc-body h3 { margin-top: .3em; }
+
+.prog-mod { overflow: hidden; }
+.prog-mod-img { width: calc(100% + 40px); max-width: none; margin: -18px -20px 14px; aspect-ratio: 16 / 7; object-fit: cover; }
+
+@media (max-width: 860px) {
+  .module-hero .hero-split { grid-template-columns: 1fr; }
+  .hero-fig { aspect-ratio: 16 / 11; }
+}
+
+/* simuladores que alternam entre duas ilustrações (ex.: estômato fechado ↔ aberto) */
+.lab-stage { gap: 18px; align-content: center; }
+.state-stack {
+  position: relative; width: 100%; max-width: 580px; aspect-ratio: 4 / 3; overflow: hidden;
+  border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); border: 1px solid rgba(255, 255, 255, .18);
+}
+.state-stack img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.state-stack .st-top { opacity: 0; transition: opacity .35s ease; }
+.st-tag, .st-meter { position: absolute; background: rgba(15, 36, 18, .8); color: #fff; font: 500 .74rem/1 var(--mono); }
+.st-tag { left: 12px; top: 12px; padding: 8px 12px; border-radius: var(--pill); letter-spacing: .06em; text-transform: uppercase; }
+.st-meter { left: 12px; right: 12px; bottom: 12px; padding: 10px 12px; border-radius: var(--radius); display: flex; align-items: center; gap: 12px; }
+.st-meter div { flex: 1; height: 8px; border-radius: 99px; background: rgba(255, 255, 255, .24); overflow: hidden; }
+.st-meter i { display: block; height: 100%; width: 0; border-radius: 99px; background: var(--lime); transition: width .3s ease, background .3s ease; }
+.st-meter i.mid { background: var(--yellow); }
+.st-meter i.bad { background: #ff7a5c; }
+.mc-img, .prog-mod-img { height: auto; }
+/* a ilustração do simulador acompanha a rolagem enquanto se mexe nos controles */
+@media (min-width: 821px) {
+  .lab-stage { align-items: start; align-content: start; }
+  .lab-stage > :first-child { position: sticky; top: 92px; }
+}

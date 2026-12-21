@@ -34,14 +34,30 @@
 <main id="conteudo">
 
   <section class="module-hero">
-    <div class="wrap">
+    <div class="wrap hero-split">
+      <div>
       <p class="kicker">Módulo 08 · Percepção e resposta</p>
       <h1>Luz e fotomorfogênese</h1>
       <p class="lead">A luz não é só energia para a fotossíntese &mdash; é informação. Fotorreceptores dizem à planta se está no claro ou no escuro, se há vizinhos sombreando e em que época do ano ela se encontra.</p>
+      </div>
+      <figure class="hero-fig">
+        <img src="../assets/img/08-luz.webp" alt="Planta florida no centro, com o sol de um lado e a lua do outro." width="1280" height="960" fetchpriority="high">
+        <span class="pin" style="left:16%;top:20%" aria-hidden="true">1</span><span class="pin" style="left:86%;top:18%" aria-hidden="true">2</span><span class="pin" style="left:50%;top:66%" aria-hidden="true">3</span><span class="pin" style="left:42%;top:30%" aria-hidden="true">4</span>
+      </figure>
     </div>
   </section>
 
   <div class="wrap prose">
+
+    <div class="fig-legend">
+      <h2>Na ilustração</h2>
+      <ol>
+        <li><strong>Dia</strong> — a luz vermelha converte o fitocromo na forma ativa, Pfr.</li>
+        <li><strong>Noite</strong> — o Pfr decai no escuro: a planta mede a duração da noite.</li>
+        <li><strong>Folhas</strong> — percebem o fotoperíodo e produzem o sinal de floração (FT).</li>
+        <li><strong>Flores</strong> — o sinal chega ao meristema e dispara a floração.</li>
+      </ol>
+    </div>
 
     <div class="objectives">
       <h2>Neste módulo você vai conseguir</h2>
@@ -63,7 +79,7 @@
       <div class="lab-head">Instrumento · comprimento da noite, quebra de noite e floração</div>
       <div class="lab-body">
         <div class="lab-stage">
-          <svg viewBox="0 0 320 300" role="img" aria-label="Barra de 24 horas com dia e noite, curva de decaimento do Pfr durante a noite e planta que floresce ou não.">
+          <svg viewBox="0 0 320 232" role="img" aria-label="Barra de 24 horas com dia e noite, curva de decaimento do Pfr durante a noite e planta que floresce ou não.">
             <defs><clipPath id="luzBarClip"><rect x="20" y="40" width="280" height="34" rx="9"/></clipPath></defs>
             <circle cx="30" cy="24" r="8" fill="url(#fvSun)"/>
             <path d="M296 15 A9 9 0 1 0 303 31 A7.5 7.5 0 1 1 296 15 Z" fill="#eef2ff"/>
@@ -85,19 +101,11 @@
             <line id="critLine" x1="20" y1="185" x2="300" y2="185" stroke="#f5c61b" stroke-dasharray="4 3" stroke-width="1.5"/>
             <text class="g-sub" x="298" y="180" text-anchor="end" style="fill:#f5c61b">limiar</text>
             <path id="pfrCurve" d="" fill="none" stroke="#e6dbff" stroke-width="3" stroke-linecap="round" filter="url(#fvGlow)"/>
-
-            <!-- planta -->
-            <path d="M112 292 Q160 278 208 292 V300 H112 Z" fill="url(#fvSoil)"/>
-            <rect x="157" y="242" width="6" height="46" rx="3" fill="url(#fvStem)"/>
-            <path d="M160 268 q -22 -12 -34 -2 q 14 14 34 6 Z" fill="url(#fvLeaf)"/>
-            <path d="M160 260 q 22 -12 34 -2 q -14 14 -34 6 Z" fill="url(#fvLeafB)"/>
-            <g id="flower" opacity="0">
-              <g fill="url(#fvPink)" stroke="#fff" stroke-opacity=".5">
-                <circle cx="149" cy="240" r="6"/><circle cx="171" cy="240" r="6"/><circle cx="160" cy="229" r="6"/><circle cx="154" cy="248" r="6"/><circle cx="166" cy="248" r="6"/>
-              </g>
-              <circle cx="160" cy="240" r="6" fill="url(#fvSun)"/>
-            </g>
           </svg>
+          <div class="state-stack" role="img" aria-label="Planta entre o sol e a lua; as flores aparecem quando o fotoperíodo induz a floração.">
+            <img src="../assets/img/08-vegetativa.webp" alt="" width="1280" height="960">
+            <img id="flower" class="st-top" src="../assets/img/08-luz.webp" alt="" width="1280" height="960">
+          </div>
         </div>
 
         <div class="lab-controls">
@@ -239,7 +247,7 @@
     }
     E.pfrCurve.setAttribute("d", d);
 
-    E.flower.setAttribute("opacity", flowers ? "1" : "0");
+    E.flower.style.opacity = flowers ? "1" : "0";
 
     var note;
     if (TYPE === "neutra") note = "Planta neutra: floresce por idade/tamanho, não pelo fotoperíodo. A quebra de noite não altera o resultado.";

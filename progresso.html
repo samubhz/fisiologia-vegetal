@@ -120,6 +120,7 @@
       if (lv) extra = '<p class="prog-mod-book">Próximo passo: <a href="' + bookHref(lv) + '" target="_blank" rel="sponsored noopener noreferrer">' + lv.titulo + '</a></p>';
     }
     card.innerHTML =
+      '<img class="prog-mod-img" src="assets/img/' + slug + '-p.webp" alt="" loading="lazy" width="640" height="480">' +
       '<div class="prog-mod-h"><span class="prog-mod-n">' + num + '</span>' +
       '<span class="prog-mod-st">' + (m.done ? "✔ concluído" : (m.attempts ? "em andamento" : "não iniciado")) + '</span></div>' +
       '<h3><a href="modulos/' + slug + '.html">' + NOME[slug] + '</a></h3>' +

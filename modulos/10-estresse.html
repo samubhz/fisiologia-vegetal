@@ -34,14 +34,31 @@
 <main id="conteudo">
 
   <section class="module-hero">
-    <div class="wrap">
+    <div class="wrap hero-split">
+      <div>
       <p class="kicker">Módulo 10 · Percepção e resposta</p>
       <h1>Fisiologia do estresse</h1>
       <p class="lead">Presa ao solo, a planta não foge do estresse &mdash; ela o percebe, sinaliza e remodela seu metabolismo. A diferença entre morrer e sobreviver muitas vezes está em <em>já ter passado por aquilo antes</em>.</p>
+      </div>
+      <figure class="hero-fig">
+        <img src="../assets/img/10-estresse.webp" alt="Planta em vaso com metade saudável e metade murcha, cercada por geada, sol forte e cristais de sal." width="1280" height="960" fetchpriority="high">
+        <span class="pin" style="left:36%;top:40%" aria-hidden="true">1</span><span class="pin" style="left:66%;top:42%" aria-hidden="true">2</span><span class="pin" style="left:10%;top:16%" aria-hidden="true">3</span><span class="pin" style="left:88%;top:14%" aria-hidden="true">4</span><span class="pin" style="left:63%;top:91%" aria-hidden="true">5</span>
+      </figure>
     </div>
   </section>
 
   <div class="wrap prose">
+
+    <div class="fig-legend">
+      <h2>Na ilustração</h2>
+      <ol>
+        <li><strong>Tecido saudável</strong> — respostas de aclimatação seguram o dano.</li>
+        <li><strong>Dano</strong> — murcha, clorose e necrose quando o limite é ultrapassado.</li>
+        <li><strong>Frio</strong> — membranas enrijecem e pode formar gelo.</li>
+        <li><strong>Calor e seca</strong> — proteínas desdobram e a planta perde turgor.</li>
+        <li><strong>Salinidade</strong> — efeito osmótico somado à toxicidade do Na⁺.</li>
+      </ol>
+    </div>
 
     <div class="objectives">
       <h2>Neste módulo você vai conseguir</h2>
@@ -63,24 +80,12 @@
       <div class="lab-head">Instrumento · dano e tolerância por estressor</div>
       <div class="lab-body">
         <div class="lab-stage">
-          <svg viewBox="0 0 300 300" role="img" aria-label="Planta em vaso cujo aspecto (murcha e escurecimento) reflete o nível de dano, com o estressor representado ao redor.">
-            <g id="stzIcon"></g>
-            <!-- vaso -->
-            <path d="M102 264 h96 l-10 32 h-76 Z" fill="url(#fvPot)"/>
-            <rect x="96" y="250" width="108" height="15" rx="5" fill="url(#fvPot)" stroke="#fff" stroke-opacity=".25"/>
-            <ellipse cx="150" cy="251" rx="48" ry="4.5" fill="url(#fvSoil)"/>
-            <line x1="150" y1="250" x2="150" y2="118" stroke="#5fa843" stroke-width="7" stroke-linecap="round" id="stem"/>
-            <g filter="url(#fvShadow)">
-            <g id="lf1"><path d="M150 150 C120 138 92 146 74 120 C110 104 146 116 150 150 Z" fill="url(#fvLeaf)"/><path d="M150 150 C120 138 92 146 74 120 C110 104 146 116 150 150 Z" fill="url(#fvGloss)"/><path d="M150 150 C128 140 104 130 80 121" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.2"/></g>
-            <g id="lf2"><path d="M150 138 C180 126 208 134 226 108 C190 92 154 104 150 138 Z" fill="url(#fvLeafB)"/><path d="M150 138 C180 126 208 134 226 108 C190 92 154 104 150 138 Z" fill="url(#fvGloss)"/><path d="M150 138 C172 128 196 118 220 109" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.2"/></g>
-            <g id="lf3"><path d="M150 120 C124 108 100 116 84 92 C114 78 146 90 150 120 Z" fill="url(#fvLeaf)"/><path d="M150 120 C124 108 100 116 84 92 C114 78 146 90 150 120 Z" fill="url(#fvGloss)"/><path d="M150 120 C130 110 108 102 90 93" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.2"/></g>
-            <g id="lf4"><path d="M150 110 C176 98 200 104 214 82 C188 68 156 80 150 110 Z" fill="url(#fvLeafB)"/><path d="M150 110 C176 98 200 104 214 82 C188 68 156 80 150 110 Z" fill="url(#fvGloss)"/><path d="M150 110 C170 100 192 92 208 83" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.2"/></g>
-            </g>
-            <!-- barra de dano -->
-            <rect x="258" y="60" width="14" height="180" rx="7" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-opacity=".6"/>
-            <rect id="dmgBar" x="258" y="200" width="14" height="40" rx="7" fill="url(#fvAmber)"/>
-            <text class="g-sub" x="265" y="254" text-anchor="middle">dano</text>
-          </svg>
+          <div class="state-stack" role="img" aria-label="Planta em vaso; a aparência passa de saudável a seca e escurecida conforme o dano.">
+            <img src="../assets/img/10-saudavel.webp" alt="" width="1280" height="960">
+            <img id="stDano" class="st-top" src="../assets/img/10-danificada.webp" alt="" width="1280" height="960">
+            <span class="st-tag" id="stzTag"></span>
+            <div class="st-meter"><span>dano</span><div><i id="dmgFill"></i></div></div>
+          </div>
         </div>
 
         <div class="lab-controls">
@@ -215,38 +220,14 @@
     E.oPrg.textContent = prg;
     E.oPrg.className = "v " + (dmg < 40 ? "good" : "warn");
 
-    // visual
+    // visual: a imagem da planta danificada aparece por cima da saudável conforme o dano
     var t = dmg / 100;
-    var col = lerpColor(t);
-    leaves.forEach(function (g, i) {
-      g.querySelector("path").setAttribute("fill", col);
-      var droop = t * (STZ === "alag" ? 10 : 34) * (i % 2 ? 1 : -1);
-      g.setAttribute("transform", "rotate(" + droop.toFixed(1) + " " + pivots[i][0] + " " + pivots[i][1] + ")");
-    });
-    E.stem.setAttribute("stroke", lerpColor(t * 0.7));
-
-    // estressor desenhado ao redor da planta (intensidade → opacidade)
-    var ic = document.getElementById("stzIcon"), ih = "";
-    var flake = function (x, y, k) {
-      return '<g transform="translate(' + x + ' ' + y + ') scale(' + k + ')" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M0 -9V9M-8 -4.5L8 4.5M-8 4.5L8 -4.5"/></g>';
-    };
-    var ion = function (x, y, txt) {
-      return '<circle cx="' + x + '" cy="' + y + '" r="11" fill="url(#fvViolet)" stroke="#fff" stroke-opacity=".7"/><text class="g-mol" x="' + x + '" y="' + (y + 3.5) + '" style="font-size:8px">' + txt + '</text>';
-    };
-    if (STZ === "seca") ih = '<circle cx="46" cy="48" r="30" fill="url(#fvSun)" opacity=".28"/><circle cx="46" cy="48" r="16" fill="url(#fvSun)"/>' +
-      '<path d="M112 272 l8 8 -5 7 7 7 M186 270 l-7 9 6 7 -6 8" stroke="#5a3520" stroke-width="2" fill="none" stroke-linecap="round"/><text class="g-sub" x="46" y="92" text-anchor="middle">solo seco</text>';
-    else if (STZ === "calor") ih = '<circle cx="46" cy="48" r="38" fill="url(#fvSun)" opacity=".3"/><circle cx="46" cy="48" r="19" fill="url(#fvSun)"/>' +
-      '<path d="M28 200 q8 -10 0 -20 q-8 -10 0 -20 M52 206 q8 -10 0 -20 q-8 -10 0 -20 M236 206 q8 -10 0 -20 q-8 -10 0 -20" stroke="#ffd98a" stroke-width="2.5" fill="none" stroke-linecap="round"/>';
-    else if (STZ === "frio") ih = flake(40, 44, 1.4) + flake(86, 86, 0.9) + flake(222, 40, 1.1) + flake(38, 170, 0.8) + flake(228, 186, 0.9);
-    else if (STZ === "sal") ih = ion(52, 236, "Na⁺") + ion(232, 228, "Cl⁻") + ion(72, 276, "Cl⁻") + ion(226, 274, "Na⁺");
-    else ih = '<path d="M0 232 Q75 224 150 232 T300 230 V300 H0 Z" fill="#7fc4ee" fill-opacity=".45"/><path d="M0 232 Q75 224 150 232 T300 230" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/>' +
-      '<circle cx="60" cy="262" r="5" fill="url(#fvBubble)" stroke="#fff" stroke-opacity=".7"/><circle cx="234" cy="270" r="4" fill="url(#fvBubble)" stroke="#fff" stroke-opacity=".7"/><circle cx="80" cy="284" r="3" fill="url(#fvBubble)" stroke="#fff" stroke-opacity=".7"/>';
-    ic.innerHTML = ih;
-    ic.setAttribute("opacity", (0.25 + 0.75 * I / 100).toFixed(2));
-    var h = clamp(t * 180, 6, 180);
-    E.dmgBar.setAttribute("y", (240 - h).toFixed(1));
-    E.dmgBar.setAttribute("height", h.toFixed(1));
-    E.dmgBar.setAttribute("fill", dmg < 40 ? "url(#fvStem)" : dmg < 75 ? "url(#fvAmber)" : "#d1492f");
+    document.getElementById("stDano").style.opacity = t.toFixed(2);
+    var df = document.getElementById("dmgFill");
+    df.style.width = clamp(dmg, 2, 100).toFixed(0) + "%";
+    df.className = dmg < 40 ? "" : dmg < 75 ? "mid" : "bad";
+    document.getElementById("stzTag").textContent =
+      ({ seca: "Seca", sal: "Salinidade", frio: "Frio", calor: "Calor", alag: "Alagamento" })[STZ] + " · " + I + " %";
 
     var note;
     if (dmg < 5) note = "Intensidade abaixo do limiar de dano: as respostas de aclimatação dão conta e o crescimento segue quase normal.";
