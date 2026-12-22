@@ -120,8 +120,15 @@ class MD:
                     cap = "**" + rot + "**" + (" — " + desc + "." if desc else "")
                     self.figs.append((f, cap))
                     alt = html.escape(re.sub(r"[*`]", "", cap) or "Figura da apostila", quote=True)
-                    self.out.append('<figure class="apo-fig"><img src="%s" alt="%s" loading="lazy">%s</figure>'
-                                    % (f, alt, "<figcaption>%s</figcaption>" % self.inline(cap) if cap else ""))
+                    fc = "<figcaption>%s</figcaption>" % self.inline(cap) if cap else ""
+                    ilu = ilustracao(f)
+                    if ilu:   # ilustração pintada + esquema com rótulos recolhido
+                        self.out.append('<figure class="apo-fig apo-ilu"><img src="%s" width="1280" height="960" alt="%s" loading="lazy">%s'
+                                        '<details class="apo-esq"><summary>Ver esquema com rótulos</summary>'
+                                        '<a href="%s" target="_blank" rel="noopener" title="Abrir o esquema ampliado"><img src="%s" alt="Esquema com rótulos: %s" loading="lazy"></a></details></figure>'
+                                        % (ilu, alt, fc, f, f, alt))
+                    else:
+                        self.out.append('<figure class="apo-fig"><img src="%s" alt="%s" loading="lazy">%s</figure>' % (f, alt, fc))
                 para = []
 
         while i < n:
@@ -229,6 +236,12 @@ class MD:
             part, pos = build(pos, items[pos][0])
             out += part
         return out
+
+
+def ilustracao(f, mini=False):
+    """Caminho (relativo a apostila/) da ilustração pintada de uma figura, se existir."""
+    nome = pathlib.Path(f).stem + ("-p" if mini else "") + ".webp"
+    return "ilustracoes/" + nome if (ROOT / "apostila" / "ilustracoes" / nome).exists() else ""
 
 
 def inl(t):
@@ -470,11 +483,17 @@ def main():
                 if "—" not in capt:
                     t = svg_titulo(SRC / f)
                     capt = (capt + " — " + t) if capt and t else (capt or t)
-                cards += ('<figure class="apo-fig"><a href="../apostila/%s" target="_blank" rel="noopener" title="Abrir a figura ampliada">'
-                          '<img src="../apostila/%s" alt="%s" loading="lazy"></a><figcaption>%s <a href="../apostila/%s">ver no capítulo</a></figcaption></figure>'
-                          % (f, f, html.escape(capt, quote=True), html.escape(capt), by_num[x]["html"]))
-        galeria = ('    <section class="fig-galeria" aria-label="Esquemas e gráficos do tema">\n      <h2>Esquemas e gráficos do tema</h2>\n'
-                   '      <p>Figuras da apostila sobre este assunto. Clique para ampliar.</p>\n      <div class="fig-grid">%s</div>\n    </section>\n' % cards) if cards else ""
+                ilu, mini = ilustracao(f), ilustracao(f, True)
+                if ilu:
+                    cards += ('<figure class="apo-fig apo-ilu"><a href="../apostila/%s" target="_blank" rel="noopener" title="Abrir a ilustração ampliada">'
+                              '<img src="../apostila/%s" width="640" height="480" alt="%s" loading="lazy"></a><figcaption>%s <a href="../apostila/%s">ver no capítulo</a></figcaption></figure>'
+                              % (ilu, mini or ilu, html.escape(capt, quote=True), html.escape(capt), by_num[x]["html"]))
+                else:
+                    cards += ('<figure class="apo-fig"><a href="../apostila/%s" target="_blank" rel="noopener" title="Abrir a figura ampliada">'
+                              '<img src="../apostila/%s" alt="%s" loading="lazy"></a><figcaption>%s <a href="../apostila/%s">ver no capítulo</a></figcaption></figure>'
+                              % (f, f, html.escape(capt, quote=True), html.escape(capt), by_num[x]["html"]))
+        galeria = ('    <section class="fig-galeria" aria-label="Ilustrações do tema">\n      <h2>Ilustrações do tema</h2>\n'
+                   '      <p>Ilustrações da apostila sobre este assunto. Clique para ampliar; o esquema com rótulos está no capítulo.</p>\n      <div class="fig-grid">%s</div>\n    </section>\n' % cards) if cards else ""
         links = "".join('<li><a href="../apostila/%s"><span>%s</span>%s</a></li>'
                         % (by_num[x]["html"], html.escape(by_num[x]["kicker"]), html.escape(by_num[x]["titulo"])) for x in nums if x in by_num)
         ler = ('    <aside class="apo-ler" aria-label="Leia na apostila">\n      <h2>Leia na apostila</h2>\n'

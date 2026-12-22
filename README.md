@@ -135,3 +135,10 @@ python3 tools/gerar_apostila.py "/caminho/para/a/pasta/apostila"
 O gerador lê `00-SUMARIO.md`, converte os módulos e apêndices, copia as figuras,
 esconde o gabarito e as respostas dos flashcards até o clique e recria o bloco
 "Leia na apostila" dos módulos interativos.
+
+### Ilustrações das figuras
+
+Cada figura `apostila/figuras/fig-NN-N-nome.svg` pode ter uma ilustração pintada em
+`apostila/ilustracoes/fig-NN-N-nome.webp` (1280 px) e `...-p.webp` (640 px, miniatura).
+Quando o arquivo existe, o gerador mostra a ilustração e deixa o esquema com rótulos
+no botão "Ver esquema com rótulos"; sem ele, mostra só o esquema.
