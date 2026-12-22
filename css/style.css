@@ -1051,3 +1051,21 @@ h3 { font-weight: 500; }
 .apo-cta-list span { color: var(--on-dark-soft); font-size: .95rem; }
 @media (max-width: 860px) { .apo-cta { grid-template-columns: 1fr; } }
 .apo-flash .fa { min-width: 140px; }
+
+/* esquemas da apostila dentro dos módulos interativos */
+.fig-galeria { margin: 44px 0 0; }
+.fig-galeria > p { color: var(--ink-soft); font-size: .95rem; }
+.fig-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; margin-top: 18px; }
+.fig-grid .apo-fig { margin: 0; }
+.fig-grid .apo-fig img { padding: 10px; transition: transform .2s ease; }
+.fig-grid .apo-fig a:hover img { transform: scale(1.015); }
+.fig-grid figcaption { text-align: left; font-size: .84rem; }
+.fig-grid figcaption a { white-space: nowrap; }
+.apo-fig img { width: 100%; height: auto; background: #f7faf5; border-radius: var(--radius-lg); padding: 14px; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.apo-fig figcaption { margin-top: 10px; font-size: .88rem; color: var(--ink-soft); text-align: center; }
+
+/* temas extras na página inicial */
+.apo-temas { margin-top: clamp(36px, 5vw, 56px); }
+.apo-temas h3 { color: #fff; margin: 0 0 18px; font-size: 1.25rem; }
+.band--dark a.btn, .band--dark a.btn:hover { color: var(--on-yellow); }
+.band--dark a.btn--ghost, .band--dark a.btn--ghost:hover { color: var(--on-dark); }

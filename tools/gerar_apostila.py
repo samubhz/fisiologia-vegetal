@@ -9,6 +9,7 @@ escreve apostila.html (sumário) e apostila/*.html na raiz do site.
 Sem dependências além da biblioteca padrão.
 """
 import html
+import json
 import pathlib
 import re
 import shutil
@@ -57,7 +58,9 @@ def slugify(s):
 
 # ------------------------------------------------------------ markdown -> html
 class MD:
-    def __init__(self, text):
+    def __init__(self, text, quiz=None):
+        self.quiz = quiz            # identificador do banco de questões deste capítulo
+        self.figs = []              # (arquivo, legenda) na ordem em que aparecem
         self.math = []
         self.has_math = False
         text = EMOJI.sub("", text)
@@ -108,11 +111,14 @@ class MD:
                     parts = txt.split("<br>")
                     self.out.append("<p>" + "<br>".join(self.inline(p) for p in parts) + "</p>")
                 for f in figs:
-                    if is_caption:
-                        cap = txt.replace("<br>", " ")
-                    else:
-                        mm = re.search(r"\*\*(Figura [\d.]+)[^*]*\*\*", txt)
-                        cap = "**" + mm.group(1) + "**" if mm else ""
+                    # legenda própria de cada figura, pelo número que está no nome do arquivo
+                    fm = re.search(r"fig-(\d+)-(\d+)", f)
+                    rot = "Figura %d.%d" % (int(fm.group(1)), int(fm.group(2))) if fm else "Figura"
+                    plano = re.sub(r"[*`]", "", txt.replace("<br>", " "))
+                    dm = re.search(re.escape(rot) + r"\s*—\s*(.+?)(?=\s*Figura \d+\.\d+|$)", plano)
+                    desc = dm.group(1).strip(" .;,") if dm and is_caption else ""
+                    cap = "**" + rot + "**" + (" — " + desc + "." if desc else "")
+                    self.figs.append((f, cap))
                     alt = html.escape(re.sub(r"[*`]", "", cap) or "Figura da apostila", quote=True)
                     self.out.append('<figure class="apo-fig"><img src="%s" alt="%s" loading="lazy">%s</figure>'
                                     % (f, alt, "<figcaption>%s</figcaption>" % self.inline(cap) if cap else ""))
@@ -138,6 +144,11 @@ class MD:
                     if open_details:
                         self.out.append("</div></details>"); open_details = False
                     flash = "flashcard" in txt.lower()
+                    if self.quiz and "lista de exerc" in txt.lower():
+                        self.toc.append(("treino", "Treino interativo"))
+                        self.out.append('<h2 id="treino">Treino interativo</h2>'
+                                        '<p>Questões de múltipla escolha e de verdadeiro ou falso deste capítulo, sorteadas a cada tentativa.</p>'
+                                        '<section class="exercicios" data-modulo="%s" aria-label="Treino interativo"></section>' % self.quiz)
                     sid = slugify(txt)
                     self.toc.append((sid, txt))
                     if "gabarito" in txt.lower():
@@ -220,6 +231,55 @@ class MD:
         return out
 
 
+def inl(t):
+    t = html.escape(t, quote=False)
+    t = re.sub(r"\*\*([^*]+?)\*\*", r"<strong>\1</strong>", t)
+    return re.sub(r"(?<![\w*])\*([^*\n]+?)\*(?![\w*])", r"<em>\1</em>", t)
+
+
+def parse_exercicios(text, num):
+    """Múltipla escolha (seção A) e V/F (seção B) de um capítulo, com a resposta tirada do gabarito."""
+    text = EMOJI.sub("", text)
+    m = re.search(r"^## .*[Ee]xerc.*$", text, re.M)
+    g = re.search(r"^## .*Gabarito.*$", text, re.M)
+    if not m or not g:
+        return []
+    lista, gab = text[m.end():g.start()], text[g.end():]
+    nxt = re.search(r"^## ", gab, re.M)
+    gab = gab[:nxt.start()] if nxt else gab
+    ans = {int(a): b for a, b in re.findall(r"^\*\*(\d+)\.\s*\(?([a-e]|Verdadeir[oa]|Fals[oa])\b", gab, re.M)}
+    out = []
+    for sec in re.split(r"^### ", lista, flags=re.M):
+        head = sec.split("\n", 1)[0]
+        kind = "mc" if head.startswith("A.") else "vf" if head.startswith("B.") else None
+        if not kind:
+            continue
+        for qm in re.finditer(r"^\*\*(\d+)\.\*\*\s*([\s\S]*?)(?=^\*\*\d+\.\*\*|\Z)", sec, re.M):
+            n, body = int(qm.group(1)), " ".join(qm.group(2).split())
+            if "$" in body or "figuras/" in body or "---" in body or n not in ans:
+                continue
+            a = ans[n]
+            if kind == "vf":
+                if a[0] not in "VF":
+                    continue
+                stem = re.sub(r"^\(\s*\)\s*", "", body)
+                v = a.startswith("V")
+                out.append({"id": "apo-%s-%d" % (num, n), "t": "vf", "q": inl(stem), "o": [["Verdadeiro", v], ["Falso", not v]]})
+            else:
+                parts = re.split(r"(?:^|\s)([a-e])\)\s+", body)
+                stem, letters, opts = parts[0].strip(), parts[1::2], parts[2::2]
+                if letters[:4] != list("abcd") or len(letters) != len(set(letters)) or len(a) != 1 or a not in letters or not stem:
+                    continue
+                out.append({"id": "apo-%s-%d" % (num, n), "t": "mc", "q": inl(stem),
+                            "o": [[inl(o.strip()), l == a] for l, o in zip(letters, opts)]})
+    return out
+
+
+def svg_titulo(path):
+    m = re.search(r"<text[^>]*>([^<]{6,120})</text>", path.read_text(encoding="utf-8"))
+    return html.unescape(m.group(1)).strip() if m else ""
+
+
 # ------------------------------------------------------------------- páginas
 LEAF = ('<svg class="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
         '<path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 12-9 0 8-4 13-9 13Z"/><path d="M4 20c2-4 5-7 9-9"/></svg>')
@@ -282,6 +342,7 @@ def page(title, desc, hero, body, up, math=False, extra_js=""):
   </div>
 </footer>
 
+<script src="{up}js/exercicios-apostila.js"></script>
 <script src="{up}js/livros-data.js"></script>
 <script src="{up}js/gamify.js"></script>
 <script src="{up}js/main.js"></script>
@@ -319,9 +380,16 @@ def main():
     for f in (SRC / "figuras").glob("*.svg"):
         shutil.copyfile(f, fig_out / f.name)
 
+    banco, figuras = {}, {}
     for idx, c in enumerate(flat):
-        md = MD((SRC / c["arq"]).read_text(encoding="utf-8"))
+        fonte = (SRC / c["arq"]).read_text(encoding="utf-8")
+        if c["num"].isdigit():
+            qs = parse_exercicios(fonte, c["num"])
+            if qs:
+                banco[c["num"]] = qs
+        md = MD(fonte, "apo-" + c["num"] if c["num"] in banco else None)
         body = md.run()
+        figuras[c["num"]] = md.figs
         chips = "".join('<a href="#%s">%s</a>' % (sid, html.escape(t)) for sid, t in md.toc)
         sim = SIMULADOR.get(c["num"])
         sim_html = ""
@@ -375,21 +443,70 @@ def main():
              "Apostila completa de Fisiologia Vegetal: 31 módulos com teoria, exercícios com gabarito e flashcards.",
              hero, body, "", intro.has_math), encoding="utf-8")
 
-    # ---- bloco "Leia na apostila" nos módulos interativos
+    # ---- banco de questões da apostila (entra nos módulos interativos e nos capítulos)
+    js = ("/* Gerado por tools/gerar_apostila.py — questões de múltipla escolha e V/F da apostila.\n"
+          "   Não edite à mão: altere a apostila e rode o gerador. */\n"
+          "window.EXERCICIOS_APOSTILA = " + json.dumps(banco, ensure_ascii=False, separators=(",", ":")) + ";\n"
+          "(function () {\n"
+          "  var A = window.EXERCICIOS_APOSTILA, M = " + json.dumps(LEITURA) + ";\n"
+          "  var E = window.EXERCICIOS = window.EXERCICIOS || {};\n"
+          "  Object.keys(A).forEach(function (k) { E[\"apo-\" + k] = A[k]; });\n"
+          "  Object.keys(M).forEach(function (s) { M[s].forEach(function (k) { if (A[k]) E[s] = (E[s] || []).concat(A[k]); }); });\n"
+          "})();\n")
+    (ROOT / "js" / "exercicios-apostila.js").write_text(js, encoding="utf-8")
+    total_apo = sum(len(v) for v in banco.values())
+
+    # ---- módulos interativos: esquemas da apostila + "Leia na apostila" + banco ampliado
     by_num = {c["num"]: c for c in flat}
     for slug, nums in LEITURA.items():
         p = ROOT / "modulos" / (slug + ".html")
         s = p.read_text(encoding="utf-8")
         s = re.sub(r'\n    <aside class="apo-ler"[\s\S]*?</aside>\n', "\n", s)
+        s = re.sub(r'\n    <section class="fig-galeria"[\s\S]*?</section>\n', "\n", s)
+        cards = ""
+        for x in nums:
+            for f, cap in figuras.get(x, []):
+                capt = re.sub(r"[*`]", "", cap).strip()
+                if "—" not in capt:
+                    t = svg_titulo(SRC / f)
+                    capt = (capt + " — " + t) if capt and t else (capt or t)
+                cards += ('<figure class="apo-fig"><a href="../apostila/%s" target="_blank" rel="noopener" title="Abrir a figura ampliada">'
+                          '<img src="../apostila/%s" alt="%s" loading="lazy"></a><figcaption>%s <a href="../apostila/%s">ver no capítulo</a></figcaption></figure>'
+                          % (f, f, html.escape(capt, quote=True), html.escape(capt), by_num[x]["html"]))
+        galeria = ('    <section class="fig-galeria" aria-label="Esquemas e gráficos do tema">\n      <h2>Esquemas e gráficos do tema</h2>\n'
+                   '      <p>Figuras da apostila sobre este assunto. Clique para ampliar.</p>\n      <div class="fig-grid">%s</div>\n    </section>\n' % cards) if cards else ""
         links = "".join('<li><a href="../apostila/%s"><span>%s</span>%s</a></li>'
                         % (by_num[x]["html"], html.escape(by_num[x]["kicker"]), html.escape(by_num[x]["titulo"])) for x in nums if x in by_num)
-        block = ('\n    <aside class="apo-ler" aria-label="Leia na apostila">\n      <h2>Leia na apostila</h2>\n'
-                 '      <p>Teoria completa, exercícios com gabarito e flashcards deste tema:</p>\n      <ul>%s</ul>\n    </aside>\n' % links)
+        ler = ('    <aside class="apo-ler" aria-label="Leia na apostila">\n      <h2>Leia na apostila</h2>\n'
+               '      <p>Teoria completa, exercícios com gabarito e flashcards deste tema:</p>\n      <ul>%s</ul>\n    </aside>\n' % links)
         marker = '    <section class="exercicios"'
         assert s.count(marker) == 1, slug
-        p.write_text(s.replace(marker, block.lstrip("\n") + "\n" + marker), encoding="utf-8")
+        s = s.replace(marker, galeria + "\n" + ler + "\n" + marker)
+        if "js/exercicios-apostila.js" not in s:
+            a = '<script src="../js/exercicios-data.js"></script>'
+            assert s.count(a) == 1, slug
+            s = s.replace(a, a + '\n<script src="../js/exercicios-apostila.js"></script>')
+        p.write_text(s, encoding="utf-8")
 
-    print("ok:", len(flat), "páginas +", len(list(fig_out.glob('*.svg'))), "figuras")
+    # ---- página inicial: temas que só existem na apostila + total de exercícios
+    p = ROOT / "index.html"
+    s = p.read_text(encoding="utf-8")
+    extras = [c for c in flat if c["num"].isdigit() and c["num"] not in SIMULADOR]
+    bloco = ('<!-- apostila-temas:inicio -->\n    <div class="wrap apo-temas">\n      <h3>Mais temas, com teoria e treino interativo na apostila</h3>\n      <div class="apo-grid">'
+             + "".join('<a class="apo-card" href="apostila/%s"><span class="apo-num">%s</span><strong>%s</strong></a>'
+                       % (c["html"], html.escape(c["kicker"]), html.escape(c["titulo"])) for c in extras)
+             + '</div>\n    </div>\n    <!-- apostila-temas:fim -->')
+    if "<!-- apostila-temas:inicio -->" in s:
+        s = re.sub(r"<!-- apostila-temas:inicio -->[\s\S]*?<!-- apostila-temas:fim -->", lambda m: bloco, s)
+    else:
+        a = '      </ul>\n    </div>\n  </section>\n\n  <!-- Como usar -->'
+        assert s.count(a) == 1
+        s = s.replace(a, '      </ul>\n    </div>\n    ' + bloco + '\n  </section>\n\n  <!-- Como usar -->')
+    s = re.sub(r"<li><strong>\d+</strong><span>exercícios</span></li>",
+               "<li><strong>%d</strong><span>exercícios</span></li>" % (130 + total_apo), s)
+    p.write_text(s, encoding="utf-8")
+
+    print("ok:", len(flat), "páginas +", len(list(fig_out.glob('*.svg'))), "figuras +", total_apo, "questões da apostila")
 
 
 main()
