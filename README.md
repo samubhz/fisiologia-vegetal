@@ -142,3 +142,10 @@ Cada figura `apostila/figuras/fig-NN-N-nome.svg` pode ter uma ilustração pinta
 `apostila/ilustracoes/fig-NN-N-nome.webp` (1280 px) e `...-p.webp` (640 px, miniatura).
 Quando o arquivo existe, o gerador mostra a ilustração e deixa o esquema com rótulos
 no botão "Ver esquema com rótulos"; sem ele, mostra só o esquema.
+
+### Esquemas com rótulos corrigidos
+
+Os SVG originais da apostila têm textos que saem das caixas e rótulos sobre o desenho.
+As versões com o layout corrigido ficam em `tools/figuras-corrigidas/` (mesmo nome de
+arquivo, mesmo texto) e o gerador as usa no lugar das originais. Se uma figura for
+alterada na apostila, refaça ou apague a versão corrigida correspondente.

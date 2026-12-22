@@ -1,43 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 445" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18">Dois motores da subida da água — quando cada um domina</text>
+  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Dois motores da subida da água — quando cada um domina</text>
 
   <!-- DAY -->
-  <rect x="30" y="45" width="320" height="320" rx="10" fill="#fdf7ee" stroke="#e08a2e" stroke-width="2"/>
-  <text x="190" y="68" text-anchor="middle" class="tb" fill="#e08a2e">DIA (transpirando)</text>
+  <rect x="30" y="45" width="320" height="380" rx="10" fill="#fdf7ee" stroke="#e08a2e" stroke-width="2"/>
+  <text x="190" y="68" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">DIA (transpirando)</text>
   <circle cx="70" cy="66" r="10" fill="#e08a2e"/>
   <text x="190" y="92" text-anchor="middle" class="t">estômatos abertos · transpiração alta</text>
   <text x="190" y="120" text-anchor="middle" class="t">motor: <tspan font-weight="bold">coesão–tensão</tspan> (puxa da folha)</text>
   <text x="190" y="140" text-anchor="middle" class="t">Ψp do xilema: <tspan fill="#c0392b" font-weight="bold">negativo</tspan> (tensão)</text>
   <text x="190" y="160" text-anchor="middle" class="t">fluxo: rápido</text>
   <!-- plant day -->
-  <line x1="190" y1="330" x2="190" y2="200" stroke="#2f7d3b" stroke-width="6"/>
-  <ellipse cx="165" cy="195" rx="34" ry="15" fill="#bfe3c9" stroke="#2f7d3b"/>
-  <ellipse cx="215" cy="205" rx="34" ry="15" fill="#bfe3c9" stroke="#2f7d3b"/>
-  <g stroke="#2f6fb0" stroke-width="2" marker-end="url(#d)">
-    <line x1="160" y1="185" x2="150" y2="168"/><line x1="220" y1="190" x2="232" y2="172"/>
+  <line x1="190" y1="345" x2="190" y2="215" stroke="#2f7d3b" stroke-width="6"/>
+  <ellipse cx="165" cy="210" rx="34" ry="15" fill="#bfe3c9" stroke="#2f7d3b"/>
+  <ellipse cx="215" cy="220" rx="34" ry="15" fill="#bfe3c9" stroke="#2f7d3b"/>
+  <g stroke="#2f6fb0" stroke-width="2" marker-end="url(#db)">
+    <line x1="158" y1="192" x2="148" y2="176"/><line x1="222" y1="202" x2="234" y2="185"/>
   </g>
-  <path d="M190 330 q-20 25 -35 40 M190 330 q5 30 -2 46 M190 330 q22 22 38 40" stroke="#2f7d3b" stroke-width="4" fill="none"/>
-  <text x="190" y="352" text-anchor="middle" class="t">água entra puxada pela tensão</text>
+  <path d="M190 345 q-20 25 -35 40 M190 345 q5 30 -2 46 M190 345 q22 22 38 40" stroke="#2f7d3b" stroke-width="4" fill="none"/>
+  <text x="190" y="411" text-anchor="middle" class="t">água entra puxada pela tensão</text>
 
   <!-- NIGHT -->
-  <rect x="370" y="45" width="320" height="320" rx="10" fill="#eef2f7" stroke="#2f6fb0" stroke-width="2"/>
-  <text x="530" y="68" text-anchor="middle" class="tb" fill="#2f6fb0">NOITE (estômatos fechados)</text>
+  <rect x="370" y="45" width="320" height="380" rx="10" fill="#eef2f7" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="530" y="68" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">NOITE (estômatos fechados)</text>
   <circle cx="410" cy="66" r="10" fill="#2f6fb0"/>
   <text x="530" y="92" text-anchor="middle" class="t">transpiração mínima</text>
   <text x="530" y="120" text-anchor="middle" class="t">motor: <tspan font-weight="bold">pressão de raiz</tspan> (empurra de baixo)</text>
   <text x="530" y="140" text-anchor="middle" class="t">raiz bombeia íons → Ψw da raiz cai → água entra</text>
   <text x="530" y="160" text-anchor="middle" class="t">Ψp do xilema: <tspan fill="#2f7d3b" font-weight="bold">positivo</tspan></text>
   <text x="530" y="180" text-anchor="middle" class="t">fluxo: lento · sobe poucos metros</text>
-  <line x1="530" y1="330" x2="530" y2="210" stroke="#2f7d3b" stroke-width="6"/>
-  <ellipse cx="505" cy="205" rx="30" ry="14" fill="#bfe3c9" stroke="#2f7d3b"/>
-  <ellipse cx="555" cy="212" rx="30" ry="14" fill="#bfe3c9" stroke="#2f7d3b"/>
+  <line x1="530" y1="345" x2="530" y2="235" stroke="#2f7d3b" stroke-width="6"/>
+  <ellipse cx="505" cy="230" rx="30" ry="14" fill="#bfe3c9" stroke="#2f7d3b"/>
+  <ellipse cx="555" cy="237" rx="30" ry="14" fill="#bfe3c9" stroke="#2f7d3b"/>
   <!-- guttation droplets -->
-  <circle cx="480" cy="196" r="4" fill="#2f6fb0"/><circle cx="583" cy="203" r="4" fill="#2f6fb0"/>
-  <text x="530" y="250" text-anchor="middle" class="t" fill="#2f6fb0">gotas nas margens = gutação (hidatódios)</text>
-  <path d="M530 330 q-20 25 -35 40 M530 330 q5 30 -2 46 M530 330 q22 22 38 40" stroke="#2f7d3b" stroke-width="4" fill="none"/>
+  <circle cx="478" cy="221" r="4" fill="#2f6fb0"/><circle cx="585" cy="228" r="4" fill="#2f6fb0"/>
+  <text x="530" y="203" text-anchor="middle" class="t" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">gotas nas margens = gutação (hidatódios)</text>
+  <path d="M530 345 q-20 25 -35 40 M530 345 q5 30 -2 46 M530 345 q22 22 38 40" stroke="#2f7d3b" stroke-width="4" fill="none"/>
   <g stroke="#2f7d3b" stroke-width="2" marker-end="url(#d)">
-    <line x1="530" y1="345" x2="530" y2="300"/>
+    <line x1="546" y1="335" x2="546" y2="285"/>
   </g>
-  <defs><marker id="d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#2f7d3b"/></marker></defs>
+  <defs><marker id="db" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#2f6fb0"/></marker><marker id="d" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#2f7d3b"/></marker></defs>
 </svg>

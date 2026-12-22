@@ -1,46 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">Quem faz a parede: celulose na membrana, matriz no Golgi</text>
+  <text x="380" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Quem faz a parede: celulose na membrana, matriz no Golgi</text>
 
   <!-- membrane -->
-  <rect x="40" y="150" width="640" height="24" fill="#e7edf2" stroke="#5b6470"/>
-  <text x="360" y="140" text-anchor="middle" class="t">membrana plasmática (vista de cima e em corte)</text>
-  <text x="360" y="192" text-anchor="middle" class="t">CITOSOL</text>
-  <text x="360" y="120" text-anchor="middle" class="t">APOPLASTO / PAREDE</text>
+  <rect x="40" y="150" width="680" height="24" fill="#e7edf2" stroke="#5b6470"/>
+  <text x="285" y="166" class="t">membrana plasmática (vista de cima e em corte)</text>
+  <text x="395" y="208" text-anchor="middle" class="t">CITOSOL</text>
+  <text x="50" y="130" class="t">APOPLASTO / PAREDE</text>
 
   <!-- rosette CSC -->
   <circle cx="200" cy="162" r="18" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-  <text x="200" y="200" text-anchor="middle" class="tb">complexo celulose-sintase</text>
-  <text x="200" y="215" text-anchor="middle" class="t">(roseta de 6 lóbulos, proteínas CESA)</text>
-  <text x="200" y="231" text-anchor="middle" class="t">usa UDP-glicose do citosol</text>
+  <text x="200" y="204" text-anchor="middle" class="tb">complexo celulose-sintase</text>
+  <text x="200" y="219" text-anchor="middle" class="t">(roseta de 6 lóbulos, proteínas CESA)</text>
+  <text x="200" y="235" text-anchor="middle" class="t">usa UDP-glicose do citosol</text>
   <!-- microfibril being extruded -->
-  <line x1="218" y1="150" x2="420" y2="120" stroke="#2f7d3b" stroke-width="5"/>
-  <text x="330" y="110" class="t" fill="#2f7d3b">microfibrila de celulose recém-extrudada</text>
+  <line x1="216" y1="150" x2="420" y2="108" stroke="#2f7d3b" stroke-width="5"/>
+  <text x="432" y="110" class="t" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">microfibrila de celulose recém-extrudada</text>
 
   <!-- microtubule track -->
   <line x1="120" y1="178" x2="480" y2="178" stroke="#7b4ea3" stroke-width="4" stroke-dasharray="8 3"/>
-  <text x="300" y="250" text-anchor="middle" class="t" fill="#7b4ea3">MICROTÚBULOS CORTICAIS = "trilhos": guiam a roseta →</text>
-  <text x="300" y="266" text-anchor="middle" class="t" fill="#7b4ea3">definem a ORIENTAÇÃO das microfibrilas → definem o eixo de expansão da célula</text>
+  <text x="300" y="262" text-anchor="middle" class="t" fill="#7b4ea3" style="fill: rgb(123, 78, 163);">MICROTÚBULOS CORTICAIS = "trilhos": guiam a roseta →</text>
+  <text x="300" y="278" text-anchor="middle" class="t" fill="#7b4ea3" style="fill: rgb(123, 78, 163);">definem a ORIENTAÇÃO das microfibrilas → definem o eixo de expansão da célula</text>
   <g stroke="#7b4ea3" stroke-width="2" marker-end="url(#a)"><line x1="230" y1="170" x2="270" y2="170"/></g>
 
   <!-- Golgi vesicles -->
-  <ellipse cx="560" cy="230" rx="55" ry="25" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
-  <text x="560" y="234" text-anchor="middle" class="t">Golgi</text>
+  <ellipse cx="560" cy="234" rx="50" ry="24" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="560" y="238" text-anchor="middle" class="t">Golgi</text>
   <circle cx="560" cy="175" r="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
-  <line x1="560" y1="205" x2="560" y2="185" stroke="#e08a2e" stroke-width="2" marker-end="url(#b)"/>
-  <text x="640" y="200" text-anchor="middle" class="t" fill="#e08a2e">vesículas levam</text>
-  <text x="640" y="215" text-anchor="middle" class="t" fill="#e08a2e">HEMICELULOSE +</text>
-  <text x="640" y="230" text-anchor="middle" class="t" fill="#e08a2e">PECTINA prontas</text>
-  <text x="640" y="245" text-anchor="middle" class="t" fill="#e08a2e">(exocitose p/ a parede)</text>
+  <line x1="560" y1="210" x2="560" y2="187" stroke="#e08a2e" stroke-width="2" marker-end="url(#b)"/>
+  <text x="624" y="206" class="t" fill="#e08a2e" style="fill: rgb(224, 138, 46);">vesículas levam</text>
+  <text x="624" y="221" class="t" fill="#e08a2e" style="fill: rgb(224, 138, 46);">HEMICELULOSE +</text>
+  <text x="624" y="236" class="t" fill="#e08a2e" style="fill: rgb(224, 138, 46);">PECTINA prontas</text>
+  <text x="624" y="251" class="t" fill="#e08a2e" style="fill: rgb(224, 138, 46);">(exocitose p/ a parede)</text>
 
   <defs>
     <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#7b4ea3"/></marker>
     <marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#e08a2e"/></marker>
   </defs>
 
-  <rect x="40" y="300" width="640" height="90" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="360" y="322" text-anchor="middle" class="tb">Resumo de "quem faz o quê"</text>
-  <text x="55" y="343" class="t">• CELULOSE → sintetizada e extrudada na <tspan font-weight="bold">membrana plasmática</tspan> (rosetas CESA), guiada por microtúbulos.</text>
-  <text x="55" y="361" class="t">• HEMICELULOSE e PECTINA → sintetizadas no <tspan font-weight="bold">Golgi</tspan> e entregues por vesículas.</text>
-  <text x="55" y="379" class="t">• LIGNINA → polimerizada <tspan font-weight="bold">na própria parede</tspan> (monolignóis exportados + peroxidases/lacases), só na parede secundária.</text>
+  <rect x="40" y="302" width="680" height="90" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="380" y="324" text-anchor="middle" class="tb">Resumo de "quem faz o quê"</text>
+  <text x="58" y="345" class="t">• CELULOSE → sintetizada e extrudada na <tspan font-weight="bold">membrana plasmática</tspan> (rosetas CESA), guiada por microtúbulos.</text>
+  <text x="58" y="363" class="t">• HEMICELULOSE e PECTINA → sintetizadas no <tspan font-weight="bold">Golgi</tspan> e entregues por vesículas.</text>
+  <text x="58" y="381" class="t">• LIGNINA → polimerizada <tspan font-weight="bold">na própria parede</tspan> (monolignóis exportados + peroxidases/lacases), só na parede secundária.</text>
 </svg>

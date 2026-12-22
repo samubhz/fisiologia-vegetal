@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 426" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">A cadeia respiratória da planta tem "desvios" que a animal não tem</text>
+
+  <!-- membrane -->
+  <rect x="40" y="120" width="640" height="40" fill="#e7edf2" stroke="#5b6470"/>
+  <text x="360" y="72" text-anchor="middle" class="t">MATRIZ (abaixo) — ESPAÇO INTERMEMBRANA (acima)</text>
+
+  <!-- standard complexes -->
+  <rect x="70" y="115" width="50" height="50" rx="4" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="95" y="145" text-anchor="middle" class="tb">I</text>
+  <rect x="180" y="115" width="50" height="50" rx="4" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="205" y="145" text-anchor="middle" class="tb">II</text>
+  <rect x="300" y="115" width="50" height="50" rx="4" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="325" y="145" text-anchor="middle" class="tb">III</text>
+  <rect x="430" y="115" width="50" height="50" rx="4" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="455" y="145" text-anchor="middle" class="tb">IV</text>
+  <rect x="550" y="110" width="70" height="60" rx="4" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+  <text x="585" y="145" text-anchor="middle" class="tb" font-size="11" style="font-size: 11px;">ATP-sint.</text>
+  <text x="360" y="97" text-anchor="middle" class="t">UQ (ubiquinona) e cit c conectam os complexos · O₂ → H₂O no complexo IV</text>
+
+  <!-- alternative NAD(P)H DH -->
+  <rect x="50" y="215" width="190" height="87" rx="6" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="145" y="237" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">NAD(P)H-DH alternativas</text>
+  <text x="145" y="257" text-anchor="middle" class="t">nas 2 faces da membrana;</text>
+  <text x="145" y="273" text-anchor="middle" class="t">insensíveis a rotenona;</text>
+  <text x="145" y="289" text-anchor="middle" class="t">NÃO bombeiam H⁺</text>
+  <line x1="145" y1="215" x2="150" y2="168" stroke="#e08a2e" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- AOX -->
+  <rect x="300" y="215" width="290" height="87" rx="6" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+  <text x="445" y="237" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">Oxidase ALTERNATIVA (AOX)</text>
+  <text x="445" y="257" text-anchor="middle" class="t">recebe e⁻ da UQ e reduz O₂ → H₂O</text>
+  <text x="445" y="273" text-anchor="middle" class="t">SEM passar por III e IV → SEM bombear H⁺</text>
+  <text x="445" y="289" text-anchor="middle" class="t">resistente ao cianeto; libera energia como CALOR</text>
+  <line x1="350" y1="215" x2="285" y2="168" stroke="#c0392b" stroke-width="2" marker-end="url(#b)"/>
+
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#e08a2e"/></marker>
+    <marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#c0392b"/></marker>
+  </defs>
+
+  <rect x="40" y="322" width="640" height="90" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="344" text-anchor="middle" class="tb">Para que serve a via alternativa (AOX)?</text>
+  <text x="55" y="364" class="t">• Continuar respirando quando a via do citocromo está saturada ou bloqueada (cianeto, frio, estresse).</text>
+  <text x="55" y="382" class="t">• Dissipar excesso de poder redutor → menos ROS; "válvula de segurança" metabólica.</text>
+  <text x="55" y="400" class="t">• Gerar CALOR: termogênese em inflorescências (Arum, Philodendron) volatiliza odores e atrai polinizadores.</text>
+</svg>

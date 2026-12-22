@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 445" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">O interruptor do fitocromo: Pr ⇄ Pfr</text>
+
+  <!-- Pr -->
+  <circle cx="150" cy="150" r="64" fill="#cdd9e6" stroke="#2f6fb0" stroke-width="3"/>
+  <text x="150" y="138" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">Pr</text>
+  <text x="150" y="156" text-anchor="middle" class="t">absorve</text>
+  <text x="150" y="171" text-anchor="middle" class="t">VERMELHO (660)</text>
+  <text x="150" y="244" text-anchor="middle" class="t">forma INATIVA · citoplasma</text>
+  <text x="150" y="260" text-anchor="middle" class="t">é a forma sintetizada no escuro</text>
+
+  <!-- Pfr -->
+  <circle cx="590" cy="150" r="64" fill="#f2c9c2" stroke="#c0392b" stroke-width="3"/>
+  <text x="590" y="138" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">Pfr</text>
+  <text x="590" y="156" text-anchor="middle" class="t">absorve</text>
+  <text x="590" y="171" text-anchor="middle" class="t">V-DISTANTE (730)</text>
+  <text x="590" y="244" text-anchor="middle" class="t">forma ATIVA · vai ao NÚCLEO</text>
+  <text x="590" y="260" text-anchor="middle" class="t">degrada os PIF → fotomorfogênese</text>
+
+  <!-- arrows -->
+  <path d="M219 125 q151 -50 302 0" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <text x="370" y="86" text-anchor="middle" class="t" fill="#c0392b" style="fill: rgb(192, 57, 43);">luz VERMELHA (R) converte Pr → Pfr</text>
+  <path d="M521 175 q-151 50 -302 0" stroke="#2f6fb0" stroke-width="3" fill="none" marker-end="url(#b)"/>
+  <text x="370" y="220" text-anchor="middle" class="t" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">luz V-DISTANTE (FR) ou ESCURO (reversão lenta) converte Pfr → Pr</text>
+
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#c0392b"/></marker>
+    <marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#2f6fb0"/></marker>
+  </defs>
+
+  <rect x="20" y="277" width="350" height="158" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="195" y="299" text-anchor="middle" class="tb">Fotorreversibilidade R / FR</text>
+  <text x="37" y="321" class="t">R → dispara a resposta (ex.: germinar)</text>
+  <text x="37" y="339" class="t">R depois FR → CANCELA (não germina)</text>
+  <text x="37" y="357" class="t">R,FR,R,FR,R → conta o ÚLTIMO pulso</text>
+  <text x="37" y="379" class="t">"fotoequilíbrio": a luz do dia (rica em R)</text>
+  <text x="37" y="395" class="t">mantém ~60% de Pfr → planta se "sente" na luz</text>
+  <text x="37" y="419" class="t">clássico: alface Grand Rapids (Borthwick, 1952)</text>
+
+  <rect x="385" y="277" width="335" height="158" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="552.5" y="299" text-anchor="middle" class="tb">Razão R:FR e FUGA DA SOMBRA</text>
+  <text x="402" y="320" class="t">sol pleno: R:FR ≈ 1,2 → muito Pfr</text>
+  <text x="402" y="338" class="t">sob dossel: folhas absorvem R, deixam passar FR</text>
+  <text x="402" y="356" class="t">→ R:FR cai (0,2) → pouco Pfr</text>
+  <text x="402" y="374" class="t">resposta de fuga: caule/pecíolo alongam,</text>
+  <text x="402" y="390" class="t">folhas mais eretas, floração acelerada,</text>
+  <text x="402" y="406" class="t">menos ramificação — "escapar" da sombra</text>
+  <text x="402" y="426" class="t">mediada por phyB + PIFs + auxina/GA</text>
+</svg>

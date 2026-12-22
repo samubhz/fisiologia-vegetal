@@ -1,46 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 406" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
-  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Desenvolvimento e tipos de fruto</text>
+  <text x="400" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Desenvolvimento e tipos de fruto</text>
 
-  <rect x="20" y="34" width="340" height="150" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
-  <text x="190" y="52" text-anchor="middle" class="tb" fill="#e08a2e">Como o fruto se forma</text>
-  <text x="33" y="72" class="t">• após a fecundação, as SEMENTES em desenvolvimento</text>
-  <text x="33" y="88" class="t">  liberam AUXINA e GIBERELINA → o OVÁRIO cresce (pegamento)</text>
-  <text x="33" y="104" class="t">• parede do ovário → PERICARPO (exo + meso + endocarpo)</text>
-  <text x="33" y="120" class="t">• sem semente = sem hormônio → o ovário aborta (queda de frutinhos)</text>
-  <text x="33" y="140" class="t">• PARTENOCARPIA: fruto sem semente (natural: banana, abacaxi;</text>
-  <text x="33" y="156" class="t">  induzida: auxina/GA em tomate, uva, melancia triploide)</text>
-  <text x="33" y="176" class="t">• amadurecimento: etileno (climatéricos) — Módulo 20</text>
+  <rect x="20" y="34" width="370" height="156" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="205" y="52" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46); font-size: 11.51px;">Como o fruto se forma</text>
+  <text x="33" y="72" class="t" style="font-size: 10.13px;">• após a fecundação, as SEMENTES em desenvolvimento</text>
+  <text x="33" y="88" class="t" style="font-size: 10.13px;">  liberam AUXINA e GIBERELINA → o OVÁRIO cresce (pegamento)</text>
+  <text x="33" y="104" class="t" style="font-size: 10.13px;">• parede do ovário → PERICARPO (exo + meso + endocarpo)</text>
+  <text x="33" y="120" class="t" style="font-size: 10.13px;">• sem semente = sem hormônio → o ovário aborta (queda de frutinhos)</text>
+  <text x="33" y="140" class="t" style="font-size: 10.13px;">• PARTENOCARPIA: fruto sem semente (natural: banana, abacaxi;</text>
+  <text x="33" y="156" class="t" style="font-size: 10.13px;">  induzida: auxina/GA em tomate, uva, melancia triploide)</text>
+  <text x="33" y="176" class="t" style="font-size: 10.13px;">• amadurecimento: etileno (climatéricos) — Módulo 20</text>
 
-  <rect x="20" y="194" width="340" height="190" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
-  <text x="190" y="212" text-anchor="middle" class="tb" fill="#2f6fb0">Classificação por ORIGEM</text>
-  <text x="33" y="232" class="t">• SIMPLES: de 1 flor com 1 pistilo (1 ou vários carpelos)</text>
-  <text x="33" y="248" class="t">  ex.: tomate, feijão, pêssego, laranja</text>
-  <text x="33" y="264" class="t">• AGREGADO: de 1 flor com VÁRIOS pistilos livres</text>
-  <text x="33" y="280" class="t">  ex.: morango (aquênios no receptáculo), framboesa, magnólia</text>
-  <text x="33" y="296" class="t">• MÚLTIPLO (infrutescência): de VÁRIAS flores de uma inflorescência</text>
-  <text x="33" y="312" class="t">  ex.: abacaxi, figo, amora, jaca</text>
-  <text x="33" y="332" class="t">• PSEUDOFRUTO (fruto acessório): parte comestível NÃO é o ovário</text>
-  <text x="33" y="348" class="t">  ex.: maçã/pera (receptáculo), caju (pedúnculo), morango (receptáculo)</text>
-  <text x="33" y="368" class="t">o "fruto verdadeiro" da maçã é o miolo cartilaginoso (endocarpo)</text>
+  <rect x="20" y="202" width="370" height="190" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="205" y="220" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176); font-size: 11.61px;">Classificação por ORIGEM</text>
+  <text x="33" y="240" class="t" style="font-size: 10.22px;">• SIMPLES: de 1 flor com 1 pistilo (1 ou vários carpelos)</text>
+  <text x="33" y="256" class="t" style="font-size: 10.22px;">  ex.: tomate, feijão, pêssego, laranja</text>
+  <text x="33" y="272" class="t" style="font-size: 10.22px;">• AGREGADO: de 1 flor com VÁRIOS pistilos livres</text>
+  <text x="33" y="288" class="t" style="font-size: 10.22px;">  ex.: morango (aquênios no receptáculo), framboesa, magnólia</text>
+  <text x="33" y="304" class="t" style="font-size: 10.22px;">• MÚLTIPLO (infrutescência): de VÁRIAS flores de uma inflorescência</text>
+  <text x="33" y="320" class="t" style="font-size: 10.22px;">  ex.: abacaxi, figo, amora, jaca</text>
+  <text x="33" y="340" class="t" style="font-size: 10.22px;">• PSEUDOFRUTO (fruto acessório): parte comestível NÃO é o ovário</text>
+  <text x="33" y="356" class="t" style="font-size: 10.22px;">  ex.: maçã/pera (receptáculo), caju (pedúnculo), morango (receptáculo)</text>
+  <text x="33" y="376" class="t" style="font-size: 10.22px;">o "fruto verdadeiro" da maçã é o miolo cartilaginoso (endocarpo)</text>
 
-  <rect x="380" y="34" width="320" height="350" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-  <text x="540" y="52" text-anchor="middle" class="tb" fill="#2f7d3b">Classificação por PERICARPO</text>
-  <text x="393" y="74" class="tb">SECOS DEISCENTES (abrem p/ liberar sementes)</text>
-  <text x="393" y="90" class="t">folículo (1 carpelo, 1 fenda), legume/vagem (1 carpelo, 2 fendas),</text>
-  <text x="393" y="106" class="t">síliqua (Brassicaceae), cápsula (vários carpelos)</text>
-  <text x="393" y="128" class="tb">SECOS INDEISCENTES (não abrem)</text>
-  <text x="393" y="144" class="t">aquênio (girassol, morango), cariopse (grão de cereal — pericarpo</text>
-  <text x="393" y="160" class="t">fundido à testa), sâmara (alada — bordo, tipuana), noz, esquizocarpo</text>
-  <text x="393" y="184" class="tb">CARNOSOS</text>
-  <text x="393" y="200" class="t">• BAGA: todo o pericarpo carnoso (tomate, uva, mamão, banana)</text>
-  <text x="393" y="216" class="t">• HESPERÍDIO: baga de casca com óleo (citros)</text>
-  <text x="393" y="232" class="t">• PEPÔNIO: baga de casca dura (melão, abóbora, pepino)</text>
-  <text x="393" y="248" class="t">• DRUPA: endocarpo pétreo (caroço) — pêssego, azeitona, coco, café</text>
-  <text x="393" y="264" class="t">• POMO: acessório, receptáculo carnoso (maçã, pera, marmelo)</text>
-  <text x="393" y="288" class="tb">Dispersão (relação com o tipo)</text>
-  <text x="393" y="304" class="t">• anemocoria (sâmara, plumas), zoocoria (carnoso; ou ganchos/</text>
-  <text x="393" y="320" class="t">  aderentes = epizoocoria), hidrocoria (coco), autocoria (explosiva)</text>
-  <text x="393" y="336" class="t">• frutos carnosos "pagam" o animal que espalha a semente intacta</text>
-  <text x="393" y="356" class="t">• muitas sementes só germinam APÓS passar pelo trato digestivo</text>
+  <rect x="406" y="34" width="374" height="358" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="593" y="52" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59); font-size: 10.93px;">Classificação por PERICARPO</text>
+  <text x="419" y="78" class="tb" style="font-size: 10.93px;">SECOS DEISCENTES (abrem p/ liberar sementes)</text>
+  <text x="419" y="94" class="t" style="font-size: 10.3px;">folículo (1 carpelo, 1 fenda), legume/vagem (1 carpelo, 2 fendas),</text>
+  <text x="419" y="110" class="t" style="font-size: 10.3px;">síliqua (Brassicaceae), cápsula (vários carpelos)</text>
+  <text x="419" y="132" class="tb" style="font-size: 10.93px;">SECOS INDEISCENTES (não abrem)</text>
+  <text x="419" y="148" class="t" style="font-size: 10.3px;">aquênio (girassol, morango), cariopse (grão de cereal — pericarpo</text>
+  <text x="419" y="164" class="t" style="font-size: 10.3px;">fundido à testa), sâmara (alada — bordo, tipuana), noz, esquizocarpo</text>
+  <text x="419" y="188" class="tb" style="font-size: 10.93px;">CARNOSOS</text>
+  <text x="419" y="204" class="t" style="font-size: 10.3px;">• BAGA: todo o pericarpo carnoso (tomate, uva, mamão, banana)</text>
+  <text x="419" y="220" class="t" style="font-size: 10.3px;">• HESPERÍDIO: baga de casca com óleo (citros)</text>
+  <text x="419" y="236" class="t" style="font-size: 10.3px;">• PEPÔNIO: baga de casca dura (melão, abóbora, pepino)</text>
+  <text x="419" y="252" class="t" style="font-size: 10.3px;">• DRUPA: endocarpo pétreo (caroço) — pêssego, azeitona, coco, café</text>
+  <text x="419" y="268" class="t" style="font-size: 10.3px;">• POMO: acessório, receptáculo carnoso (maçã, pera, marmelo)</text>
+  <text x="419" y="292" class="tb" style="font-size: 10.93px;">Dispersão (relação com o tipo)</text>
+  <text x="419" y="308" class="t" style="font-size: 10.3px;">• anemocoria (sâmara, plumas), zoocoria (carnoso; ou ganchos/</text>
+  <text x="419" y="324" class="t" style="font-size: 10.3px;">  aderentes = epizoocoria), hidrocoria (coco), autocoria (explosiva)</text>
+  <text x="419" y="340" class="t" style="font-size: 10.3px;">• frutos carnosos "pagam" o animal que espalha a semente intacta</text>
+  <text x="419" y="360" class="t" style="font-size: 10.3px;">• muitas sementes só germinam APÓS passar pelo trato digestivo</text>
 </svg>

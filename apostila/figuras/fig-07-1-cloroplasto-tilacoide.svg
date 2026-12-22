@@ -1,11 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18">Onde acontece cada etapa da fotossíntese</text>
+  <text x="400" y="24" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Onde acontece cada etapa da fotossíntese</text>
 
   <!-- chloroplast outline -->
-  <ellipse cx="250" cy="230" rx="220" ry="150" fill="#eafaef" stroke="#2f7d3b" stroke-width="4"/>
-  <ellipse cx="250" cy="230" rx="205" ry="136" fill="none" stroke="#2f7d3b" stroke-width="1.5"/>
-  <text x="250" y="70" text-anchor="middle" class="tb" fill="#2f7d3b">Cloroplasto (dupla membrana = envelope)</text>
+  <ellipse cx="250" cy="228" rx="230" ry="150" fill="#eafaef" stroke="#2f7d3b" stroke-width="4"/>
+  <ellipse cx="250" cy="228" rx="215" ry="136" fill="none" stroke="#2f7d3b" stroke-width="1.5"/>
+  <text x="250" y="62" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">Cloroplasto (dupla membrana = envelope)</text>
+
+  <!-- zoom leader -->
+  <line x1="394" y1="222" x2="530" y2="196" stroke="#5b6470" stroke-dasharray="3 3"/>
 
   <!-- grana stacks -->
   <g fill="#7fbf90" stroke="#2f7d3b" stroke-width="1.5">
@@ -16,28 +19,28 @@
   </g>
   <!-- stroma thylakoid connecting -->
   <path d="M240 200 q40 20 60 20" stroke="#2f7d3b" stroke-width="6" fill="none"/>
-  <text x="195" y="290" text-anchor="middle" class="t">tilacoides (granais + estromais)</text>
-  <text x="195" y="160" text-anchor="middle" class="t">grana</text>
+  <text x="270" y="270" text-anchor="middle" class="t">tilacoides (granais + estromais)</text>
+  <text x="195" y="168" text-anchor="middle" class="t">grana</text>
 
-  <text x="250" y="330" text-anchor="middle" class="t">ESTROMA: enzimas do ciclo de Calvin, DNA, ribossomos 70S, amido</text>
+  <text x="250" y="308" text-anchor="middle" class="t">ESTROMA: enzimas do ciclo de Calvin,</text>
+  <text x="250" y="324" text-anchor="middle" class="t">DNA, ribossomos 70S, amido</text>
 
   <!-- zoom thylakoid membrane -->
-  <line x1="470" y1="120" x2="560" y2="120" stroke="#5b6470" stroke-dasharray="3 3"/>
-  <rect x="500" y="120" width="200" height="260" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="600" y="140" text-anchor="middle" class="tb">Zoom: membrana do tilacoide</text>
-  <rect x="520" y="160" width="160" height="18" fill="#e7edf2" stroke="#5b6470"/>
-  <text x="600" y="155" text-anchor="middle" class="t">ESTROMA (pH ~8)</text>
-  <text x="600" y="196" text-anchor="middle" class="t">LÚMEN (pH ~5, ácido)</text>
-  <rect x="520" y="196" width="160" height="14" fill="#eaf2fb" stroke="#2f6fb0"/>
+  <rect x="530" y="100" width="250" height="278" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="655" y="123" text-anchor="middle" class="tb">Zoom: membrana do tilacoide</text>
+  <text x="655" y="148" text-anchor="middle" class="t">ESTROMA (pH ~8)</text>
+  <rect x="550" y="156" width="210" height="18" fill="#e7edf2" stroke="#5b6470"/>
+  <rect x="550" y="178" width="210" height="14" fill="#eaf2fb" stroke="#2f6fb0"/>
+  <text x="655" y="209" text-anchor="middle" class="t">LÚMEN (pH ~5, ácido)</text>
 
-  <text x="520" y="240" class="t">Na membrana:</text>
-  <text x="520" y="258" class="t">• Fotossistema II (P680)</text>
-  <text x="520" y="274" class="t">• Complexo citocromo b6f</text>
-  <text x="520" y="290" class="t">• Fotossistema I (P700)</text>
-  <text x="520" y="306" class="t">• ATP-sintase (CF₀CF₁)</text>
-  <text x="520" y="330" class="t">Produtos p/ o estroma:</text>
-  <text x="520" y="346" class="t">ATP + NADPH + O₂</text>
-  <text x="520" y="366" class="t">("poder assimilatório")</text>
+  <text x="550" y="236" class="t">Na membrana:</text>
+  <text x="550" y="254" class="t">• Fotossistema II (P680)</text>
+  <text x="550" y="270" class="t">• Complexo citocromo b6f</text>
+  <text x="550" y="286" class="t">• Fotossistema I (P700)</text>
+  <text x="550" y="302" class="t">• ATP-sintase (CF₀CF₁)</text>
+  <text x="550" y="326" class="t">Produtos p/ o estroma:</text>
+  <text x="550" y="342" class="t">ATP + NADPH + O₂</text>
+  <text x="550" y="362" class="t">("poder assimilatório")</text>
 
-  <text x="250" y="410" text-anchor="middle" class="t">Reações LUMINOSAS → na membrana do tilacoide · Reações de CARBOXILAÇÃO (Calvin) → no estroma</text>
+  <text x="400" y="416" text-anchor="middle" class="t">Reações LUMINOSAS → na membrana do tilacoide · Reações de CARBOXILAÇÃO (Calvin) → no estroma</text>
 </svg>

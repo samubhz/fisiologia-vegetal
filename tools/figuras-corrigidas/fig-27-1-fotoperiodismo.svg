@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 420" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="396" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Fotoperiodismo: a planta mede o comprimento da NOITE</text>
+
+  <!-- SD plant -->
+  <text x="30" y="50" class="tb" fill="#7b4ea3" style="fill: rgb(123, 78, 163);">Planta de DIA CURTO (PDC) — floresce quando a NOITE é LONGA</text>
+  <g transform="translate(40,60)">
+    <rect x="0" y="0" width="180" height="20" fill="#e0c020"/><rect x="180" y="0" width="200" height="20" fill="#2b2b40"/>
+    <text x="90" y="15" text-anchor="middle" font-size="9" fill="#333" style="fill: rgb(51, 51, 51);">dia curto</text><text x="280" y="15" text-anchor="middle" font-size="9" fill="#fff" style="fill: rgb(255, 255, 255);">noite longa</text>
+    <text x="400" y="15" class="t" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">→ FLORESCE ✓</text>
+    <rect x="0" y="30" width="260" height="20" fill="#e0c020"/><rect x="260" y="30" width="120" height="20" fill="#2b2b40"/>
+    <text x="130" y="45" text-anchor="middle" font-size="9" fill="#333" style="fill: rgb(51, 51, 51);">dia longo</text><text x="320" y="45" text-anchor="middle" font-size="9" fill="#fff" style="fill: rgb(255, 255, 255);">noite curta</text>
+    <text x="400" y="45" class="t" fill="#c0392b" style="fill: rgb(192, 57, 43);">→ não floresce ✗</text>
+    <rect x="0" y="60" width="180" height="20" fill="#e0c020"/><rect x="180" y="60" width="90" height="20" fill="#2b2b40"/>
+    <rect x="270" y="60" width="10" height="20" fill="#c0392b"/><rect x="280" y="60" width="100" height="20" fill="#2b2b40"/>
+    <text x="400" y="75" class="t" fill="#c0392b" style="fill: rgb(192, 57, 43);">→ INTERRUPÇÃO da noite com FLASH DE VERMELHO ✗</text>
+  </g>
+  <text x="40" y="160" class="t">crisântemo, soja, arroz, café, poinsétia, morango (algumas) · florescem no fim do verão/outono</text>
+
+  <!-- LD plant -->
+  <text x="30" y="195" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">Planta de DIA LONGO (PDL) — floresce quando a NOITE é CURTA</text>
+  <g transform="translate(40,205)">
+    <rect x="0" y="0" width="260" height="20" fill="#e0c020"/><rect x="260" y="0" width="120" height="20" fill="#2b2b40"/>
+    <text x="400" y="15" class="t" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">→ FLORESCE ✓</text>
+    <rect x="0" y="30" width="180" height="20" fill="#e0c020"/><rect x="180" y="30" width="200" height="20" fill="#2b2b40"/>
+    <text x="400" y="45" class="t" fill="#c0392b" style="fill: rgb(192, 57, 43);">→ não floresce ✗</text>
+    <rect x="0" y="60" width="180" height="20" fill="#e0c020"/><rect x="180" y="60" width="90" height="20" fill="#2b2b40"/>
+    <rect x="270" y="60" width="10" height="20" fill="#c0392b"/><rect x="280" y="60" width="100" height="20" fill="#2b2b40"/>
+    <text x="400" y="75" class="t" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">→ noite longa + FLASH DE VERMELHO no meio → FLORESCE ✓</text>
+  </g>
+  <text x="40" y="303" class="t">trigo, cevada, aveia, espinafre, alface, beterraba, trevo · florescem na primavera/início do verão</text>
+
+  <rect x="30" y="322" width="732" height="86" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="396" y="343" text-anchor="middle" class="tb" style="font-size: 11.25px;">Conceitos</text>
+  <text x="45" y="363" class="t" style="font-size: 10.5px;">• O que importa é a NOITE ININTERRUPTA ≥/≤ um valor CRÍTICO. Um flash de VERMELHO no meio da noite "reinicia" a contagem (fitocromo).</text>
+  <text x="45" y="379" class="t" style="font-size: 10.5px;">• Percepção: na FOLHA. Resposta: no ÁPICE (sinal móvel = florígeno FT). PDN = planta de dia neutro (tomate, milho, feijão): idade/tamanho.</text>
+  <text x="45" y="395" class="t" style="font-size: 10.5px;">• Obrigatória (qualitativa) exige o fotoperíodo; facultativa (quantitativa) só é acelerada por ele.</text>
+</svg>

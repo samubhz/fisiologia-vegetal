@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Assimilação de enxofre e de fósforo</text>
+
+  <!-- Sulfur pathway -->
+  <rect x="20" y="45" width="360" height="320" rx="10" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="200" y="68" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">ENXOFRE (no cloroplasto)</text>
+  <text x="200" y="92" text-anchor="middle" class="t">SO₄²⁻ absorvido por simporte SO₄²⁻/H⁺</text>
+  <line x1="200" y1="100" x2="200" y2="122" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+  <text x="200" y="138" text-anchor="middle" class="t">+ ATP →[ATP-sulfurilase]→ APS</text>
+  <text x="200" y="154" text-anchor="middle" class="t">(sulfato "ativado")</text>
+  <line x1="200" y1="160" x2="200" y2="182" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+  <text x="200" y="198" text-anchor="middle" class="t">→[APS-redutase]→ sulfito (SO₃²⁻)</text>
+  <text x="200" y="214" text-anchor="middle" class="t">usa glutationa como doador de e⁻</text>
+  <line x1="200" y1="220" x2="200" y2="242" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+  <text x="200" y="258" text-anchor="middle" class="t">→[sulfito-redutase]→ sulfeto (S²⁻)</text>
+  <text x="200" y="274" text-anchor="middle" class="t">usa ferredoxina (6 e⁻)</text>
+  <line x1="200" y1="280" x2="200" y2="302" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
+  <text x="200" y="318" text-anchor="middle" class="t">sulfeto + O-acetilserina → <tspan font-weight="bold">CISTEÍNA</tspan></text>
+  <text x="200" y="338" text-anchor="middle" class="t">→ metionina, glutationa, Fe-S, coenzima A</text>
+  <text x="200" y="356" text-anchor="middle" class="t">(análogo à redução do nitrato: caro, usa Fd)</text>
+
+  <!-- Phosphorus -->
+  <rect x="400" y="45" width="320" height="320" rx="10" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="560" y="68" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">FÓSFORO (não é reduzido!)</text>
+  <text x="415" y="94" class="t">• Absorvido como <tspan font-weight="bold">H₂PO₄⁻</tspan> (ou HPO₄²⁻),</text>
+  <text x="423" y="110" class="t">por simporte Pi/H⁺ (alta afinidade em solo pobre)</text>
+  <text x="415" y="134" class="t">• Permanece na forma <tspan font-weight="bold">+5</tspan> (fosfato) o tempo todo</text>
+  <text x="423" y="150" class="t">— só é <tspan font-weight="bold">esterificado</tspan>, não reduzido</text>
+  <text x="415" y="174" class="t">• Incorporado em: ATP/ADP, ácidos nucleicos,</text>
+  <text x="423" y="190" class="t">fosfolipídeos, açúcares-fosfato, fitato (reserva)</text>
+  <text x="415" y="214" class="t">• Papel regulador: relação ATP/ADP, sinalização,</text>
+  <text x="423" y="230" class="t">fosforilação de proteínas</text>
+  <text x="415" y="256" class="t">• Deficiência de Pi → mais raízes laterais/pelos,</text>
+  <text x="423" y="272" class="t">exsudação de fosfatases e ácidos orgânicos,</text>
+  <text x="423" y="288" class="t">simbiose micorrízica intensificada, troca de</text>
+  <text x="423" y="304" class="t">fosfolipídeos por galactolipídeos na membrana</text>
+  <text x="415" y="330" class="t">• Vacúolo é o grande tampão de Pi da célula</text>
+
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+</svg>

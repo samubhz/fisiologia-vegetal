@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 448" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18">Corte da folha: o caminho do vapor e as resistências</text>
+  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Corte da folha: o caminho do vapor e as resistências</text>
 
   <!-- cuticle top -->
   <rect x="120" y="60" width="480" height="14" fill="#e08a2e"/>
@@ -33,7 +33,7 @@
   <!-- guard cells -->
   <path d="M330 250 q-16 15 0 30" fill="none" stroke="#2f7d3b" stroke-width="6"/>
   <path d="M390 250 q16 15 0 30" fill="none" stroke="#2f7d3b" stroke-width="6"/>
-  <text x="360" y="300" text-anchor="middle" class="t">estômato (poro entre células-guarda)</text>
+  <text x="322" y="299" text-anchor="end" class="t">estômato (poro entre células-guarda)</text>
 
   <!-- vapor arrows out -->
   <g stroke="#2f6fb0" stroke-width="2" fill="none" marker-end="url(#v)">
@@ -45,9 +45,9 @@
 
   <!-- boundary layer -->
   <path d="M120 345 q240 40 480 0" fill="none" stroke="#7b4ea3" stroke-width="2" stroke-dasharray="4 3"/>
-  <text x="360" y="378" text-anchor="middle" class="t" fill="#7b4ea3">camada limite (ar parado; espessa com folha grande e vento fraco)</text>
+  <text x="360" y="383" text-anchor="middle" class="t" fill="#7b4ea3" style="fill: rgb(123, 78, 163);">camada limite (ar parado; espessa com folha grande e vento fraco)</text>
 
   <!-- resistance list -->
-  <rect x="40" y="392" width="640" height="40" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="360" y="416" text-anchor="middle" class="t">Resistências à saída do vapor: <tspan font-weight="bold">estomática</tspan> (regulável, dominante) &gt; <tspan font-weight="bold">camada limite</tspan> &gt;&gt; cuticular (fixa, pequena)</text>
+  <rect x="25" y="398" width="670" height="40" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="422" text-anchor="middle" class="t">Resistências à saída do vapor: <tspan font-weight="bold">estomática</tspan> (regulável, dominante) &gt; <tspan font-weight="bold">camada limite</tspan> &gt;&gt; cuticular (fixa, pequena)</text>
 </svg>

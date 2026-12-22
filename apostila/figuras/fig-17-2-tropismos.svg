@@ -1,37 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 400" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 442" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18">Fototropismo e gravitropismo: hipótese de Cholodny–Went</text>
+  <text x="400" y="22" text-anchor="middle" class="tb" style="font-size: 18px;">Fototropismo e gravitropismo: hipótese de Cholodny–Went</text>
 
   <!-- Phototropism -->
-  <rect x="20" y="40" width="340" height="350" rx="8" fill="#fdf7ee" stroke="#e08a2e" stroke-width="2"/>
-  <text x="190" y="62" text-anchor="middle" class="tb" fill="#e08a2e">FOTOTROPISMO (coleóptilo)</text>
-  <text x="60" y="90" class="t" fill="#e08a2e">luz →</text>
-  <g stroke="#e08a2e" stroke-width="2"><line x1="30" y1="110" x2="80" y2="110"/><line x1="30" y1="130" x2="80" y2="130"/></g>
-  <!-- coleoptile curving -->
-  <path d="M190 360 C190 260, 190 200, 250 160" stroke="#2f7d3b" stroke-width="16" fill="none" stroke-linecap="round"/>
-  <text x="120" y="230" class="t">lado iluminado:</text>
-  <text x="120" y="246" class="t">MENOS auxina → alonga menos</text>
-  <text x="150" y="300" class="t" fill="#c0392b">lado sombreado:</text>
-  <text x="150" y="316" class="t" fill="#c0392b">MAIS auxina → alonga mais</text>
-  <text x="190" y="345" text-anchor="middle" class="t">→ curva EM DIREÇÃO à luz</text>
-  <text x="60" y="378" class="t">percepção: fototropina (phot1) no ápice · PIN3 realocado lateralmente</text>
+  <rect x="20" y="40" width="370" height="370" rx="8" fill="#fdf7ee" stroke="#e08a2e" stroke-width="2"/>
+  <text x="205" y="62" text-anchor="middle" class="tb" style="fill: rgb(224, 138, 46);">FOTOTROPISMO (coleóptilo)</text>
+  <text x="40" y="92" class="t" style="fill: rgb(224, 138, 46); font-size: 10.5px;">luz →</text>
+  <g stroke="#e08a2e" stroke-width="2"><line x1="32" y1="106" x2="82" y2="106"/><line x1="32" y1="126" x2="82" y2="126"/></g>
+  <!-- coleoptile curving toward the light (left) -->
+  <path d="M218 390 C218 300, 218 240, 173 195" stroke="#2f7d3b" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <text x="200" y="120" class="t" style="font-size: 10px;">percepção: fototropina (phot1) no ápice</text>
+  <text x="200" y="136" class="t" style="font-size: 10px;">· PIN3 realocado lateralmente</text>
+  <text x="32" y="280" class="t" style="font-size: 10.5px;">lado iluminado:</text>
+  <text x="32" y="296" class="t" style="font-size: 10.5px;">MENOS auxina → alonga menos</text>
+  <text x="240" y="280" class="t" style="fill: rgb(192, 57, 43); font-size: 10.5px;">lado sombreado:</text>
+  <text x="240" y="296" class="t" style="fill: rgb(192, 57, 43); font-size: 10.5px;">MAIS auxina → alonga mais</text>
+  <text x="240" y="350" class="t" style="font-size: 10.5px;">→ curva EM DIREÇÃO à luz</text>
 
   <!-- Gravitropism -->
-  <rect x="380" y="40" width="340" height="350" rx="8" fill="#eef2f7" stroke="#2f6fb0" stroke-width="2"/>
-  <text x="550" y="62" text-anchor="middle" class="tb" fill="#2f6fb0">GRAVITROPISMO (raiz deitada)</text>
+  <rect x="410" y="40" width="370" height="370" rx="8" fill="#eef2f7" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="595" y="62" text-anchor="middle" class="tb" style="fill: rgb(47, 111, 176);">GRAVITROPISMO (raiz deitada)</text>
+  <text x="430" y="86" class="t" style="font-size: 10.08px;">coifa: amiloplastos (estatólitos)</text>
+  <text x="430" y="102" class="t" style="font-size: 10.08px;">sedimentam no lado de baixo (gravidade ↓)</text>
   <!-- root horizontal then bending down -->
-  <path d="M400 120 C520 120, 600 120, 640 200" stroke="#2f7d3b" stroke-width="16" fill="none" stroke-linecap="round"/>
-  <text x="470" y="100" class="t">coifa: amiloplastos (estatólitos)</text>
-  <text x="470" y="116" class="t">sedimentam no lado de baixo (gravidade ↓)</text>
-  <text x="430" y="175" class="t">→ PIN se realocam → auxina desviada</text>
-  <text x="430" y="191" class="t">para o lado INFERIOR da raiz</text>
-  <text x="430" y="220" class="t" fill="#c0392b">na RAIZ, auxina em excesso INIBE o alongamento</text>
-  <text x="430" y="236" class="t" fill="#c0392b">→ lado de baixo alonga MENOS → raiz curva PARA BAIXO (+)</text>
-  <text x="430" y="266" class="t">no CAULE é o oposto: auxina no lado de baixo</text>
-  <text x="430" y="282" class="t">ESTIMULA alongamento → caule curva PARA CIMA (−)</text>
-  <text x="430" y="312" class="t">sensor: estatólitos na coifa (raiz) e na</text>
-  <text x="430" y="328" class="t">bainha amilífera (caule) · sinal via Ca²⁺, pH, PIN</text>
-  <text x="430" y="356" class="t">Cholodny–Went: tropismo = redistribuição LATERAL de auxina</text>
+  <path d="M434 128 C544 128, 614 128, 654 196" stroke="#2f7d3b" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <text x="430" y="232" class="t" style="font-size: 10.08px;">→ PIN se realocam → auxina desviada</text>
+  <text x="430" y="248" class="t" style="font-size: 10.08px;">para o lado INFERIOR da raiz</text>
+  <text x="430" y="274" class="t" style="fill: rgb(192, 57, 43); font-size: 10.08px;">na RAIZ, auxina em excesso INIBE o alongamento</text>
+  <text x="430" y="290" class="t" style="fill: rgb(192, 57, 43); font-size: 10.08px;">→ lado de baixo alonga MENOS → raiz curva PARA BAIXO (+)</text>
+  <text x="430" y="316" class="t" style="font-size: 10.08px;">no CAULE é o oposto: auxina no lado de baixo</text>
+  <text x="430" y="332" class="t" style="font-size: 10.08px;">ESTIMULA alongamento → caule curva PARA CIMA (−)</text>
+  <text x="430" y="358" class="t" style="font-size: 10.08px;">sensor: estatólitos na coifa (raiz) e na</text>
+  <text x="430" y="374" class="t" style="font-size: 10.08px;">bainha amilífera (caule) · sinal via Ca²⁺, pH, PIN</text>
+  <text x="430" y="396" class="t" style="font-size: 10.08px;">Cholodny–Went: tropismo = redistribuição LATERAL de auxina</text>
 
-  <text x="370" y="392" text-anchor="middle" class="t">Regra de sensibilidade: raiz &gt;&gt; caule em sensibilidade à auxina — a MESMA concentração faz efeitos opostos (ver fig. 17.3)</text>
+  <text x="400" y="430" text-anchor="middle" class="t">Regra de sensibilidade: raiz &gt;&gt; caule em sensibilidade à auxina — a MESMA concentração faz efeitos opostos (ver fig. 17.3)</text>
 </svg>

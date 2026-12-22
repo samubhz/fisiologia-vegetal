@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="360" y="26" text-anchor="middle" class="tb" font-size="18">Onde a expressão gênica é controlada</text>
+  <text x="360" y="26" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Onde a expressão gênica é controlada</text>
 
   <!-- pipeline -->
   <g text-anchor="middle">

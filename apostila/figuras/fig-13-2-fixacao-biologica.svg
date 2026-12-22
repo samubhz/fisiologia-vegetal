@@ -1,38 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 440" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18">Fixação biológica de N₂: a simbiose leguminosa–rizóbio</text>
+  <text x="380" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Fixação biológica de N₂: a simbiose leguminosa–rizóbio</text>
 
   <!-- nodule -->
-  <ellipse cx="200" cy="200" rx="150" ry="110" fill="#fdeedf" stroke="#e08a2e" stroke-width="3"/>
-  <text x="200" y="100" text-anchor="middle" class="tb" fill="#e08a2e">NÓDULO (na raiz)</text>
-  <ellipse cx="200" cy="210" rx="70" ry="55" fill="#fbd9b8" stroke="#e08a2e"/>
-  <text x="200" y="200" text-anchor="middle" class="t">bacteroides</text>
-  <text x="200" y="216" text-anchor="middle" class="t">(rizóbio dentro</text>
-  <text x="200" y="232" text-anchor="middle" class="t">da célula vegetal)</text>
+  <ellipse cx="195" cy="175" rx="150" ry="100" fill="#fdeedf" stroke="#e08a2e" stroke-width="3"/>
+  <text x="195" y="62" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">NÓDULO (na raiz)</text>
+  <ellipse cx="195" cy="180" rx="78" ry="52" fill="#fbd9b8" stroke="#e08a2e"/>
+  <text x="195" y="168" text-anchor="middle" class="t">bacteroides</text>
+  <text x="195" y="184" text-anchor="middle" class="t">(rizóbio dentro</text>
+  <text x="195" y="200" text-anchor="middle" class="t">da célula vegetal)</text>
 
-  <text x="200" y="300" text-anchor="middle" class="t" fill="#c0392b">leg-hemoglobina (rosa) tampona o O₂ livre:</text>
-  <text x="200" y="316" text-anchor="middle" class="t" fill="#c0392b">entrega O₂ à respiração do bacteroide, mas</text>
-  <text x="200" y="332" text-anchor="middle" class="t" fill="#c0392b">mantém [O₂] baixa (a nitrogenase é destruída por O₂)</text>
+  <text x="195" y="298" text-anchor="middle" class="t" fill="#c0392b" style="fill: rgb(192, 57, 43);">leg-hemoglobina (rosa) tampona o O₂ livre:</text>
+  <text x="195" y="314" text-anchor="middle" class="t" fill="#c0392b" style="fill: rgb(192, 57, 43);">entrega O₂ à respiração do bacteroide, mas</text>
+  <text x="195" y="330" text-anchor="middle" class="t" fill="#c0392b" style="fill: rgb(192, 57, 43);">mantém [O₂] baixa (a nitrogenase é destruída por O₂)</text>
 
   <!-- nitrogenase reaction -->
-  <rect x="400" y="60" width="320" height="120" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-  <text x="560" y="82" text-anchor="middle" class="tb" fill="#2f7d3b">Enzima NITROGENASE (Fe + Mo-Fe)</text>
-  <text x="560" y="104" text-anchor="middle" class="t">N₂ + 8 H⁺ + 8 e⁻ + 16 ATP →</text>
-  <text x="560" y="122" text-anchor="middle" class="t">2 NH₃ + H₂</text>
-  <text x="560" y="144" text-anchor="middle" class="t">custo altíssimo (~16 ATP + 8 e⁻ por N₂)</text>
-  <text x="560" y="162" text-anchor="middle" class="t">planta paga com fotoassimilados (sacarose → ác. dicarboxílicos)</text>
+  <rect x="400" y="50" width="340" height="120" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="570" y="72" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59); font-size: 12.13px;">Enzima NITROGENASE (Fe + Mo-Fe)</text>
+  <text x="570" y="94" text-anchor="middle" class="t" style="font-size: 10.73px;">N₂ + 8 H⁺ + 8 e⁻ + 16 ATP →</text>
+  <text x="570" y="112" text-anchor="middle" class="t" style="font-size: 10.73px;">2 NH₃ + H₂</text>
+  <text x="570" y="134" text-anchor="middle" class="t" style="font-size: 10.73px;">custo altíssimo (~16 ATP + 8 e⁻ por N₂)</text>
+  <text x="570" y="152" text-anchor="middle" class="t" style="font-size: 10.73px;">planta paga com fotoassimilados (sacarose → ác. dicarboxílicos)</text>
 
   <!-- exchange -->
-  <rect x="400" y="200" width="320" height="110" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
-  <text x="560" y="222" text-anchor="middle" class="tb" fill="#2f6fb0">Troca planta ⇄ bactéria</text>
-  <text x="560" y="242" text-anchor="middle" class="t">planta → dá C (malato, succinato) + ambiente microaeróbio</text>
-  <text x="560" y="260" text-anchor="middle" class="t">bactéria → dá NH₃ → vira glutamina/asparagina (amidas)</text>
-  <text x="560" y="278" text-anchor="middle" class="t">ou ureídos (alantoína) exportados pelo xilema</text>
-  <text x="560" y="298" text-anchor="middle" class="t">sinal de início: flavonoides da raiz → fatores Nod da bactéria</text>
+  <rect x="400" y="190" width="340" height="110" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="570" y="212" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">Troca planta ⇄ bactéria</text>
+  <text x="570" y="232" text-anchor="middle" class="t">planta → dá C (malato, succinato) + ambiente microaeróbio</text>
+  <text x="570" y="250" text-anchor="middle" class="t">bactéria → dá NH₃ → vira glutamina/asparagina (amidas)</text>
+  <text x="570" y="268" text-anchor="middle" class="t">ou ureídos (alantoína) exportados pelo xilema</text>
+  <text x="570" y="288" text-anchor="middle" class="t">sinal de início: flavonoides da raiz → fatores Nod da bactéria</text>
 
-  <rect x="30" y="335" width="690" height="95" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="370" y="356" text-anchor="middle" class="tb">Pontos que caem</text>
-  <text x="45" y="376" class="t">• Só PROCARIOTOS fixam N₂ (rizóbio, Frankia em actinorrizas, cianobactérias, Azotobacter livre). Plantas sozinhas NÃO fixam.</text>
-  <text x="45" y="394" class="t">• A nitrogenase é IRREVERSIVELMENTE inativada por O₂ → daí leg-hemoglobina, barreira de difusão e respiração intensa no nódulo.</text>
-  <text x="45" y="412" class="t">• Diálogo molecular: flavonoide (planta) → NodD → fatores Nod (bactéria) → curvatura do pelo radicular → cordão de infecção → nódulo.</text>
+  <rect x="20" y="346" width="720" height="95" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="380" y="367" text-anchor="middle" class="tb" style="font-size: 12.31px;">Pontos que caem</text>
+  <text x="38" y="387" class="t" style="font-size: 10.89px;">• Só PROCARIOTOS fixam N₂ (rizóbio, Frankia em actinorrizas, cianobactérias, Azotobacter livre). Plantas sozinhas NÃO fixam.</text>
+  <text x="38" y="405" class="t" style="font-size: 10.89px;">• A nitrogenase é IRREVERSIVELMENTE inativada por O₂ → daí leg-hemoglobina, barreira de difusão e respiração intensa no nódulo.</text>
+  <text x="38" y="423" class="t" style="font-size: 10.89px;">• Diálogo molecular: flavonoide (planta) → NodD → fatores Nod (bactéria) → curvatura do pelo radicular → cordão de infecção → nódulo.</text>
 </svg>

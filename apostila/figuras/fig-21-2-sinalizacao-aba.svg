@@ -1,33 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">Núcleo da sinalização do ABA: PYR/PYL – PP2C – SnRK2</text>
+  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Núcleo da sinalização do ABA: PYR/PYL – PP2C – SnRK2</text>
 
   <!-- no ABA -->
-  <rect x="20" y="40" width="330" height="200" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-  <text x="185" y="60" text-anchor="middle" class="tb" fill="#2f7d3b">SEM ABA (planta hidratada)</text>
-  <text x="35" y="84" class="t">• fosfatase <tspan font-weight="bold">PP2C</tspan> (ABI1/ABI2) ATIVA</text>
-  <text x="35" y="102" class="t">• PP2C desfosforila e DESLIGA a quinase SnRK2</text>
-  <text x="35" y="120" class="t">• canais de ânion fechados, H⁺-ATPase ativa</text>
-  <text x="35" y="140" class="tb" fill="#2f7d3b">→ estômatos ABERTOS, genes de estresse OFF,</text>
-  <text x="35" y="158" class="tb" fill="#2f7d3b">   semente germina, crescimento normal</text>
-  <text x="35" y="185" class="t">a PP2C é o "freio" da via</text>
+  <rect x="14" y="40" width="340" height="200" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="184" y="60" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">SEM ABA (planta hidratada)</text>
+  <text x="28" y="84" class="t">• fosfatase <tspan font-weight="bold">PP2C</tspan> (ABI1/ABI2) ATIVA</text>
+  <text x="28" y="102" class="t">• PP2C desfosforila e DESLIGA a quinase SnRK2</text>
+  <text x="28" y="120" class="t">• canais de ânion fechados, H⁺-ATPase ativa</text>
+  <text x="28" y="140" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">→ estômatos ABERTOS, genes de estresse OFF,</text>
+  <text x="28" y="158" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">   semente germina, crescimento normal</text>
+  <text x="28" y="185" class="t">a PP2C é o "freio" da via</text>
 
   <!-- with ABA -->
-  <rect x="370" y="40" width="330" height="200" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
-  <text x="535" y="60" text-anchor="middle" class="tb" fill="#c0392b">COM ABA (seca / maturação)</text>
-  <text x="385" y="84" class="t">1. ABA liga o receptor <tspan font-weight="bold">PYR/PYL/RCAR</tspan></text>
-  <text x="385" y="102" class="t">2. complexo ABA–PYR captura e INIBE a PP2C</text>
-  <text x="385" y="120" class="t">3. a <tspan font-weight="bold">SnRK2 (OST1/SnRK2.2/2.3)</tspan> fica ATIVA</text>
-  <text x="385" y="138" class="t">4. SnRK2 fosforila alvos:</text>
-  <text x="400" y="156" class="t">• <tspan font-weight="bold">SLAC1</tspan> (abre canal de ânion) → fecha estômato</text>
-  <text x="400" y="172" class="t">• <tspan font-weight="bold">ABF/AREB</tspan> (fatores de transcrição bZIP) → genes</text>
-  <text x="400" y="188" class="t">• RBOH → ROS; canais de K⁺ e Ca²⁺</text>
-  <text x="385" y="212" class="tb" fill="#c0392b">→ fecha estômato + liga genes de estresse (LEA, RD29)</text>
+  <rect x="366" y="40" width="340" height="200" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+  <text x="536" y="60" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">COM ABA (seca / maturação)</text>
+  <text x="380" y="84" class="t">1. ABA liga o receptor <tspan font-weight="bold">PYR/PYL/RCAR</tspan></text>
+  <text x="380" y="102" class="t">2. complexo ABA–PYR captura e INIBE a PP2C</text>
+  <text x="380" y="120" class="t">3. a <tspan font-weight="bold">SnRK2 (OST1/SnRK2.2/2.3)</tspan> fica ATIVA</text>
+  <text x="380" y="138" class="t">4. SnRK2 fosforila alvos:</text>
+  <text x="395" y="156" class="t">• <tspan font-weight="bold">SLAC1</tspan> (abre canal de ânion) → fecha estômato</text>
+  <text x="395" y="172" class="t">• <tspan font-weight="bold">ABF/AREB</tspan> (fatores de transcrição bZIP) → genes</text>
+  <text x="395" y="188" class="t">• RBOH → ROS; canais de K⁺ e Ca²⁺</text>
+  <text x="380" y="210" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">→ fecha estômato + liga genes de estresse</text>
+  <text x="380" y="227" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">   (LEA, RD29)</text>
 
-  <rect x="40" y="255" width="640" height="115" rx="8" fill="#fff" stroke="#5b6470"/>
+  <rect x="20" y="255" width="680" height="115" rx="8" fill="#fff" stroke="#5b6470"/>
   <text x="360" y="277" text-anchor="middle" class="tb">Pontos que caem</text>
-  <text x="55" y="298" class="t">• É "dupla negativa": ABA inibe a PP2C (inibidora da SnRK2) → resultado: SnRK2 LIGADA (como etileno e GA).</text>
-  <text x="55" y="316" class="t">• Descoberta dos receptores PYR/PYL: 2009 — resolveu décadas de busca pelo "receptor do ABA".</text>
-  <text x="55" y="334" class="t">• Resposta RÁPIDA (fecha estômato em minutos, pós-traducional) + LENTA (ABF → transcrição de genes de tolerância).</text>
-  <text x="55" y="352" class="t">• Agroquímicos: análogos de ABA (ex.: "quinabactina") ativam PYR/PYL → antitranspirantes para tolerância à seca.</text>
+  <text x="32" y="298" class="t">• É "dupla negativa": ABA inibe a PP2C (inibidora da SnRK2) → resultado: SnRK2 LIGADA (como etileno e GA).</text>
+  <text x="32" y="316" class="t">• Descoberta dos receptores PYR/PYL: 2009 — resolveu décadas de busca pelo "receptor do ABA".</text>
+  <text x="32" y="334" class="t">• Resposta RÁPIDA (fecha estômato em minutos, pós-traducional) + LENTA (ABF → transcrição de genes de tolerância).</text>
+  <text x="32" y="352" class="t">• Agroquímicos: análogos de ABA (ex.: "quinabactina") ativam PYR/PYL → antitranspirantes para tolerância à seca.</text>
 </svg>

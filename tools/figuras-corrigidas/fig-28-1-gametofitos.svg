@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:10.5px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="395" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Gametófitos das angiospermas e a dupla fecundação</text>
+
+  <!-- male -->
+  <rect x="20" y="34" width="365" height="160" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="202" y="52" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176); font-size: 11.22px;">GAMETÓFITO MASCULINO (grão de pólen)</text>
+  <text x="33" y="72" class="t" style="font-size: 10.2px;">antera → micrósporócito (2n) →[MEIOSE]→ 4 micrósporos (n)</text>
+  <text x="33" y="88" class="t" style="font-size: 10.2px;">cada micrósporo →[MITOSE]→ grão de pólen com:</text>
+  <text x="33" y="106" class="t" style="font-size: 10.2px;">• 1 célula VEGETATIVA (do tubo) + 1 célula GERATIVA</text>
+  <text x="33" y="122" class="t" style="font-size: 10.2px;">• a célula gerativa se divide (antes ou após a germinação)</text>
+  <text x="33" y="138" class="t" style="font-size: 10.2px;">  → 2 CÉLULAS ESPERMÁTICAS (n) — sem flagelo (sifonogamia)</text>
+  <text x="33" y="158" class="t" style="font-size: 10.2px;">pólen "maduro" = 2 ou 3 células · parede: exina (esporopolenina) + intina</text>
+  <text x="33" y="178" class="t" style="font-size: 10.2px;">o TUBO POLÍNICO cresce pelo estilete e leva as 2 espermáticas ao óvulo</text>
+
+  <!-- female -->
+  <rect x="20" y="204" width="365" height="180" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="202" y="222" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46); font-size: 11.84px;">GAMETÓFITO FEMININO (saco embrionário)</text>
+  <text x="33" y="242" class="t" style="font-size: 10.2px;">óvulo → megasporócito (2n) →[MEIOSE]→ 4 megásporos (n)</text>
+  <text x="33" y="258" class="t" style="font-size: 10.2px;">3 degeneram; 1 sobrevive →[3 MITOSES sem citocinese]→ 8 núcleos</text>
+  <text x="33" y="274" class="t" style="font-size: 10.2px;">→ organização em 7 células (tipo Polygonum):</text>
+  <text x="45" y="290" class="t" style="font-size: 10.2px;">• 1 OOSFERA + 2 SINÉRGIDES (no polo micropilar)</text>
+  <text x="45" y="304" class="t" style="font-size: 10.2px;">• 1 CÉLULA CENTRAL com 2 NÚCLEOS POLARES</text>
+  <text x="45" y="318" class="t" style="font-size: 10.2px;">• 3 ANTÍPODAS (no polo calazal)</text>
+  <text x="33" y="340" class="t" style="font-size: 10.2px;">as sinérgides guiam o tubo polínico (peptídeos LURE) e o recebem</text>
+  <text x="33" y="358" class="t" style="font-size: 10.2px;">o aparelho de Filiforme das sinérgides = "GPS" do tubo</text>
+
+  <!-- double fert -->
+  <rect x="402" y="34" width="368" height="350" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="586" y="52" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">DUPLA FECUNDAÇÃO (exclusiva das angiospermas)</text>
+  <text x="417" y="76" class="t">o tubo polínico entra pela micrópila, penetra uma sinérgide</text>
+  <text x="417" y="92" class="t">(que degenera) e libera as 2 células espermáticas:</text>
+  <text x="417" y="118" class="tb">Espermática 1 + OOSFERA (n + n)</text>
+  <text x="433" y="134" class="t">→ ZIGOTO (2n) → EMBRIÃO</text>
+  <text x="417" y="160" class="tb">Espermática 2 + CÉLULA CENTRAL (n + n + n)</text>
+  <text x="433" y="176" class="t">→ ENDOSPERMA (3n) — nutre o embrião</text>
+  <text x="417" y="204" class="t">Vantagem: só investe reserva (endosperma) SE houve fecundação</text>
+  <text x="417" y="220" class="t">→ economia (gimnospermas fazem o gametófito/reserva ANTES)</text>
+  <text x="417" y="246" class="t">Depois da fecundação:</text>
+  <text x="433" y="262" class="t">• óvulo → SEMENTE · integumentos → testa</text>
+  <text x="433" y="278" class="t">• ovário → FRUTO · parede do ovário → pericarpo</text>
+  <text x="433" y="294" class="t">• pétalas, estames, sépalas → murcham/caem</text>
+  <text x="417" y="320" class="t">Apomixia: semente sem fecundação (clone da mãe) — capim,</text>
+  <text x="417" y="336" class="t">dente-de-leão, cítricos (poliembrionia nucelar)</text>
+  <text x="417" y="360" class="t">Poliembrionia: mais de 1 embrião por semente</text>
+</svg>

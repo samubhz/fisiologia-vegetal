@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 398" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Estrigolactonas e jasmonatos</text>
+
+  <!-- Strigolactones -->
+  <rect x="20" y="38" width="340" height="348" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="190" y="58" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59); font-size: 11.58px;">ESTRIGOLACTONAS (SL)</text>
+  <text x="35" y="80" class="t" style="font-size: 10.19px;">• derivadas de <tspan font-weight="bold">carotenoide</tspan> (D27, CCD7/MAX3, CCD8/MAX4)</text>
+  <text x="35" y="98" class="t" style="font-size: 10.19px;">• feitas sobretudo na <tspan font-weight="bold">raiz</tspan>; sobem pelo xilema</text>
+  <text x="35" y="118" class="t" style="font-size: 10.19px;">• receptor <tspan font-weight="bold">D14</tspan> (hidrolase) + F-box <tspan font-weight="bold">MAX2</tspan> →</text>
+  <text x="35" y="134" class="t" style="font-size: 10.19px;">  degradam repressores <tspan font-weight="bold">SMXL/D53</tspan></text>
+  <text x="35" y="156" class="tb" style="font-size: 11.58px;">Funções na planta:</text>
+  <text x="35" y="174" class="t" style="font-size: 10.19px;">• INIBEM a ramificação (brotação das gemas laterais)</text>
+  <text x="35" y="190" class="t" style="font-size: 10.19px;">  → reforçam a dominância apical (com a auxina)</text>
+  <text x="35" y="206" class="t" style="font-size: 10.19px;">• promovem crescimento secundário, pelos radiculares,</text>
+  <text x="35" y="222" class="t" style="font-size: 10.19px;">  resposta a baixo P/N (menos ramo, mais raiz)</text>
+  <text x="35" y="244" class="tb" style="font-size: 11.58px;">Sinal na RIZOSFERA (dupla face):</text>
+  <text x="35" y="262" class="t" style="font-size: 10.19px;">• exsudadas → estimulam a hifa da MICORRIZA a se ramificar</text>
+  <text x="35" y="278" class="t" style="font-size: 10.19px;">  e colonizar (parceria benéfica, sobretudo sob baixo P)</text>
+  <text x="35" y="298" class="t" style="font-size: 10.19px;">• MAS também germinam sementes de ervas PARASITAS</text>
+  <text x="35" y="314" class="t" style="font-size: 10.19px;">  (<tspan font-italic="true">Striga</tspan>, <tspan font-italic="true">Orobanche</tspan>) → praga devastadora na África</text>
+  <text x="35" y="336" class="t" style="font-size: 10.19px;">nome vem de "<tspan font-italic="true">Striga</tspan>lactona";</text>
+  <text x="35" y="352" class="t" style="font-size: 10.19px;">mutantes = "more axillary growth" (max)</text>
+  <text x="35" y="374" class="t" style="font-size: 10.19px;">uso: análogos (GR24) e supressores para manejo de Striga</text>
+
+  <!-- Jasmonates -->
+  <rect x="380" y="38" width="320" height="348" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="540" y="58" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46); font-size: 10.94px;">JASMONATOS (JA)</text>
+  <text x="395" y="80" class="t" style="font-size: 9.63px;">• da via dos <tspan font-weight="bold">oxilipídios</tspan>: ácido linolênico da membrana</text>
+  <text x="395" y="96" class="t" style="font-size: 9.63px;">  → (lipoxigenase, AOS, AOC, OPR3, β-oxidações) → <tspan font-weight="bold">JA</tspan></text>
+  <text x="395" y="112" class="t" style="font-size: 9.63px;">• forma ativa: <tspan font-weight="bold">JA-isoleucina (JA-Ile)</tspan></text>
+  <text x="395" y="130" class="t" style="font-size: 9.63px;">• receptor <tspan font-weight="bold">COI1</tspan> (F-box) → degrada repressores <tspan font-weight="bold">JAZ</tspan></text>
+  <text x="395" y="146" class="t" style="font-size: 9.63px;">  → liberam <tspan font-weight="bold">MYC2</tspan> e outros TFs</text>
+  <text x="395" y="168" class="tb" style="font-size: 10.94px;">Funções (o hormônio da DEFESA e do ferimento):</text>
+  <text x="395" y="186" class="t" style="font-size: 9.63px;">• resposta a herbívoros (mastigadores) e a fungos</text>
+  <text x="395" y="202" class="t" style="font-size: 9.63px;">  NECROTRÓFICOS; induz inibidores de protease, alcaloides,</text>
+  <text x="395" y="218" class="t" style="font-size: 9.63px;">  glucosinolatos, compostos voláteis (atraem inimigos naturais)</text>
+  <text x="395" y="236" class="t" style="font-size: 9.63px;">• sinal de FERIDA sistêmico (com sistemina, Ca²⁺, elétrico,</text>
+  <text x="395" y="252" class="t" style="font-size: 9.63px;">  glutamato) — "grito de socorro" da planta</text>
+  <text x="395" y="270" class="t" style="font-size: 9.63px;">• desenvolvimento: TRICOMAS, senescência, maturação do</text>
+  <text x="395" y="286" class="t" style="font-size: 9.63px;">  pólen/antera (mutante coi1 é masculino-estéril), enrolamento</text>
+  <text x="395" y="302" class="t" style="font-size: 9.63px;">  de gavinha, crescimento de raiz (inibe), nectários</text>
+  <text x="395" y="322" class="t" style="font-size: 9.63px;">• volátil <tspan font-weight="bold">jasmonato de metila (MeJA)</tspan> = sinal aéreo entre plantas</text>
+  <text x="395" y="342" class="t" style="font-size: 9.63px;">• antagonismo com o ÁCIDO SALICÍLICO</text>
+  <text x="395" y="358" class="t" style="font-size: 9.63px;">  (biotróficos × necrotróficos)</text>
+  <text x="395" y="376" class="t" style="font-size: 9.63px;">• dá o aroma do jasmim (origem do nome)</text>
+</svg>

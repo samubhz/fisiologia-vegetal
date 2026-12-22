@@ -1,47 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 434" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}.ax{stroke:#5b6470;stroke-width:1.5}</style>
-  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Curva trifásica de embebição da semente</text>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Curva trifásica de embebição da semente</text>
 
-  <line x1="60" y1="250" x2="660" y2="250" class="ax"/>
-  <line x1="60" y1="250" x2="60" y2="45" class="ax"/>
-  <text x="360" y="278" text-anchor="middle" class="t">tempo →</text>
-  <text x="35" y="150" text-anchor="middle" class="t" transform="rotate(-90 35 150)">conteúdo de água da semente</text>
+  <line x1="60" y1="224" x2="660" y2="224" class="ax"/>
+  <line x1="60" y1="224" x2="60" y2="64" class="ax"/>
+  <text x="660" y="241" text-anchor="end" class="t">tempo →</text>
+  <text x="35" y="144" text-anchor="middle" class="t" transform="rotate(-90 35 144)">conteúdo de água da semente</text>
 
   <!-- phase dividers -->
-  <line x1="230" y1="45" x2="230" y2="250" stroke="#5b6470" stroke-dasharray="4 3"/>
-  <line x1="460" y1="45" x2="460" y2="250" stroke="#5b6470" stroke-dasharray="4 3"/>
+  <line x1="230" y1="32" x2="230" y2="322" stroke="#5b6470" stroke-dasharray="4 3"/>
+  <line x1="460" y1="32" x2="460" y2="322" stroke="#5b6470" stroke-dasharray="4 3"/>
 
   <!-- curve -->
-  <path d="M60 230 C110 130, 170 100, 230 95 C320 92, 400 90, 460 88 C520 86, 560 55, 620 48 C640 46, 655 45, 660 45" fill="none" stroke="#2f6fb0" stroke-width="3"/>
+  <path d="M60 208.75 C110 133.75, 170 111.25, 230 107.5 C320 105.25, 400 103.75, 460 102.25 C520 100.75, 560 77.5, 620 72.25 C640 70.75, 655 70, 660 70" fill="none" stroke="#2f6fb0" stroke-width="3"/>
 
-  <text x="145" y="70" text-anchor="middle" class="tb" fill="#2f6fb0">FASE I</text>
-  <text x="145" y="86" text-anchor="middle" class="t">Embebição (física)</text>
-  <text x="345" y="70" text-anchor="middle" class="tb" fill="#e08a2e">FASE II</text>
-  <text x="345" y="86" text-anchor="middle" class="t">Platô / ativação metabólica</text>
-  <text x="560" y="70" text-anchor="middle" class="tb" fill="#2f7d3b">FASE III</text>
-  <text x="560" y="86" text-anchor="middle" class="t">Protrusão da radícula + crescimento</text>
+  <text x="145" y="43" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">FASE I</text>
+  <text x="145" y="58" text-anchor="middle" class="t">Embebição (física)</text>
+  <text x="345" y="43" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">FASE II</text>
+  <text x="345" y="58" text-anchor="middle" class="t">Platô / ativação metabólica</text>
+  <text x="560" y="43" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">FASE III</text>
+  <text x="560" y="58" text-anchor="middle" class="t">Protrusão da radícula + crescimento</text>
 
-  <rect x="30" y="290" width="680" height="90" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="145" y="130" text-anchor="middle" class="t" font-size="10">rápida, dirigida por Ψm</text>
-  <text x="145" y="144" text-anchor="middle" class="t" font-size="10">(mátrico); ocorre mesmo</text>
-  <text x="145" y="158" text-anchor="middle" class="t" font-size="10">em semente morta</text>
-  <text x="145" y="172" text-anchor="middle" class="t" font-size="10">reparo de membranas e DNA</text>
-  <text x="145" y="186" text-anchor="middle" class="t" font-size="10">"lixiviação" de solutos</text>
+  <text x="145" y="260" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">rápida, dirigida por Ψm</text>
+  <text x="145" y="274" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">(mátrico); ocorre mesmo</text>
+  <text x="145" y="288" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">em semente morta</text>
+  <text x="145" y="302" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">reparo de membranas e DNA</text>
+  <text x="145" y="316" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">"lixiviação" de solutos</text>
 
-  <text x="345" y="130" text-anchor="middle" class="t" font-size="10">água quase estável</text>
-  <text x="345" y="144" text-anchor="middle" class="t" font-size="10">respiração ativa, tradução de</text>
-  <text x="345" y="158" text-anchor="middle" class="t" font-size="10">mRNA estocado, depois transcrição</text>
-  <text x="345" y="172" text-anchor="middle" class="t" font-size="10">↑ GA, ↓ ABA · mobilização de reservas</text>
-  <text x="345" y="186" text-anchor="middle" class="t" font-size="10">é AQUI que o priming atua e é reversível</text>
+  <text x="345" y="260" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">água quase estável</text>
+  <text x="345" y="274" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">respiração ativa, tradução de</text>
+  <text x="345" y="288" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">mRNA estocado, depois transcrição</text>
+  <text x="345" y="302" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">↑ GA, ↓ ABA · mobilização de reservas</text>
+  <text x="345" y="316" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">é AQUI que o priming atua e é reversível</text>
 
-  <text x="560" y="130" text-anchor="middle" class="t" font-size="10">nova entrada de água</text>
-  <text x="560" y="144" text-anchor="middle" class="t" font-size="10">alongamento celular +</text>
-  <text x="560" y="158" text-anchor="middle" class="t" font-size="10">divisão → radícula rompe a testa</text>
-  <text x="560" y="172" text-anchor="middle" class="t" font-size="10">= GERMINAÇÃO (sensu stricto)</text>
-  <text x="560" y="186" text-anchor="middle" class="t" font-size="10">a partir daqui, secar mata</text>
+  <text x="560" y="260" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">nova entrada de água</text>
+  <text x="560" y="274" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">alongamento celular +</text>
+  <text x="560" y="288" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">divisão → radícula rompe a testa</text>
+  <text x="560" y="302" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">= GERMINAÇÃO (sensu stricto)</text>
+  <text x="560" y="316" text-anchor="middle" class="t" font-size="10" style="font-size: 10px;">a partir daqui, secar mata</text>
 
-  <text x="360" y="315" text-anchor="middle" class="tb">Definições</text>
-  <text x="45" y="335" class="t">• Germinação (sentido estrito) TERMINA com a protrusão da radícula; o resto é "crescimento da plântula".</text>
-  <text x="45" y="352" class="t">• Viabilidade = a semente está viva (teste de tetrazólio). Vigor = rapidez e uniformidade da emergência em condições adversas.</text>
-  <text x="45" y="369" class="t">• Priming (condicionamento osmótico): hidratar até a Fase II e re-secar → emergência mais rápida e uniforme depois.</text>
+  <rect x="30" y="334" width="680" height="90" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="357" text-anchor="middle" class="tb">Definições</text>
+  <text x="45" y="377" class="t">• Germinação (sentido estrito) TERMINA com a protrusão da radícula; o resto é "crescimento da plântula".</text>
+  <text x="45" y="394" class="t">• Viabilidade = a semente está viva (teste de tetrazólio). Vigor = rapidez e uniformidade da emergência em condições adversas.</text>
+  <text x="45" y="411" class="t">• Priming (condicionamento osmótico): hidratar até a Fase II e re-secar → emergência mais rápida e uniforme depois.</text>
 </svg>

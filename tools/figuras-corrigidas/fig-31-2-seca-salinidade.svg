@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 528" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Déficit hídrico e salinidade</text>
+
+  <rect x="20" y="34" width="340" height="473" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="190" y="52" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">SECA (déficit hídrico)</text>
+  <text x="33" y="72" class="tb">Respostas rápidas (minutos–horas):</text>
+  <text x="33" y="88" class="t">• ABA (raiz + folha) → FECHA ESTÔMATOS (Mód. 10/21)</text>
+  <text x="33" y="104" class="t">• ↓ condutância hidráulica (aquaporinas) · ↓ expansão foliar</text>
+  <text x="33" y="120" class="t">• enrolamento/inclinação da folha, ↑ reflexão (ceras, pelos)</text>
+  <text x="33" y="140" class="tb">Respostas de aclimatação (dias):</text>
+  <text x="33" y="156" class="t">• AJUSTE OSMÓTICO: acúmulo de prolina, glicina-betaína,</text>
+  <text x="33" y="172" class="t">  açúcares, K⁺ → ↓ Ψs → mantém turgor com menos água</text>
+  <text x="33" y="188" class="t">• proteínas LEA / DEHIDRINAS protegem</text>
+  <text x="33" y="204" class="t">membranas e proteínas</text>
+  <text x="33" y="220" class="t">• ↑ razão RAIZ:parte aérea (aprofunda — Mód. 25)</text>
+  <text x="33" y="236" class="t">• cutícula mais espessa, menos estômatos nas folhas novas</text>
+  <text x="33" y="252" class="t">• antioxidantes (a seca gera ROS ao fechar o estômato)</text>
+  <text x="33" y="272" class="tb">Estratégias (história de vida):</text>
+  <text x="33" y="288" class="t">• EVASÃO ("escape"): ciclo curto, floresce antes da</text>
+  <text x="33" y="304" class="t">seca (efêmeras)</text>
+  <text x="33" y="320" class="t">• EVASÃO por conservação: raiz profunda, poucos</text>
+  <text x="33" y="336" class="t">estômatos, CAM</text>
+  <text x="33" y="352" class="t">• TOLERÂNCIA à dessecação: plantas "da ressurreição"</text>
+  <text x="33" y="368" class="t">  (Selaginella, Craterostigma) revivem quase secas — raras</text>
+  <text x="33" y="388" class="t">Melhoramento: WUE, enraizamento, "stay-green", genes</text>
+  <text x="33" y="404" class="t">DREB, osmoprotetores; manejo: mulch, plantio direto,</text>
+  <text x="33" y="420" class="t">irrigação deficitária</text>
+
+  <rect x="380" y="34" width="320" height="473" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="540" y="52" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">SALINIDADE (excesso de NaCl)</text>
+  <text x="393" y="72" class="tb">Duas fases do dano:</text>
+  <text x="393" y="88" class="t">1. FASE OSMÓTICA (imediata): o sal no solo baixa o Ψw</text>
+  <text x="393" y="104" class="t">   → "seca fisiológica" → fecha estômato, para</text>
+  <text x="393" y="120" class="t">o crescimento</text>
+  <text x="393" y="136" class="t">2. FASE IÔNICA (dias–semanas): Na⁺ e Cl⁻</text>
+  <text x="393" y="152" class="t">   ACUMULAM nas folhas → tóxicos: Na⁺ compete com</text>
+  <text x="393" y="168" class="t">   K⁺ (enzimas), desorganiza fotossíntese → clorose e</text>
+  <text x="393" y="184" class="t">necrose das folhas VELHAS</text>
+  <text x="393" y="204" class="tb">Como a planta lida com o Na⁺:</text>
+  <text x="393" y="220" class="t">• EXCLUSÃO na raiz: antiporte SOS1 (Na⁺/H⁺) joga</text>
+  <text x="393" y="236" class="t">  Na⁺ de volta ao solo — ativado pela via SOS</text>
+  <text x="393" y="252" class="t">(SOS3–SOS2/CIPK–SOS1; Ca²⁺)</text>
+  <text x="393" y="268" class="t">• RETENÇÃO no caule (HKT1) — impede o Na⁺ de</text>
+  <text x="393" y="284" class="t">chegar à folha</text>
+  <text x="393" y="300" class="t">• COMPARTIMENTAÇÃO no vacúolo (antiporte NHX)</text>
+  <text x="393" y="316" class="t">  — usa o Na⁺ como osmólito "barato" (e sintetiza</text>
+  <text x="393" y="332" class="t">osmólitos compatíveis no citosol)</text>
+  <text x="393" y="348" class="t">• manutenção de K⁺ alto (transportadores HAK/AKT) e</text>
+  <text x="393" y="364" class="t">razão K⁺/Na⁺</text>
+  <text x="393" y="384" class="tb">Glicófitas × Halófitas:</text>
+  <text x="393" y="400" class="t">• glicófitas (a maioria das culturas): sensíveis;</text>
+  <text x="393" y="416" class="t">arroz, feijão muito</text>
+  <text x="393" y="432" class="t">• tolerantes: cevada, beterraba, tamareira, algodão</text>
+  <text x="393" y="448" class="t">• halófitas (Salicornia, mangue, Atriplex): crescem em</text>
+  <text x="393" y="464" class="t">  água do mar; glândulas/pelos de sal, suculência,</text>
+  <text x="393" y="480" class="t">exclusão eficiente</text>
+</svg>

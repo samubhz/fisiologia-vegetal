@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 394" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="380" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Modelo ABC(DE) da identidade dos órgãos florais</text>
+
+  <!-- 4 whorls -->
+  <g transform="translate(125,30)">
+    <rect x="0" y="30" width="120" height="40" fill="#dfe7e0" stroke="#5b6470"/>
+    <rect x="130" y="30" width="120" height="40" fill="#f6d99a" stroke="#5b6470"/>
+    <rect x="260" y="30" width="120" height="40" fill="#f2b8b0" stroke="#5b6470"/>
+    <rect x="390" y="30" width="120" height="40" fill="#bfe3c9" stroke="#5b6470"/>
+    <text x="60" y="55" text-anchor="middle" class="t">verticilo 1</text>
+    <text x="190" y="55" text-anchor="middle" class="t">verticilo 2</text>
+    <text x="320" y="55" text-anchor="middle" class="t">verticilo 3</text>
+    <text x="450" y="55" text-anchor="middle" class="t">verticilo 4</text>
+    <text x="60" y="90" text-anchor="middle" class="tb">SÉPALAS</text>
+    <text x="190" y="90" text-anchor="middle" class="tb">PÉTALAS</text>
+    <text x="320" y="90" text-anchor="middle" class="tb">ESTAMES</text>
+    <text x="450" y="90" text-anchor="middle" class="tb">CARPELOS</text>
+
+    <!-- A domain -->
+    <rect x="0" y="110" width="250" height="22" fill="#2f6fb0" opacity="0.25" stroke="#2f6fb0"/>
+    <text x="125" y="126" text-anchor="middle" class="t" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">função A (AP1, AP2)</text>
+    <!-- B domain -->
+    <rect x="130" y="138" width="250" height="22" fill="#e08a2e" opacity="0.25" stroke="#e08a2e"/>
+    <text x="255" y="154" text-anchor="middle" class="t" fill="#e08a2e" style="fill: rgb(224, 138, 46);">função B (AP3, PI)</text>
+    <!-- C domain -->
+    <rect x="260" y="166" width="250" height="22" fill="#c0392b" opacity="0.25" stroke="#c0392b"/>
+    <text x="385" y="182" text-anchor="middle" class="t" fill="#c0392b" style="fill: rgb(192, 57, 43);">função C (AGAMOUS)</text>
+    <!-- E domain -->
+    <rect x="0" y="194" width="510" height="22" fill="#7b4ea3" opacity="0.2" stroke="#7b4ea3"/>
+    <text x="255" y="210" text-anchor="middle" class="t" fill="#7b4ea3" style="fill: rgb(123, 78, 163);">função E (SEPALLATA) — necessária em TODOS os verticilos</text>
+  </g>
+
+  <rect x="30" y="264" width="700" height="118" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="380" y="285" text-anchor="middle" class="tb" style="font-size: 11.5px;">Regras</text>
+  <text x="45" y="305" class="t" style="font-size: 10px;">• A sozinha → sépala · A + B → pétala · B + C → estame · C sozinha → carpelo. (D = óvulo). A e C se ANTAGONIZAM.</text>
+  <text x="45" y="322" class="t" style="font-size: 10px;">• Genes são MADS-box (fatores de transcrição). Modelo do QUARTETO: 4 proteínas MADS (incl. SEP) formam o complexo que "lê" cada verticilo.</text>
+  <text x="45" y="339" class="t" style="font-size: 10px;">• Mutantes HOMEÓTICOS: perde B → sépala/sépala/carpelo/carpelo ("flor sem pétala nem estame").</text>
+  <text x="52" y="353" class="t" style="font-size: 10px;">Perde C → sépala/pétala/pétala/sépala (rosa dobrada!).</text>
+  <text x="45" y="370" class="t" style="font-size: 10px;">• Antes: genes de identidade do MERISTEMA floral (LFY, AP1) transformam o meristema; depois os ABCE dão identidade a cada órgão.</text>
+</svg>

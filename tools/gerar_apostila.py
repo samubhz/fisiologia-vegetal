@@ -391,7 +391,9 @@ def main():
     fig_out = OUT / "figuras"
     fig_out.mkdir(exist_ok=True)
     for f in (SRC / "figuras").glob("*.svg"):
-        shutil.copyfile(f, fig_out / f.name)
+        # esquema com o layout corrigido (tools/figuras-corrigidas) tem prioridade sobre o original
+        corr = ROOT / "tools" / "figuras-corrigidas" / f.name
+        shutil.copyfile(corr if corr.exists() else f, fig_out / f.name)
 
     banco, figuras = {}, {}
     for idx, c in enumerate(flat):

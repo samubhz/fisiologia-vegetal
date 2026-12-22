@@ -1,42 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 412" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
-  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">O lenho (madeira): partes, tipos e aplicações</text>
+  <text x="375" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">O lenho (madeira): partes, tipos e aplicações</text>
 
   <!-- log cross section -->
-  <g transform="translate(140,175)">
-    <circle r="130" fill="#e7d9bd" stroke="#8a6d3b" stroke-width="2"/>
-    <circle r="80" fill="#a8895f" stroke="#8a6d3b"/>
+  <g transform="translate(135,137)">
+    <circle r="100" fill="#e7d9bd" stroke="#8a6d3b" stroke-width="2"/>
+    <circle r="62" fill="#a8895f" stroke="#8a6d3b"/>
     <circle r="6" fill="#7a5f3c"/>
-    <text x="0" y="-100" text-anchor="middle" class="t">alburno (claro)</text>
-    <text x="0" y="4" text-anchor="middle" class="t" fill="#fff">cerne</text>
+    <text x="0" y="-76" text-anchor="middle" class="t">alburno (claro)</text>
+    <text x="0" y="24" text-anchor="middle" class="t" fill="#fff" style="fill: rgb(255, 255, 255);">cerne</text>
   </g>
-  <text x="290" y="70" class="tb">ALBURNO × CERNE</text>
-  <text x="290" y="88" class="t">• alburno (sapwood): externo, CLARO, VIVO em parte,</text>
-  <text x="290" y="104" class="t">  conduz água — xilema funcional</text>
-  <text x="290" y="120" class="t">• cerne (heartwood): interno, ESCURO, MORTO;</text>
-  <text x="290" y="136" class="t">  impregnado de taninos, resinas, fenóis (extrativos)</text>
-  <text x="290" y="152" class="t">  → mais resistente a fungos/insetos; não conduz</text>
-  <text x="290" y="168" class="t">• TILOSES: expansões do parênquima para dentro dos</text>
-  <text x="290" y="184" class="t">  vasos → bloqueiam vasos velhos/embolizados (e o vinho</text>
-  <text x="290" y="198" class="t">  no carvalho, e a resistência do cerne)</text>
+  <text x="264" y="70" class="tb">ALBURNO × CERNE</text>
+  <text x="264" y="88" class="t">• alburno (sapwood): externo, CLARO, VIVO em parte,</text>
+  <text x="264" y="104" class="t">  conduz água — xilema funcional</text>
+  <text x="264" y="120" class="t">• cerne (heartwood): interno, ESCURO, MORTO;</text>
+  <text x="264" y="136" class="t">  impregnado de taninos, resinas, fenóis (extrativos)</text>
+  <text x="264" y="152" class="t">  → mais resistente a fungos/insetos; não conduz</text>
+  <text x="264" y="168" class="t">• TILOSES: expansões do parênquima para dentro dos</text>
+  <text x="264" y="184" class="t">  vasos → bloqueiam vasos velhos/embolizados (e o vinho</text>
+  <text x="264" y="198" class="t">  no carvalho, e a resistência do cerne)</text>
 
-  <rect x="30" y="215" width="330" height="150" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="195" y="235" text-anchor="middle" class="tb">Lenho duro × lenho mole (termo botânico!)</text>
-  <text x="45" y="255" class="t">• "SOFTWOOD" = gimnospermas (pínus, araucária):</text>
-  <text x="45" y="269" class="t">  só TRAQUEÍDES + raios; homogêneo; resina</text>
-  <text x="45" y="285" class="t">• "HARDWOOD" = angiospermas (eucalipto, carvalho):</text>
-  <text x="45" y="299" class="t">  VASOS + fibras + traqueídes + parênquima; heterogêneo</text>
-  <text x="45" y="317" class="t">• os nomes NÃO batem com a dureza real (balsa é</text>
-  <text x="45" y="331" class="t">  "hardwood" e é levíssima; teixo é "softwood" e é duro)</text>
-  <text x="45" y="351" class="t">densidade da madeira = espessura de parede × % fibra</text>
+  <rect x="30" y="250" width="342" height="150" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="201" y="270" text-anchor="middle" class="tb">Lenho duro × lenho mole (termo botânico!)</text>
+  <text x="45" y="290" class="t">• "SOFTWOOD" = gimnospermas (pínus, araucária):</text>
+  <text x="45" y="304" class="t">  só TRAQUEÍDES + raios; homogêneo; resina</text>
+  <text x="45" y="320" class="t">• "HARDWOOD" = angiospermas (eucalipto, carvalho):</text>
+  <text x="45" y="334" class="t">  VASOS + fibras + traqueídes + parênquima; heterogêneo</text>
+  <text x="45" y="352" class="t">• os nomes NÃO batem com a dureza real (balsa é</text>
+  <text x="45" y="366" class="t">  "hardwood" e é levíssima; teixo é "softwood" e é duro)</text>
+  <text x="45" y="386" class="t">densidade da madeira = espessura de parede × % fibra</text>
 
-  <rect x="380" y="215" width="310" height="150" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="535" y="235" text-anchor="middle" class="tb">Lenho de reação (endireita o tronco inclinado)</text>
-  <text x="393" y="255" class="t">• gimnospermas: lenho de COMPRESSÃO no lado de BAIXO</text>
-  <text x="393" y="269" class="t">  do ramo/tronco inclinado (empurra) — rico em lignina</text>
-  <text x="393" y="285" class="t">• angiospermas: lenho de TENSÃO no lado de CIMA</text>
-  <text x="393" y="299" class="t">  (puxa) — fibras gelatinosas ricas em celulose</text>
-  <text x="393" y="317" class="t">• formação guiada por auxina + gravitropismo do caule</text>
-  <text x="393" y="335" class="t">Girdling/anelamento: matar; ENXERTIA: unir câmbios de</text>
-  <text x="393" y="351" class="t">cavaleiro + porta-enxerto (mesma família) → 1 planta</text>
+  <rect x="388" y="250" width="332" height="150" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="554" y="270" text-anchor="middle" class="tb" style="font-size: 12.07px;">Lenho de reação (endireita o tronco inclinado)</text>
+  <text x="401" y="290" class="t" style="font-size: 10.62px;">• gimnospermas: lenho de COMPRESSÃO no lado de BAIXO</text>
+  <text x="401" y="304" class="t" style="font-size: 10.62px;">  do ramo/tronco inclinado (empurra) — rico em lignina</text>
+  <text x="401" y="320" class="t" style="font-size: 10.62px;">• angiospermas: lenho de TENSÃO no lado de CIMA</text>
+  <text x="401" y="334" class="t" style="font-size: 10.62px;">  (puxa) — fibras gelatinosas ricas em celulose</text>
+  <text x="401" y="352" class="t" style="font-size: 10.62px;">• formação guiada por auxina + gravitropismo do caule</text>
+  <text x="401" y="370" class="t" style="font-size: 10.62px;">Girdling/anelamento: matar; ENXERTIA: unir câmbios de</text>
+  <text x="401" y="386" class="t" style="font-size: 10.62px;">cavaleiro + porta-enxerto (mesma família) → 1 planta</text>
 </svg>

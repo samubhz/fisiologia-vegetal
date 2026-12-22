@@ -1,52 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">Sinalização da citocinina: relé de fosfato (dois componentes)</text>
+  <text x="380" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Sinalização da citocinina: relé de fosfato (dois componentes)</text>
 
   <!-- membrane -->
-  <rect x="40" y="70" width="640" height="20" fill="#e7edf2" stroke="#5b6470"/>
-  <text x="360" y="60" text-anchor="middle" class="t">membrana do retículo endoplasmático / plasmática</text>
+  <rect x="40" y="70" width="680" height="20" fill="#e7edf2" stroke="#5b6470"/>
+  <text x="490" y="60" text-anchor="middle" class="t">membrana do retículo endoplasmático / plasmática</text>
 
   <g text-anchor="middle">
-    <rect x="120" y="55" width="130" height="50" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-    <text x="185" y="76" class="tb">AHK2/3/4</text>
-    <text x="185" y="94" class="t">histidina-quinase (receptor)</text>
+    <rect x="110" y="55" width="150" height="50" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="185" y="76" class="tb" style="font-size: 12px;">AHK2/3/4</text>
+    <text x="185" y="94" class="t" style="font-size: 10.5px;">histidina-quinase (receptor)</text>
 
-    <rect x="300" y="130" width="130" height="46" rx="6" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
-    <text x="365" y="150" class="tb">AHP</text>
-    <text x="365" y="167" class="t">fosfotransferase → vai ao núcleo</text>
+    <rect x="280" y="130" width="200" height="46" rx="6" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="380" y="150" class="tb" style="font-size: 12px;">AHP</text>
+    <text x="380" y="167" class="t" style="font-size: 10.5px;">fosfotransferase → vai ao núcleo</text>
 
-    <rect x="230" y="220" width="150" height="50" rx="6" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
-    <text x="305" y="241" class="tb">ARR tipo B</text>
-    <text x="305" y="259" class="t">ATIVADOR transcricional</text>
+    <rect x="180" y="220" width="160" height="50" rx="6" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+    <text x="260" y="241" class="tb">ARR tipo B</text>
+    <text x="260" y="259" class="t">ATIVADOR transcricional</text>
 
-    <rect x="420" y="220" width="160" height="50" rx="6" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
-    <text x="500" y="241" class="tb">ARR tipo A</text>
-    <text x="500" y="259" class="t">retroalimentação NEGATIVA</text>
+    <rect x="440" y="220" width="180" height="50" rx="6" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+    <text x="530" y="241" class="tb">ARR tipo A</text>
+    <text x="530" y="259" class="t">retroalimentação NEGATIVA</text>
   </g>
 
   <g stroke="#5b6470" stroke-width="2" marker-end="url(#a)">
-    <line x1="200" y1="105" x2="330" y2="128"/>
-    <line x1="360" y1="176" x2="315" y2="218"/>
-    <line x1="360" y1="176" x2="470" y2="218"/>
-    <line x1="380" y1="245" x2="418" y2="245"/>
+    <line x1="225" y1="105" x2="330" y2="128"/>
+    <line x1="350" y1="176" x2="285" y2="218"/>
+    <line x1="410" y1="176" x2="500" y2="218"/>
+    <line x1="340" y1="245" x2="438" y2="245"/>
   </g>
-  <line x1="500" y1="220" x2="420" y2="150" stroke="#c0392b" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#b)"/>
+  <line x1="590" y1="220" x2="485" y2="160" stroke="#c0392b" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#b)"/>
 
-  <text x="90" y="130" class="t" fill="#2f7d3b">citocinina liga o domínio</text>
-  <text x="90" y="146" class="t" fill="#2f7d3b">CHASE do receptor →</text>
-  <text x="90" y="162" class="t" fill="#2f7d3b">His~P → Asp (relé)</text>
+  <text x="60" y="130" class="t" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">citocinina liga o domínio</text>
+  <text x="60" y="146" class="t" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">CHASE do receptor →</text>
+  <text x="60" y="162" class="t" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">His~P → Asp (relé)</text>
 
-  <text x="305" y="300" text-anchor="middle" class="t">liga genes de divisão celular, verdejamento,</text>
-  <text x="305" y="316" text-anchor="middle" class="t">anti-senescência, ramificação</text>
-  <text x="500" y="300" text-anchor="middle" class="t">os ARR-A "amortecem" o sinal</text>
-  <text x="500" y="316" text-anchor="middle" class="t">(feedback) → resposta transitória</text>
+  <text x="260" y="300" text-anchor="middle" class="t">liga genes de divisão celular, verdejamento,</text>
+  <text x="260" y="316" text-anchor="middle" class="t">anti-senescência, ramificação</text>
+  <text x="530" y="300" text-anchor="middle" class="t">os ARR-A "amortecem" o sinal</text>
+  <text x="530" y="316" text-anchor="middle" class="t">(feedback) → resposta transitória</text>
 
   <defs>
     <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker>
     <marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#c0392b"/></marker>
   </defs>
 
-  <rect x="40" y="340" width="640" height="52" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="360" y="362" text-anchor="middle" class="tb">Herança bacteriana</text>
-  <text x="360" y="380" text-anchor="middle" class="t">É o mesmo esquema His→Asp dos sistemas de dois componentes de bactérias (e do etileno). AHK4 = CRE1/WOL.</text>
+  <rect x="40" y="340" width="680" height="52" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="380" y="362" text-anchor="middle" class="tb">Herança bacteriana</text>
+  <text x="380" y="380" text-anchor="middle" class="t">É o mesmo esquema His→Asp dos sistemas de dois componentes de bactérias (e do etileno). AHK4 = CRE1/WOL.</text>
 </svg>

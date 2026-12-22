@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 370" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="390" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Embriogênese em eudicotiledônea (Arabidopsis como modelo)</text>
+
+  <!-- zygote -->
+  <ellipse cx="55" cy="120" rx="18" ry="30" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="55" y="170" text-anchor="middle" class="t">zigoto</text>
+  <text x="55" y="184" text-anchor="middle" class="t">(polarizado)</text>
+
+  <!-- 2-cell asymmetric -->
+  <circle cx="150" cy="105" r="12" fill="#bfe3c9" stroke="#2f7d3b"/>
+  <circle cx="150" cy="135" r="16" fill="#dfe7e0" stroke="#2f7d3b"/>
+  <text x="150" y="175" text-anchor="middle" class="t">divisão</text>
+  <text x="150" y="189" text-anchor="middle" class="t">ASSIMÉTRICA</text>
+  <text x="150" y="80" text-anchor="middle" class="t">célula apical (pequena)</text>
+  <text x="150" y="210" text-anchor="middle" class="t">célula basal</text>
+  <text x="150" y="224" text-anchor="middle" class="t">→ SUSPENSOR</text>
+
+  <!-- globular -->
+  <circle cx="265" cy="120" r="26" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
+  <rect x="259" y="146" width="12" height="34" fill="#dfe7e0" stroke="#2f7d3b"/>
+  <text x="265" y="200" text-anchor="middle" class="t">GLOBULAR</text>
+  <text x="265" y="214" text-anchor="middle" class="t">(protoderme já visível)</text>
+
+  <!-- heart -->
+  <path d="M375 130 q-25 -35 -10 -55 q15 -12 20 8 q5 -20 20 -8 q15 20 -10 55 z" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="385" y="152" text-anchor="middle" class="t">CORAÇÃO</text>
+  <text x="385" y="166" text-anchor="middle" class="t">(2 cotilédones surgem;</text>
+  <text x="385" y="180" text-anchor="middle" class="t">simetria bilateral)</text>
+
+  <!-- torpedo -->
+  <path d="M500 80 q-14 40 -2 90 q12 -50 -2 -90 M500 80 q14 40 2 90" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
+  <line x1="500" y1="170" x2="500" y2="200" stroke="#dfe7e0" stroke-width="8"/>
+  <text x="500" y="220" text-anchor="middle" class="t">TORPEDO</text>
+  <text x="500" y="234" text-anchor="middle" class="t">(cotilédones e</text>
+  <text x="500" y="248" text-anchor="middle" class="t">eixo alongam)</text>
+
+  <!-- mature -->
+  <g transform="translate(620,60)">
+    <path d="M0 20 q-22 30 -8 70 q10 -30 8 -70 M0 20 q22 30 8 70" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
+    <circle cx="0" cy="18" r="6" fill="#e08a2e"/>
+    <line x1="0" y1="90" x2="0" y2="135" stroke="#2f7d3b" stroke-width="7"/>
+    <circle cx="0" cy="140" r="6" fill="#e08a2e"/>
+    <text x="0" y="165" text-anchor="middle" class="t">EMBRIÃO MADURO</text>
+    <text x="48" y="22" class="t">SAM (gema)</text>
+    <text x="48" y="60" class="t">cotilédones</text>
+    <text x="48" y="110" class="t">hipocótilo</text>
+    <text x="48" y="145" class="t">RAM (radícula)</text>
+  </g>
+
+  <g stroke="#5b6470" stroke-width="1.5" marker-end="url(#a)">
+    <line x1="82" y1="120" x2="124" y2="120"/><line x1="176" y1="120" x2="230" y2="120"/>
+    <line x1="301" y1="120" x2="350" y2="120"/><line x1="420" y1="120" x2="478" y2="120"/>
+    <line x1="522" y1="120" x2="590" y2="120"/>
+  </g>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+
+  <rect x="30" y="262" width="720" height="100" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="390" y="284" text-anchor="middle" class="tb" style="font-size: 11.11px;">O que se estabelece na embriogênese</text>
+  <text x="45" y="305" class="t" style="font-size: 9.78px;">• EIXO APICAL–BASAL: gradiente de AUXINA (transportada pelas PIN via GNOM) define ápice (SAM) × base (RAM).</text>
+  <text x="45" y="322" class="t" style="font-size: 9.78px;">  A hipófise (topo do suspensor) recebe auxina e vira o centro quiescente + coifa da raiz.</text>
+  <text x="45" y="339" class="t" style="font-size: 9.78px;">• EIXO RADIAL: de fora p/ dentro — protoderme (→ epiderme), meristema fundamental (→ córtex/medula), procâmbio (→ vascular).</text>
+  <text x="45" y="355" class="t" style="font-size: 9.78px;">• Genes: WUS/CLV (nicho do SAM), STM (mantém meristema indiviso), WOX5 (centro quiescente da raiz), MONOPTEROS/ARF5 (resposta à auxina).</text>
+</svg>

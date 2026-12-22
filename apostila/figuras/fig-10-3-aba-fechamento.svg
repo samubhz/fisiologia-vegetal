@@ -1,48 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">Via de sinalização do ABA que FECHA o estômato</text>
+  <text x="300" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Via de sinalização do ABA que FECHA o estômato</text>
 
   <!-- steps as vertical flow -->
   <g text-anchor="middle">
-    <rect x="250" y="45" width="220" height="40" rx="6" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
-    <text x="360" y="63" class="tb">Seca → raiz e folha produzem ABA</text>
-    <text x="360" y="78" class="t">ABA chega à célula-guarda</text>
+    <rect x="240" y="45" width="340" height="40" rx="6" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+    <text x="410" y="63" class="tb">Seca → raiz e folha produzem ABA</text>
+    <text x="410" y="78" class="t">ABA chega à célula-guarda</text>
 
-    <rect x="250" y="110" width="220" height="46" rx="6" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
-    <text x="360" y="129" class="tb">ABA liga-se ao receptor PYR/PYL/RCAR</text>
-    <text x="360" y="146" class="t">o complexo ABA–PYR inibe as fosfatases PP2C</text>
+    <rect x="240" y="110" width="340" height="46" rx="6" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+    <text x="410" y="129" class="tb">ABA liga-se ao receptor PYR/PYL/RCAR</text>
+    <text x="410" y="146" class="t">o complexo ABA–PYR inibe as fosfatases PP2C</text>
 
-    <rect x="250" y="180" width="220" height="46" rx="6" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
-    <text x="360" y="199" class="tb">PP2C inibida → SnRK2 (OST1) fica ATIVA</text>
-    <text x="360" y="216" class="t">a quinase SnRK2 fosforila os alvos abaixo</text>
+    <rect x="240" y="180" width="340" height="46" rx="6" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="410" y="199" class="tb">PP2C inibida → SnRK2 (OST1) fica ATIVA</text>
+    <text x="410" y="216" class="t">a quinase SnRK2 fosforila os alvos abaixo</text>
 
-    <rect x="250" y="250" width="220" height="60" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-    <text x="360" y="269" class="tb">Abre canais de ânion (SLAC1, QUAC1)</text>
-    <text x="360" y="285" class="t">Cl⁻ e malato²⁻ SAEM → membrana DESPOLARIZA</text>
-    <text x="360" y="301" class="t">(+ NADPH oxidase → ROS → ↑ Ca²⁺ citosólico reforça)</text>
+    <rect x="240" y="250" width="340" height="60" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="410" y="269" class="tb">Abre canais de ânion (SLAC1, QUAC1)</text>
+    <text x="410" y="285" class="t">Cl⁻ e malato²⁻ SAEM → membrana DESPOLARIZA</text>
+    <text x="410" y="301" class="t">(+ NADPH oxidase → ROS → ↑ Ca²⁺ citosólico reforça)</text>
 
-    <rect x="250" y="335" width="220" height="60" rx="6" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
-    <text x="360" y="354" class="tb">Despolarização abre canais de K⁺ de SAÍDA</text>
-    <text x="360" y="370" class="t">K⁺ SAI · aquaporinas fecham parcialmente</text>
-    <text x="360" y="386" class="t">Ψs sobe → água SAI → turgor ↓ → PORO FECHA</text>
+    <rect x="240" y="335" width="340" height="60" rx="6" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+    <text x="410" y="354" class="tb">Despolarização abre canais de K⁺ de SAÍDA</text>
+    <text x="410" y="370" class="t">K⁺ SAI · aquaporinas fecham parcialmente</text>
+    <text x="410" y="386" class="t">Ψs sobe → água SAI → turgor ↓ → PORO FECHA</text>
   </g>
   <g stroke="#5b6470" stroke-width="2" marker-end="url(#a)">
-    <line x1="360" y1="85" x2="360" y2="108"/>
-    <line x1="360" y1="156" x2="360" y2="178"/>
-    <line x1="360" y1="226" x2="360" y2="248"/>
-    <line x1="360" y1="310" x2="360" y2="333"/>
+    <line x1="410" y1="85" x2="410" y2="108"/>
+    <line x1="410" y1="156" x2="410" y2="178"/>
+    <line x1="410" y1="226" x2="410" y2="248"/>
+    <line x1="410" y1="310" x2="410" y2="333"/>
   </g>
   <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
 
   <!-- side note -->
-  <rect x="30" y="120" width="190" height="180" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="125" y="142" text-anchor="middle" class="tb">Sem ABA (bem hidratada)</text>
-  <text x="42" y="164" class="t">PP2C ativa → desfosforila</text>
-  <text x="42" y="180" class="t">e DESLIGA a SnRK2</text>
-  <text x="42" y="200" class="t">→ canais de ânion fechados</text>
-  <text x="42" y="216" class="t">→ H⁺-ATPase domina</text>
-  <text x="42" y="232" class="t">→ entra K⁺ → turgor alto</text>
-  <text x="42" y="252" class="t">→ estômato ABERTO</text>
-  <text x="42" y="280" class="t">Mutantes sem SnRK2/SLAC1:</text>
-  <text x="42" y="296" class="t">murcham fácil (não fecham)</text>
+  <rect x="20" y="120" width="195" height="190" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="117" y="142" text-anchor="middle" class="tb">Sem ABA (bem hidratada)</text>
+  <text x="33" y="164" class="t">PP2C ativa → desfosforila</text>
+  <text x="33" y="180" class="t">e DESLIGA a SnRK2</text>
+  <text x="33" y="200" class="t">→ canais de ânion fechados</text>
+  <text x="33" y="216" class="t">→ H⁺-ATPase domina</text>
+  <text x="33" y="232" class="t">→ entra K⁺ → turgor alto</text>
+  <text x="33" y="252" class="t">→ estômato ABERTO</text>
+  <text x="33" y="280" class="t">Mutantes sem SnRK2/SLAC1:</text>
+  <text x="33" y="296" class="t">murcham fácil (não fecham)</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">Balanço ABA : GA no ciclo de vida da semente</text>
+  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Balanço ABA : GA no ciclo de vida da semente</text>
 
   <!-- timeline -->
   <line x1="60" y1="120" x2="660" y2="120" stroke="#5b6470" stroke-width="2"/>
@@ -12,14 +12,14 @@
 
   <!-- ABA curve high early -->
   <path d="M60 90 C120 55, 180 55, 230 70 C300 92, 360 100, 440 96 C520 92, 600 105, 660 108" fill="none" stroke="#c0392b" stroke-width="2.5"/>
-  <text x="120" y="60" class="t" fill="#c0392b">ABA (alto na maturação)</text>
+  <text x="82" y="47" class="t" fill="#c0392b" style="fill: rgb(192, 57, 43);">ABA (alto na maturação)</text>
 
   <!-- GA curve rises at germination -->
   <path d="M60 112 C160 112, 300 112, 440 108 C500 100, 540 70, 600 58 C620 54, 640 52, 660 52" fill="none" stroke="#2f7d3b" stroke-width="2.5"/>
-  <text x="560" y="48" class="t" fill="#2f7d3b">GA (sobe na germinação)</text>
+  <text x="560" y="41" class="t" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">GA (sobe na germinação)</text>
 
   <rect x="40" y="170" width="320" height="200" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
-  <text x="200" y="192" text-anchor="middle" class="tb" fill="#c0392b">ABA na maturação da semente</text>
+  <text x="200" y="192" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">ABA na maturação da semente</text>
   <text x="55" y="214" class="t">• acúmulo de reservas (proteína, óleo, amido)</text>
   <text x="55" y="232" class="t">• síntese de proteínas <tspan font-weight="bold">LEA</tspan> e açúcares</text>
   <text x="55" y="248" class="t">  (rafinose) → tolerância à DESSECAÇÃO</text>
@@ -30,7 +30,7 @@
   <text x="55" y="344" class="t">mutantes aba/abi germinam sem dormência</text>
 
   <rect x="380" y="170" width="320" height="200" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-  <text x="540" y="192" text-anchor="middle" class="tb" fill="#2f7d3b">GA na germinação</text>
+  <text x="540" y="192" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">GA na germinação</text>
   <text x="395" y="214" class="t">• frio/luz/embebição → ↓ ABA (CYP707A) + ↑ GA</text>
   <text x="395" y="232" class="t">• GA degrada DELLA → mobiliza reservas</text>
   <text x="395" y="248" class="t">  (α-amilase na aleurona — Mód. 18)</text>

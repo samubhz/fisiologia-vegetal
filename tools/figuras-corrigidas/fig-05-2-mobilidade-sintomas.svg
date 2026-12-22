@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="440" y="24" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Onde aparece o sintoma de deficiência? Depende da mobilidade no floema</text>
+
+  <g transform="translate(80,0)">
+  <!-- plant -->
+  <line x1="360" y1="380" x2="360" y2="90" stroke="#2f7d3b" stroke-width="7"/>
+  <!-- old leaves (bottom) -->
+  <ellipse cx="300" cy="330" rx="55" ry="22" fill="#e6d18a" stroke="#e08a2e" stroke-width="2"/>
+  <ellipse cx="420" cy="330" rx="55" ry="22" fill="#e6d18a" stroke="#e08a2e" stroke-width="2"/>
+  <text x="372" y="374" class="t">folhas VELHAS (base)</text>
+  <!-- mid leaves -->
+  <ellipse cx="305" cy="250" rx="52" ry="20" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
+  <ellipse cx="415" cy="250" rx="52" ry="20" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
+  <!-- young leaves (top) -->
+  <ellipse cx="315" cy="150" rx="45" ry="18" fill="#d8b8b0" stroke="#c0392b" stroke-width="2"/>
+  <ellipse cx="405" cy="150" rx="45" ry="18" fill="#d8b8b0" stroke="#c0392b" stroke-width="2"/>
+  <circle cx="360" cy="95" r="8" fill="#c0392b"/>
+  <text x="376" y="99" class="t">folhas NOVAS (ápice) + gema</text>
+
+  </g>
+
+  <!-- left box: mobile -->
+  <rect x="20" y="200" width="230" height="150" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="135" y="222" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">Nutrientes MÓVEIS no floema</text>
+  <text x="135" y="244" text-anchor="middle" class="t">N, P, K, Mg, Cl, (Mo), Zn parcial</text>
+  <text x="135" y="266" text-anchor="middle" class="t">a planta os remobiliza das folhas</text>
+  <text x="135" y="282" text-anchor="middle" class="t">velhas para as novas</text>
+  <text x="135" y="308" text-anchor="middle" class="tb">→ sintoma nas folhas VELHAS</text>
+  <text x="135" y="330" text-anchor="middle" class="t">ex.: N → clorose uniforme das velhas</text>
+
+  <g transform="translate(130,0)">
+  <!-- right box: immobile -->
+  <rect x="470" y="150" width="260" height="150" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+  <text x="600" y="172" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">Nutrientes IMÓVEIS no floema</text>
+  <text x="600" y="194" text-anchor="middle" class="t">Ca, B, Fe, Mn, Cu, S (pouco móvel)</text>
+  <text x="600" y="216" text-anchor="middle" class="t">não são remobilizados; a folha nova</text>
+  <text x="600" y="232" text-anchor="middle" class="t">depende do fluxo contínuo no xilema</text>
+  <text x="600" y="258" text-anchor="middle" class="tb">→ sintoma nas folhas NOVAS / gema</text>
+  <text x="600" y="280" text-anchor="middle" class="t">ex.: Ca → morte da gema apical; Fe →</text>
+  <text x="600" y="296" text-anchor="middle" class="t">clorose internerval das novas</text>
+
+  </g>
+
+  <text x="440" y="415" text-anchor="middle" class="t">Regra de bolso: sintoma <tspan font-weight="bold">embaixo</tspan> = elemento móvel · sintoma <tspan font-weight="bold">em cima</tspan> = elemento imóvel</text>
+</svg>

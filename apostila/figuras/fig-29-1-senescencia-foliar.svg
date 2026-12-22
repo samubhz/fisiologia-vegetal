@@ -1,46 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
-  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Senescência foliar = desmontagem ORDENADA e reciclagem</text>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Senescência foliar = desmontagem ORDENADA e reciclagem</text>
 
-  <rect x="20" y="34" width="340" height="170" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-  <text x="190" y="52" text-anchor="middle" class="tb" fill="#2f7d3b">O que acontece na célula</text>
+  <rect x="20" y="34" width="340" height="202" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="190" y="52" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">O que acontece na célula</text>
   <text x="33" y="72" class="t">• cloroplasto → GERONTOPLASTO (perde tilacoides, ganha</text>
   <text x="33" y="88" class="t">  plastoglóbulos); é a PRIMEIRA organela a se desmontar</text>
-  <text x="33" y="104" class="t">• clorofila degradada (some o verde) → aparecem carotenoides</text>
-  <text x="33" y="120" class="t">  (amarelo/laranja) e antocianinas novas (vermelho) = OUTONO</text>
-  <text x="33" y="136" class="t">• Rubisco e proteínas → aminoácidos; RNA → nucleotídeos;</text>
-  <text x="33" y="152" class="t">  lipídios de membrana → açúcar (β-oxidação)</text>
-  <text x="33" y="168" class="t">• núcleo e mitocôndria funcionam até o FIM (é um processo ATIVO)</text>
-  <text x="33" y="188" class="t">• autofagia empacota material para reciclagem/exportação</text>
+  <text x="33" y="104" class="t">• clorofila degradada (some o verde) → aparecem</text>
+  <text x="33" y="120" class="t">  carotenoides (amarelo/laranja) e antocianinas novas</text>
+  <text x="33" y="136" class="t">(vermelho) = OUTONO</text>
+  <text x="33" y="152" class="t">• Rubisco e proteínas → aminoácidos; RNA → nucleotídeos;</text>
+  <text x="33" y="168" class="t">  lipídios de membrana → açúcar (β-oxidação)</text>
+  <text x="33" y="184" class="t">• núcleo e mitocôndria funcionam até o FIM (é um</text>
+  <text x="33" y="200" class="t">processo ATIVO)</text>
+  <text x="33" y="220" class="t">• autofagia empacota material para reciclagem/exportação</text>
 
-  <rect x="20" y="214" width="340" height="170" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
-  <text x="190" y="232" text-anchor="middle" class="tb" fill="#e08a2e">Para onde vão os nutrientes</text>
-  <text x="33" y="252" class="t">• N, P, S, K, Fe, Zn, Mo → exportados pelo FLOEMA para:</text>
-  <text x="33" y="268" class="t">  sementes/frutos em enchimento, gemas, raízes, órgãos de reserva</text>
-  <text x="33" y="284" class="t">• uma folha pode devolver 50–90% do seu N e P antes de cair</text>
-  <text x="33" y="300" class="t">• Ca fica na folha (imóvel no floema) → cai com ela</text>
-  <text x="33" y="316" class="t">"stay-green": funcional (mantém fotossíntese) × cosmético</text>
-  <text x="33" y="332" class="t">(só não perde clorofila; útil em forragem, gramados, ornamentais)</text>
-  <text x="33" y="352" class="t">senescência monocárpica: planta inteira morre após frutificar</text>
-  <text x="33" y="368" class="t">(soja, trigo, cereais) — os grãos "drenam" a planta</text>
+  <rect x="20" y="246" width="340" height="218" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="190" y="264" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">Para onde vão os nutrientes</text>
+  <text x="33" y="284" class="t">• N, P, S, K, Fe, Zn, Mo → exportados pelo FLOEMA para:</text>
+  <text x="33" y="300" class="t">  sementes/frutos em enchimento, gemas, raízes,</text>
+  <text x="33" y="316" class="t">órgãos de reserva</text>
+  <text x="33" y="332" class="t">• uma folha pode devolver 50–90% do seu N e</text>
+  <text x="33" y="348" class="t">P antes de cair</text>
+  <text x="33" y="364" class="t">• Ca fica na folha (imóvel no floema) → cai com ela</text>
+  <text x="33" y="380" class="t">"stay-green": funcional (mantém fotossíntese) × cosmético</text>
+  <text x="33" y="396" class="t">(só não perde clorofila; útil em forragem,</text>
+  <text x="33" y="412" class="t">gramados, ornamentais)</text>
+  <text x="33" y="432" class="t">senescência monocárpica: planta inteira morre após frutificar</text>
+  <text x="33" y="448" class="t">(soja, trigo, cereais) — os grãos "drenam" a planta</text>
 
-  <rect x="380" y="34" width="320" height="350" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
-  <text x="540" y="52" text-anchor="middle" class="tb" fill="#2f6fb0">Regulação</text>
+  <rect x="380" y="34" width="320" height="430" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="540" y="52" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">Regulação</text>
   <text x="393" y="74" class="tb">Gatilhos / aceleradores:</text>
-  <text x="393" y="92" class="t">• idade (relógio de desenvolvimento; miR164 ↓ → ORE1 ↑)</text>
-  <text x="393" y="108" class="t">• ETILENO, ABA, ácido jasmônico, ácido salicílico</text>
-  <text x="393" y="124" class="t">• escuro/sombra, seca, deficiência de N, frio, patógeno, ferida</text>
-  <text x="393" y="140" class="t">• fatores de transcrição: NAC (ORE1/ANAC092), WRKY53</text>
-  <text x="393" y="156" class="t">• genes SAG (senescence-associated genes): proteases,</text>
-  <text x="393" y="172" class="t">  nucleases, transportadores, clorofilases</text>
-  <text x="393" y="196" class="tb">Retardadores:</text>
-  <text x="393" y="214" class="t">• CITOCININA (P_SAG12::IPT não amarela — Mód. 19)</text>
-  <text x="393" y="230" class="t">• auxina, giberelina (em algumas folhas)</text>
-  <text x="393" y="246" class="t">• luz vermelha / dia longo · boa nutrição nitrogenada</text>
-  <text x="393" y="270" class="tb">Por que a planta "se poda"?</text>
-  <text x="393" y="288" class="t">• folha velha/sombreada tem BALANÇO de carbono negativo</text>
-  <text x="393" y="304" class="t">• recuperar N (caro de assimilar — Mód. 13) vale mais que</text>
-  <text x="393" y="320" class="t">  manter a folha</text>
-  <text x="393" y="336" class="t">• remover tecido velho reduz alvo para patógenos</text>
-  <text x="393" y="356" class="t">• redirecionar recursos para reprodução/estruturas novas</text>
+  <text x="393" y="92" class="t">• idade (relógio de desenvolvimento; miR164</text>
+  <text x="393" y="108" class="t">↓ → ORE1 ↑)</text>
+  <text x="393" y="124" class="t">• ETILENO, ABA, ácido jasmônico, ácido salicílico</text>
+  <text x="393" y="140" class="t">• escuro/sombra, seca, deficiência de N, frio,</text>
+  <text x="393" y="156" class="t">patógeno, ferida</text>
+  <text x="393" y="172" class="t">• fatores de transcrição: NAC</text>
+  <text x="393" y="188" class="t">(ORE1/ANAC092), WRKY53</text>
+  <text x="393" y="204" class="t">• genes SAG (senescence-associated genes): proteases,</text>
+  <text x="393" y="220" class="t">  nucleases, transportadores, clorofilases</text>
+  <text x="393" y="244" class="tb">Retardadores:</text>
+  <text x="393" y="262" class="t">• CITOCININA (P_SAG12::IPT não amarela — Mód. 19)</text>
+  <text x="393" y="278" class="t">• auxina, giberelina (em algumas folhas)</text>
+  <text x="393" y="294" class="t">• luz vermelha / dia longo · boa nutrição nitrogenada</text>
+  <text x="393" y="318" class="tb">Por que a planta "se poda"?</text>
+  <text x="393" y="336" class="t">• folha velha/sombreada tem BALANÇO de</text>
+  <text x="393" y="352" class="t">carbono negativo</text>
+  <text x="393" y="368" class="t">• recuperar N (caro de assimilar — Mód. 13) vale mais</text>
+  <text x="393" y="384" class="t">  que manter a folha</text>
+  <text x="393" y="400" class="t">• remover tecido velho reduz alvo para patógenos</text>
+  <text x="393" y="420" class="t">• redirecionar recursos para reprodução/estruturas novas</text>
 </svg>

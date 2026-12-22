@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="380" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Os fotorreceptores da planta e o que cada um "enxerga"</text>
+
+  <!-- spectrum bar -->
+  <defs><linearGradient id="sp" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6a3d9a"/><stop offset="0.15" stop-color="#2f6fb0"/>
+    <stop offset="0.4" stop-color="#2f7d3b"/><stop offset="0.7" stop-color="#e0c020"/>
+    <stop offset="0.85" stop-color="#c0392b"/><stop offset="1" stop-color="#7a1f16"/></linearGradient></defs>
+  <rect x="20" y="45" width="720" height="22" fill="url(#sp)" stroke="#5b6470"/>
+  <text x="30" y="83" class="t">UV-B 280</text>
+  <text x="130" y="83" class="t">UV-A 360</text>
+  <text x="245" y="83" class="t">azul 450</text>
+  <text x="415" y="83" class="t">verde 550</text>
+  <text x="540" y="83" class="t">vermelho (R) 660</text>
+  <text x="738" y="83" text-anchor="end" class="t">V-distante (FR) 730</text>
+
+  <!-- receptor cards -->
+  <g>
+    <rect x="20" y="100" width="165" height="180" rx="8" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+    <text x="102.5" y="122" text-anchor="middle" class="tb" fill="#7b4ea3" style="fill: rgb(123, 78, 163);">UVR8</text>
+    <text x="102.5" y="142" text-anchor="middle" class="t">luz UV-B</text>
+    <text x="102.5" y="164" text-anchor="middle" class="t">monômero ativo →</text>
+    <text x="102.5" y="180" text-anchor="middle" class="t">estabiliza HY5</text>
+    <text x="102.5" y="202" text-anchor="middle" class="t">respostas:</text>
+    <text x="102.5" y="218" text-anchor="middle" class="t">aclimatação a UV,</text>
+    <text x="102.5" y="234" text-anchor="middle" class="t">flavonoides protetores,</text>
+    <text x="102.5" y="250" text-anchor="middle" class="t">reparo de DNA,</text>
+    <text x="102.5" y="266" text-anchor="middle" class="t">caule mais curto</text>
+  </g>
+  <g>
+    <rect x="197" y="100" width="165" height="180" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="279.5" y="122" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">Criptocromos (CRY1/2)</text>
+    <text x="279.5" y="142" text-anchor="middle" class="t">luz azul / UV-A · FAD</text>
+    <text x="279.5" y="164" text-anchor="middle" class="t">respostas:</text>
+    <text x="279.5" y="180" text-anchor="middle" class="t">desestiolamento (inibe</text>
+    <text x="279.5" y="196" text-anchor="middle" class="t">alongamento do hipocótilo)</text>
+    <text x="279.5" y="212" text-anchor="middle" class="t">expansão foliar,</text>
+    <text x="279.5" y="228" text-anchor="middle" class="t">antocianinas, relógio</text>
+    <text x="279.5" y="244" text-anchor="middle" class="t">circadiano, floração (CO)</text>
+  </g>
+  <g>
+    <rect x="374" y="100" width="170" height="180" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="459" y="122" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">Fototropinas (phot1/2)</text>
+    <text x="459" y="142" text-anchor="middle" class="t">luz azul · FMN (domínio LOV)</text>
+    <text x="459" y="164" text-anchor="middle" class="t">respostas:</text>
+    <text x="459" y="180" text-anchor="middle" class="t">FOTOTROPISMO (curvar-se</text>
+    <text x="459" y="196" text-anchor="middle" class="t">para a luz)</text>
+    <text x="459" y="212" text-anchor="middle" class="t">abertura estomática</text>
+    <text x="459" y="228" text-anchor="middle" class="t">movimento de cloroplastos</text>
+    <text x="459" y="244" text-anchor="middle" class="t">posicionamento da folha</text>
+  </g>
+  <g>
+    <rect x="555" y="100" width="185" height="180" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+    <text x="647.5" y="122" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43); font-size: 11.97px;">Fitocromos (phyA–E)</text>
+    <text x="647.5" y="142" text-anchor="middle" class="t" style="font-size: 10.53px;">vermelho (R) ⇄ V-distante (FR)</text>
+    <text x="647.5" y="158" text-anchor="middle" class="t" style="font-size: 10.53px;">cromóforo: fitocromobilina</text>
+    <text x="647.5" y="178" text-anchor="middle" class="t" style="font-size: 10.53px;">respostas:</text>
+    <text x="647.5" y="194" text-anchor="middle" class="t" style="font-size: 10.53px;">germinação, desestiolamento,</text>
+    <text x="647.5" y="210" text-anchor="middle" class="t" style="font-size: 10.53px;">fotoperiodismo/floração,</text>
+    <text x="647.5" y="226" text-anchor="middle" class="t" style="font-size: 10.53px;">FUGA DA SOMBRA (razão R:FR),</text>
+    <text x="647.5" y="242" text-anchor="middle" class="t" style="font-size: 10.53px;">ritmos, expansão foliar</text>
+    <text x="647.5" y="262" text-anchor="middle" class="t" style="font-size: 10.53px;">(ver fig. 16.2)</text>
+  </g>
+
+  <rect x="20" y="300" width="720" height="90" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="380" y="322" text-anchor="middle" class="tb">Ideias-chave</text>
+  <text x="38" y="343" class="t">• "Fotomorfogênese" = desenvolvimento MODELADO pela luz (planta na luz: baixa, verde, folhas abertas).</text>
+  <text x="38" y="361" class="t">• "Estiolamento / escotomorfogênese" = desenvolvimento no ESCURO (hipocótilo longo, gancho fechado, amarela, sem clorofila).</text>
+  <text x="38" y="379" class="t">• A luz é sinal de INFORMAÇÃO (direção, duração, qualidade espectral, quantidade), não só fonte de energia da fotossíntese.</text>
+</svg>

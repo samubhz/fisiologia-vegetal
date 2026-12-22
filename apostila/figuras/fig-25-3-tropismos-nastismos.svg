@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 762 380" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
-  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Movimentos das plantas: tropismos × nastismos</text>
+  <text x="381" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Movimentos das plantas: tropismos × nastismos</text>
 
-  <rect x="20" y="36" width="340" height="180" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-  <text x="190" y="56" text-anchor="middle" class="tb" fill="#2f7d3b">TROPISMOS (direção depende do estímulo)</text>
+  <rect x="20" y="36" width="358" height="180" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="199" y="56" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">TROPISMOS (direção depende do estímulo)</text>
   <text x="33" y="78" class="t">• crescimento DIFERENCIAL e IRREVERSÍVEL, orientado</text>
   <text x="33" y="96" class="t">• fototropismo — luz azul (fototropina) → auxina lateral</text>
   <text x="33" y="112" class="t">• gravitropismo — estatólitos → auxina p/ o lado de baixo</text>
@@ -13,31 +13,31 @@
   <text x="33" y="182" class="t">CIRCUNUTAÇÃO: o ápice descreve círculos ao crescer</text>
   <text x="33" y="198" class="t">(oscilação endógena; ajuda gavinha a "achar" o suporte)</text>
 
-  <rect x="20" y="228" width="340" height="140" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
-  <text x="190" y="248" text-anchor="middle" class="tb" fill="#2f6fb0">NASTISMOS (direção NÃO depende do estímulo)</text>
-  <text x="33" y="270" class="t">• movimento com direção FIXA (dada pela estrutura)</text>
-  <text x="33" y="286" class="t">• nictinastia — "dormir" das folhas à noite (pulvino, K⁺)</text>
-  <text x="33" y="302" class="t">• sismonastia/tigmonastia — Mimosa fecha ao toque (rápido!)</text>
-  <text x="33" y="318" class="t">• termonastia — abrir/fechar de tulipa com a temperatura</text>
-  <text x="33" y="334" class="t">• fotonastia — abertura da flor com a luz</text>
-  <text x="33" y="352" class="t">geralmente REVERSÍVEL: mudança de TURGOR em células motoras</text>
+  <rect x="20" y="228" width="358" height="140" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="199" y="248" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176); font-size: 11.66px;">NASTISMOS (direção NÃO depende do estímulo)</text>
+  <text x="33" y="270" class="t" style="font-size: 10.26px;">• movimento com direção FIXA (dada pela estrutura)</text>
+  <text x="33" y="286" class="t" style="font-size: 10.26px;">• nictinastia — "dormir" das folhas à noite (pulvino, K⁺)</text>
+  <text x="33" y="302" class="t" style="font-size: 10.26px;">• sismonastia/tigmonastia — Mimosa fecha ao toque (rápido!)</text>
+  <text x="33" y="318" class="t" style="font-size: 10.26px;">• termonastia — abrir/fechar de tulipa com a temperatura</text>
+  <text x="33" y="334" class="t" style="font-size: 10.26px;">• fotonastia — abertura da flor com a luz</text>
+  <text x="33" y="352" class="t" style="font-size: 10.26px;">geralmente REVERSÍVEL: mudança de TURGOR em células motoras</text>
 
-  <rect x="380" y="36" width="320" height="332" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="540" y="56" text-anchor="middle" class="tb">Como o crescimento é medido</text>
-  <text x="393" y="78" class="t">• Taxa de crescimento absoluta = Δtamanho / Δtempo</text>
-  <text x="393" y="98" class="t">• Taxa de crescimento RELATIVA (RGR) =</text>
-  <text x="393" y="114" class="t">  (ln W₂ − ln W₁) / (t₂ − t₁)  [g g⁻¹ dia⁻¹]</text>
-  <text x="393" y="132" class="t">  → cresce EXPONENCIALMENTE quando pequena</text>
-  <text x="393" y="150" class="t">• RGR = NAR × LAR</text>
-  <text x="393" y="166" class="t">  (assimilação líquida × razão de área foliar)</text>
-  <text x="393" y="188" class="t">• Curva de crescimento: S (sigmoide) — lag, exponencial,</text>
-  <text x="393" y="204" class="t">  linear, senescência/platô</text>
-  <text x="393" y="226" class="t">• Grande região de alongamento fica logo atrás do ápice;</text>
-  <text x="393" y="242" class="t">  células param de alongar ao maturar a parede (Mód. 14)</text>
-  <text x="393" y="264" class="tb">Ritmos e relógio</text>
-  <text x="393" y="284" class="t">• muitos movimentos e o próprio crescimento têm ritmo</text>
-  <text x="393" y="300" class="t">  CIRCADIANO (~24 h), sincronizado por luz/temperatura</text>
-  <text x="393" y="316" class="t">• o alongamento do hipocótilo, p.ex., é máximo ao amanhecer</text>
-  <text x="393" y="332" class="t">  (coincidência de PIFs altos + baixa luz) — "growth at dawn"</text>
-  <text x="393" y="352" class="t">• movimentos foliares diários = "relógio" visível de Linné</text>
+  <rect x="398" y="36" width="344" height="332" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="570" y="56" text-anchor="middle" class="tb">Como o crescimento é medido</text>
+  <text x="411" y="78" class="t">• Taxa de crescimento absoluta = Δtamanho / Δtempo</text>
+  <text x="411" y="98" class="t">• Taxa de crescimento RELATIVA (RGR) =</text>
+  <text x="411" y="114" class="t">  (ln W₂ − ln W₁) / (t₂ − t₁)  [g g⁻¹ dia⁻¹]</text>
+  <text x="411" y="132" class="t">  → cresce EXPONENCIALMENTE quando pequena</text>
+  <text x="411" y="150" class="t">• RGR = NAR × LAR</text>
+  <text x="411" y="166" class="t">  (assimilação líquida × razão de área foliar)</text>
+  <text x="411" y="188" class="t">• Curva de crescimento: S (sigmoide) — lag, exponencial,</text>
+  <text x="411" y="204" class="t">  linear, senescência/platô</text>
+  <text x="411" y="226" class="t">• Grande região de alongamento fica logo atrás do ápice;</text>
+  <text x="411" y="242" class="t">  células param de alongar ao maturar a parede (Mód. 14)</text>
+  <text x="411" y="264" class="tb">Ritmos e relógio</text>
+  <text x="411" y="284" class="t">• muitos movimentos e o próprio crescimento têm ritmo</text>
+  <text x="411" y="300" class="t">  CIRCADIANO (~24 h), sincronizado por luz/temperatura</text>
+  <text x="411" y="316" class="t">• o alongamento do hipocótilo, p.ex., é máximo ao amanhecer</text>
+  <text x="411" y="332" class="t">  (coincidência de PIFs altos + baixa luz) — "growth at dawn"</text>
+  <text x="411" y="352" class="t">• movimentos foliares diários = "relógio" visível de Linné</text>
 </svg>

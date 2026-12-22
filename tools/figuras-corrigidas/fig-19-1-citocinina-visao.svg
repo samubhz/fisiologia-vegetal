@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 740 412" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Citocininas: natureza, síntese, transporte e degradação</text>
+
+  <rect x="20" y="45" width="340" height="160" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="190" y="66" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">O que são</text>
+  <text x="35" y="88" class="t">• derivados de <tspan font-weight="bold">adenina</tspan> com cadeia lateral no N⁶</text>
+  <text x="35" y="106" class="t">• naturais: <tspan font-weight="bold">zeatina</tspan> (trans-zeatina, a principal),</text>
+  <text x="35" y="122" class="t">  isopenteniladenina (iP), dihidrozeatina</text>
+  <text x="35" y="140" class="t">• sintéticas: <tspan font-weight="bold">cinetina</tspan> (1ª descoberta, do DNA de</text>
+  <text x="35" y="156" class="t">  arenque autoclavado), <tspan font-weight="bold">BAP</tspan> (benziladenina), TDZ</text>
+  <text x="35" y="176" class="t">• descoberta: Skoog, Miller &amp; cols. (1955) — fator</text>
+  <text x="35" y="192" class="t">  que promove CITOCINESE em cultura de tecidos</text>
+
+  <rect x="380" y="45" width="340" height="160" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="550" y="66" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">Síntese, transporte, degradação</text>
+  <text x="395" y="88" class="t">• enzima-chave da síntese: <tspan font-weight="bold">IPT</tspan> (isopentenil-</text>
+  <text x="395" y="104" class="t">  transferase) — usa ATP/ADP + prenil-difosfato</text>
+  <text x="395" y="122" class="t">• síntese principal: <tspan font-weight="bold">ápices de raiz</tspan> (e câmbio,</text>
+  <text x="395" y="138" class="t">  sementes jovens); também na parte aérea</text>
+  <text x="395" y="156" class="t">• transporte: <tspan font-weight="bold">raiz → parte aérea pelo XILEMA</tspan></text>
+  <text x="395" y="172" class="t">  (como zeatina-ribosídeo); iP desce pelo floema</text>
+  <text x="395" y="190" class="t">• degradação: <tspan font-weight="bold">citocinina-oxidase/desidrogenase (CKX)</tspan></text>
+
+  <rect x="40" y="227" width="640" height="175" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="249" text-anchor="middle" class="tb">Papel-síntese: promover DIVISÃO celular e adiar a SENESCÊNCIA</text>
+  <text x="55" y="272" class="t">• Divisão celular (com auxina) — motor da cultura de tecidos e da formação de calo/gemas.</text>
+  <text x="55" y="292" class="t">• Retarda a senescência foliar (mantém clorofila, proteína, atrai nutrientes → "efeito de dreno").</text>
+  <text x="55" y="312" class="t">• Libera gemas laterais da dominância apical (antagoniza a auxina) → mais ramos.</text>
+  <text x="55" y="332" class="t">• Promove expansão de cotilédones e folhas, desestiolamento parcial, montagem do cloroplasto (verdejamento).</text>
+  <text x="55" y="352" class="t">• Atrasa a formação de raízes / favorece parte aérea; regula tamanho do meristema apical (via WUS/CLV).</text>
+  <text x="55" y="372" class="t">• Nodulação: fatores Nod induzem citocinina, que dispara a divisão cortical do primórdio do nódulo.</text>
+  <text x="55" y="392" class="t">• Agrobacterium tumefaciens: o T-DNA carrega genes de IPT e de auxina → tumor ("galha da coroa").</text>
+</svg>

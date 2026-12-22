@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 575" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470}.tb{fill:#5b6470;font-weight:bold}</style>
+  <text x="340" y="26" text-anchor="middle" class="tb" font-size="19" style="font-size: 19px;">Teoria da coesão–tensão: quem "puxa" a água até o topo</text>
+
+  <!-- tree trunk / xylem column -->
+  <rect x="290" y="90" width="70" height="370" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="329" y="352" text-anchor="middle" fill="#2f6fb0" font-size="12" transform="rotate(-90 329 352)" style="fill: rgb(47, 111, 176);">coluna de água no xilema (contínua)</text>
+
+  <!-- leaves at top -->
+  <ellipse cx="265" cy="100" rx="55" ry="26" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
+  <ellipse cx="385" cy="100" rx="55" ry="26" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="325" y="62" text-anchor="middle" class="tb" font-size="13" style="font-size: 13px;">folhas</text>
+
+  <!-- evaporation arrows -->
+  <g stroke="#e08a2e" stroke-width="2" fill="none">
+    <path d="M230 100 l-18 -14"/><path d="M250 90 l-8 -20"/>
+    <path d="M420 100 l18 -14"/><path d="M400 90 l8 -20"/>
+  </g>
+  <text x="480" y="90" class="t" font-size="12" fill="#e08a2e" style="fill: rgb(224, 138, 46); font-size: 12px;">1. Transpiração</text>
+  <text x="480" y="106" class="t" font-size="11" style="font-size: 11px;">vapor sai pelos estômatos</text>
+
+  <!-- meniscus / tension in mesophyll -->
+  <text x="480" y="140" class="t" font-size="12" fill="#c0392b" style="fill: rgb(192, 57, 43); font-size: 12px;">2. Menisco na parede</text>
+  <text x="480" y="156" class="t" font-size="11" style="font-size: 11px;">a evaporação curva a água</text>
+  <text x="480" y="170" class="t" font-size="11" style="font-size: 11px;">nos poros → tensão (Ψp &lt; 0)</text>
+
+  <!-- cohesion -->
+  <g>
+    <circle cx="312" cy="150" r="6" fill="#2f6fb0"/><circle cx="325" cy="165" r="6" fill="#2f6fb0"/>
+    <circle cx="338" cy="150" r="6" fill="#2f6fb0"/><circle cx="325" cy="200" r="6" fill="#2f6fb0"/>
+    <circle cx="312" cy="230" r="6" fill="#2f6fb0"/><circle cx="338" cy="230" r="6" fill="#2f6fb0"/>
+  </g>
+  <text x="30" y="200" class="t" font-size="12" fill="#2f6fb0" style="fill: rgb(47, 111, 176); font-size: 12px;">3. Coesão</text>
+  <text x="30" y="216" class="t" font-size="11" style="font-size: 11px;">pontes de H mantêm as</text>
+  <text x="30" y="230" class="t" font-size="11" style="font-size: 11px;">moléculas de água unidas;</text>
+  <text x="30" y="244" class="t" font-size="11" style="font-size: 11px;">a tensão é transmitida</text>
+  <text x="30" y="258" class="t" font-size="11" style="font-size: 11px;">folha → raiz sem quebrar</text>
+
+  <!-- adhesion -->
+  <text x="30" y="300" class="t" font-size="12" fill="#2f7d3b" style="fill: rgb(47, 125, 59); font-size: 12px;">4. Adesão</text>
+  <text x="30" y="316" class="t" font-size="11" style="font-size: 11px;">água adere às paredes</text>
+  <text x="30" y="330" class="t" font-size="11" style="font-size: 11px;">do xilema (celulose),</text>
+  <text x="30" y="344" class="t" font-size="11" style="font-size: 11px;">ajudando a sustentar a coluna</text>
+
+  <!-- roots -->
+  <path d="M290 460 q-40 30 -70 40 M320 460 q0 40 -10 60 M360 460 q40 30 70 45" stroke="#2f7d3b" stroke-width="3" fill="none"/>
+  <text x="354" y="498" text-anchor="middle" class="tb" font-size="13" style="font-size: 13px;">raiz</text>
+  <text x="325" y="543" text-anchor="middle" class="t" font-size="11" style="font-size: 11px;">5. Água entra do solo (Ψw solo &gt; Ψw raiz &gt; ... &gt; Ψw folha &gt; Ψw ar)</text>
+  <text x="325" y="559" text-anchor="middle" class="t" font-size="10.5" style="font-size: 10.5px;">gradiente decrescente de Ψw = a força que move tudo</text>
+
+  <!-- Ψw scale -->
+  <rect x="510" y="205" width="70" height="250" fill="url(#g)" stroke="#5b6470"/>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#c0392b"/><stop offset="1" stop-color="#2f6fb0"/>
+  </linearGradient></defs>
+  <text x="545" y="197" text-anchor="middle" class="t" font-size="11" style="font-size: 11px;">Ψw (MPa)</text>
+  <text x="587" y="214" class="t" font-size="10" style="font-size: 10px;">ar: −95</text>
+  <text x="587" y="241" class="t" font-size="10" style="font-size: 10px;">folha: −1,5</text>
+  <text x="587" y="356" class="t" font-size="10" style="font-size: 10px;">caule: −0,8</text>
+  <text x="587" y="451" class="t" font-size="10" style="font-size: 10px;">solo: −0,3</text>
+</svg>

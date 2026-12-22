@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 470" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 488" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
-  <text x="370" y="22" text-anchor="middle" class="tb" font-size="18">Como C4 e CAM "escondem" a Rubisco do O₂</text>
+  <text x="380" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Como C4 e CAM "escondem" a Rubisco do O₂</text>
 
   <!-- C3 -->
   <rect x="20" y="45" width="220" height="180" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-  <text x="130" y="66" text-anchor="middle" class="tb" fill="#2f7d3b">C3 (a maioria: trigo, arroz, soja)</text>
+  <text x="130" y="66" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">C3 (a maioria: trigo, arroz, soja)</text>
   <text x="130" y="90" text-anchor="middle" class="t">CO₂ → Rubisco direto, no mesofilo</text>
   <text x="130" y="110" text-anchor="middle" class="t">1º produto: 3-PGA (3C)</text>
   <text x="130" y="132" text-anchor="middle" class="t">fotorrespira bastante em calor</text>
@@ -14,17 +14,17 @@
   <text x="130" y="216" text-anchor="middle" class="t">EUA (água): baixa</text>
 
   <!-- C4 -->
-  <rect x="260" y="45" width="230" height="290" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
-  <text x="375" y="66" text-anchor="middle" class="tb" fill="#2f6fb0">C4 (milho, cana, sorgo, capins)</text>
+  <rect x="255" y="45" width="240" height="290" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="375" y="66" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">C4 (milho, cana, sorgo, capins)</text>
   <text x="375" y="86" text-anchor="middle" class="t">SEPARAÇÃO ESPACIAL (anatomia Kranz)</text>
   <!-- mesophyll cell -->
-  <rect x="285" y="100" width="180" height="70" rx="6" fill="#dff0e4" stroke="#2f7d3b"/>
+  <rect x="280" y="100" width="190" height="70" rx="6" fill="#dff0e4" stroke="#2f7d3b"/>
   <text x="375" y="120" text-anchor="middle" class="t">MESOFILO: PEP + HCO₃⁻ →</text>
   <text x="375" y="136" text-anchor="middle" class="t">[PEP-carboxilase] oxaloacetato →</text>
   <text x="375" y="152" text-anchor="middle" class="t">malato (4C) — sem O₂ competindo</text>
   <line x1="375" y1="170" x2="375" y2="195" stroke="#5b6470" stroke-width="2" marker-end="url(#a)"/>
   <!-- bundle sheath -->
-  <rect x="285" y="195" width="180" height="90" rx="6" fill="#cfe4f5" stroke="#2f6fb0"/>
+  <rect x="280" y="195" width="190" height="90" rx="6" fill="#cfe4f5" stroke="#2f6fb0"/>
   <text x="375" y="215" text-anchor="middle" class="t">BAINHA DO FEIXE:</text>
   <text x="375" y="231" text-anchor="middle" class="t">malato → CO₂ + piruvato</text>
   <text x="375" y="247" text-anchor="middle" class="t">CO₂ concentrado (~10×) →</text>
@@ -34,28 +34,29 @@
   <text x="375" y="322" text-anchor="middle" class="t">ponto de compensação ~0–5 ppm · EUA alta</text>
 
   <!-- CAM -->
-  <rect x="510" y="45" width="215" height="290" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
-  <text x="617" y="66" text-anchor="middle" class="tb" fill="#e08a2e">CAM (cactos, abacaxi, orquídeas)</text>
-  <text x="617" y="86" text-anchor="middle" class="t">SEPARAÇÃO TEMPORAL</text>
-  <rect x="525" y="100" width="185" height="95" rx="6" fill="#fbe6cf" stroke="#e08a2e"/>
-  <text x="617" y="120" text-anchor="middle" class="t">NOITE: estômatos ABERTOS</text>
-  <text x="617" y="136" text-anchor="middle" class="t">PEP + CO₂ → malato</text>
-  <text x="617" y="152" text-anchor="middle" class="t">malato estocado no vacúolo</text>
-  <text x="617" y="168" text-anchor="middle" class="t">(planta "azeda" de manhã)</text>
-  <text x="617" y="186" text-anchor="middle" class="t">pouca perda de água (DPV baixo)</text>
-  <rect x="525" y="205" width="185" height="90" rx="6" fill="#fbe6cf" stroke="#e08a2e"/>
-  <text x="617" y="225" text-anchor="middle" class="t">DIA: estômatos FECHADOS</text>
-  <text x="617" y="241" text-anchor="middle" class="t">malato → CO₂ → Rubisco/Calvin</text>
-  <text x="617" y="257" text-anchor="middle" class="t">atrás de estômato fechado</text>
-  <text x="617" y="277" text-anchor="middle" class="t">EUA altíssima; crescimento lento</text>
-  <text x="617" y="320" text-anchor="middle" class="t">ideal para deserto / epífitas</text>
+  <rect x="512" y="45" width="228" height="290" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="626" y="66" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">CAM (cactos, abacaxi, orquídeas)</text>
+  <text x="626" y="86" text-anchor="middle" class="t">SEPARAÇÃO TEMPORAL</text>
+  <rect x="530" y="100" width="192" height="95" rx="6" fill="#fbe6cf" stroke="#e08a2e"/>
+  <text x="626" y="120" text-anchor="middle" class="t">NOITE: estômatos ABERTOS</text>
+  <text x="626" y="136" text-anchor="middle" class="t">PEP + CO₂ → malato</text>
+  <text x="626" y="152" text-anchor="middle" class="t">malato estocado no vacúolo</text>
+  <text x="626" y="168" text-anchor="middle" class="t">(planta "azeda" de manhã)</text>
+  <text x="626" y="186" text-anchor="middle" class="t">pouca perda de água (DPV baixo)</text>
+  <rect x="530" y="205" width="192" height="90" rx="6" fill="#fbe6cf" stroke="#e08a2e"/>
+  <text x="626" y="225" text-anchor="middle" class="t">DIA: estômatos FECHADOS</text>
+  <text x="626" y="241" text-anchor="middle" class="t">malato → CO₂ → Rubisco/Calvin</text>
+  <text x="626" y="257" text-anchor="middle" class="t">atrás de estômato fechado</text>
+  <text x="626" y="277" text-anchor="middle" class="t">EUA altíssima; crescimento lento</text>
+  <text x="626" y="320" text-anchor="middle" class="t">ideal para deserto / epífitas</text>
 
   <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
 
-  <rect x="20" y="350" width="705" height="105" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="372" y="372" text-anchor="middle" class="tb">Ideia comum a C4 e CAM</text>
-  <text x="35" y="392" class="t">• A <tspan font-weight="bold">PEP-carboxilase</tspan> fixa o CO₂ primeiro (como bicarbonato, HCO₃⁻) — ela NÃO reage com O₂ → não há fotorrespiração nessa etapa.</text>
-  <text x="35" y="410" class="t">• Depois o CO₂ é <tspan font-weight="bold">liberado concentrado</tspan> junto da Rubisco (noutro tecido em C4; noutro horário em CAM) → a Rubisco "vê" muito CO₂ e pouco O₂.</text>
-  <text x="35" y="428" class="t">• Preço: ATP extra para regenerar a PEP. Vantagem: alta eficiência de água e de fotossíntese em calor, seca e luz forte.</text>
-  <text x="35" y="446" class="t">• 1º produto de fixação: C3 → 3-PGA (3C) · C4 e CAM → oxaloacetato/malato (4C).</text>
+  <rect x="20" y="350" width="720" height="123" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="380" y="372" text-anchor="middle" class="tb" style="font-size: 11.91px;">Ideia comum a C4 e CAM</text>
+  <text x="35" y="392" class="t" style="font-size: 10.48px;">• A <tspan font-weight="bold">PEP-carboxilase</tspan> fixa o CO₂ primeiro (como bicarbonato, HCO₃⁻) — ela NÃO reage com O₂ → não há fotorrespiração nessa etapa.</text>
+  <text x="35" y="410" class="t" style="font-size: 10.48px;">• Depois o CO₂ é <tspan font-weight="bold">liberado concentrado</tspan> junto da Rubisco (noutro tecido em C4; noutro horário em CAM) →</text>
+  <text x="43" y="428" class="t" style="font-size: 10.48px;">a Rubisco "vê" muito CO₂ e pouco O₂.</text>
+  <text x="35" y="446" class="t" style="font-size: 10.48px;">• Preço: ATP extra para regenerar a PEP. Vantagem: alta eficiência de água e de fotossíntese em calor, seca e luz forte.</text>
+  <text x="35" y="464" class="t" style="font-size: 10.48px;">• 1º produto de fixação: C3 → 3-PGA (3C) · C4 e CAM → oxaloacetato/malato (4C).</text>
 </svg>

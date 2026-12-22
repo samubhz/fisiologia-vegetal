@@ -1,47 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 499" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
-  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Estresse abiótico: conceitos-chave</text>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Estresse abiótico: conceitos-chave</text>
 
-  <rect x="20" y="34" width="340" height="175" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
-  <text x="190" y="52" text-anchor="middle" class="tb" fill="#2f6fb0">Os principais fatores</text>
-  <text x="33" y="72" class="t">• DÉFICIT HÍDRICO (seca) — o mais limitante da produção mundial</text>
-  <text x="33" y="88" class="t">• SALINIDADE (Na⁺, Cl⁻) — irrigação mal drenada, solo sódico</text>
-  <text x="33" y="104" class="t">• ALAGAMENTO / HIPÓXIA — falta de O₂ na raiz</text>
-  <text x="33" y="120" class="t">• CALOR / ALTA TEMPERATURA — desnatura proteínas, ↑ fotorrespiração</text>
-  <text x="33" y="136" class="t">• FRIO: chilling (&gt;0 °C, tropicais) e FREEZING (gelo)</text>
-  <text x="33" y="152" class="t">• LUZ EXCESSIVA / UV-B — fotoinibição, dano a DNA</text>
-  <text x="33" y="168" class="t">• METAIS PESADOS (Al³⁺, Cd, Pb), pH extremo, poluentes (O₃)</text>
-  <text x="33" y="184" class="t">• deficiência/excesso de nutrientes (Mód. 5)</text>
+  <rect x="20" y="34" width="340" height="239" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="190" y="52" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">Os principais fatores</text>
+  <text x="33" y="72" class="t">• DÉFICIT HÍDRICO (seca) — o mais limitante da</text>
+  <text x="33" y="88" class="t">produção mundial</text>
+  <text x="33" y="104" class="t">• SALINIDADE (Na⁺, Cl⁻) — irrigação mal</text>
+  <text x="33" y="120" class="t">drenada, solo sódico</text>
+  <text x="33" y="136" class="t">• ALAGAMENTO / HIPÓXIA — falta de O₂ na raiz</text>
+  <text x="33" y="152" class="t">• CALOR / ALTA TEMPERATURA — desnatura proteínas,</text>
+  <text x="33" y="168" class="t">↑ fotorrespiração</text>
+  <text x="33" y="184" class="t">• FRIO: chilling (&gt;0 °C, tropicais) e FREEZING (gelo)</text>
+  <text x="33" y="200" class="t">• LUZ EXCESSIVA / UV-B — fotoinibição, dano a DNA</text>
+  <text x="33" y="216" class="t">• METAIS PESADOS (Al³⁺, Cd, Pb), pH extremo,</text>
+  <text x="33" y="232" class="t">poluentes (O₃)</text>
+  <text x="33" y="248" class="t">• deficiência/excesso de nutrientes (Mód. 5)</text>
 
-  <rect x="20" y="219" width="340" height="160" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-  <text x="190" y="237" text-anchor="middle" class="tb" fill="#2f7d3b">Vocabulário</text>
-  <text x="33" y="257" class="t">• ESTRESSE (stress) = o fator externo · TENSÃO/DEFORMAÇÃO (strain)</text>
-  <text x="33" y="273" class="t">  = a resposta da planta (elástica = reversível; plástica = permanente)</text>
-  <text x="33" y="289" class="t">• ACLIMATAÇÃO = ajuste fisiológico do indivíduo (reversível)</text>
-  <text x="33" y="305" class="t">• ADAPTAÇÃO = mudança genética da população (evolução)</text>
-  <text x="33" y="321" class="t">• TOLERÂNCIA CRUZADA: aclimatar a um estresse protege contra outro</text>
-  <text x="33" y="337" class="t">• EVASÃO (avoidance) = "não deixar o estresse chegar" ×</text>
-  <text x="33" y="353" class="t">  TOLERÂNCIA = "suportar o estresse instalado"</text>
-  <text x="33" y="371" class="t">• HORMESE: dose baixa de um estressor pode até estimular</text>
+  <rect x="20" y="283" width="340" height="195" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="190" y="301" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">Vocabulário</text>
+  <text x="33" y="321" class="t">• ESTRESSE (stress) = o fator externo ·</text>
+  <text x="33" y="337" class="t">  TENSÃO/DEFORMAÇÃO (strain) = a resposta da planta</text>
+  <text x="33" y="353" class="t">(elástica = reversível; plástica = permanente)</text>
+  <text x="33" y="369" class="t">• ACLIMATAÇÃO = ajuste fisiológico do indivíduo (reversível)</text>
+  <text x="33" y="385" class="t">• ADAPTAÇÃO = mudança genética da população (evolução)</text>
+  <text x="33" y="401" class="t">• TOLERÂNCIA CRUZADA: aclimatar a um estresse</text>
+  <text x="33" y="417" class="t">protege contra outro</text>
+  <text x="33" y="433" class="t">• EVASÃO (avoidance) = "não deixar o estresse chegar" ×</text>
+  <text x="33" y="449" class="t">  TOLERÂNCIA = "suportar o estresse instalado"</text>
+  <text x="33" y="467" class="t">• HORMESE: dose baixa de um estressor pode até estimular</text>
 
-  <rect x="380" y="34" width="320" height="345" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
-  <text x="540" y="54" text-anchor="middle" class="tb" fill="#c0392b">O que quase todo estresse tem em comum</text>
-  <text x="393" y="76" class="t">1. ESTRESSE OXIDATIVO: quase todos geram ESPÉCIES REATIVAS</text>
-  <text x="393" y="92" class="t">   DE OXIGÊNIO (ROS: O₂•⁻, H₂O₂, •OH, ¹O₂) no cloroplasto,</text>
-  <text x="393" y="108" class="t">   mitocôndria, peroxissomo, apoplasto</text>
-  <text x="393" y="126" class="t">2. ROS em excesso danificam lipídios, proteínas, DNA</text>
-  <text x="393" y="142" class="t">   — MAS em baixa dose são SINAIS (Mód. 15)</text>
-  <text x="393" y="160" class="t">3. Defesa antioxidante:</text>
-  <text x="393" y="176" class="t">   • enzimas: SOD, CATALASE, ascorbato peroxidase (APX),</text>
-  <text x="393" y="192" class="t">     glutationa redutase → CICLO ASCORBATO–GLUTATIONA</text>
-  <text x="393" y="208" class="t">   • não enzimáticos: ascorbato (vit. C), glutationa, carotenoides,</text>
-  <text x="393" y="224" class="t">     tocoferol (vit. E), flavonoides, prolina</text>
-  <text x="393" y="244" class="t">4. Convergência hormonal: ABA (o "mestre"), + etileno, JA, SA,</text>
-  <text x="393" y="260" class="t">   auxina, citocinina, brassinosteroide (Mód. 21/22)</text>
-  <text x="393" y="278" class="t">5. Fatores de transcrição de estresse: DREB/CBF, NAC, WRKY,</text>
-  <text x="393" y="294" class="t">   MYB, bZIP (AREB/ABF), HSF · genes LEA, HSP, COR, RD</text>
-  <text x="393" y="312" class="t">6. Ajustes de MEMBRANA (composição lipídica), de OSMÓLITOS</text>
-  <text x="393" y="328" class="t">   e de PAREDE são respostas gerais</text>
-  <text x="393" y="348" class="t">7. MEMÓRIA/priming: um episódio deixa a planta mais pronta</text>
-  <text x="393" y="364" class="t">   para o próximo (marcas epigenéticas, acúmulo de TFs)</text>
+  <rect x="380" y="34" width="320" height="444" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+  <text x="540" y="54" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">O que quase todo estresse tem em comum</text>
+  <text x="393" y="76" class="t">1. ESTRESSE OXIDATIVO: quase todos geram</text>
+  <text x="393" y="92" class="t">   ESPÉCIES REATIVAS DE OXIGÊNIO (ROS: O₂•⁻,</text>
+  <text x="393" y="108" class="t">   H₂O₂, •OH, ¹O₂) no cloroplasto, mitocôndria,</text>
+  <text x="393" y="124" class="t">peroxissomo, apoplasto</text>
+  <text x="393" y="142" class="t">2. ROS em excesso danificam lipídios, proteínas, DNA</text>
+  <text x="393" y="158" class="t">   — MAS em baixa dose são SINAIS (Mód. 15)</text>
+  <text x="393" y="176" class="t">3. Defesa antioxidante:</text>
+  <text x="393" y="192" class="t">   • enzimas: SOD, CATALASE, ascorbato peroxidase</text>
+  <text x="393" y="208" class="t">     (APX), glutationa redutase → CICLO</text>
+  <text x="393" y="224" class="t">ASCORBATO–GLUTATIONA</text>
+  <text x="393" y="240" class="t">   • não enzimáticos: ascorbato (vit. C), glutationa,</text>
+  <text x="393" y="256" class="t">     carotenoides, tocoferol (vit. E), flavonoides, prolina</text>
+  <text x="393" y="276" class="t">4. Convergência hormonal: ABA (o "mestre"), + etileno,</text>
+  <text x="393" y="292" class="t">   JA, SA, auxina, citocinina, brassinosteroide (Mód. 21/22)</text>
+  <text x="393" y="310" class="t">5. Fatores de transcrição de estresse: DREB/CBF, NAC,</text>
+  <text x="393" y="326" class="t">   WRKY, MYB, bZIP (AREB/ABF), HSF · genes LEA,</text>
+  <text x="393" y="342" class="t">HSP, COR, RD</text>
+  <text x="393" y="360" class="t">6. Ajustes de MEMBRANA (composição lipídica), de</text>
+  <text x="393" y="376" class="t">   OSMÓLITOS e de PAREDE são respostas gerais</text>
+  <text x="393" y="396" class="t">7. MEMÓRIA/priming: um episódio deixa a planta mais</text>
+  <text x="393" y="412" class="t">   pronta para o próximo (marcas epigenéticas,</text>
+  <text x="393" y="428" class="t">acúmulo de TFs)</text>
 </svg>

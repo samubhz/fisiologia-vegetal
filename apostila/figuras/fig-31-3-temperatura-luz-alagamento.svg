@@ -1,73 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -0.6 720 554.6" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:10.5px}.tb{fill:#5b6470;font-size:12px;font-weight:bold}</style>
-  <text x="360" y="18" text-anchor="middle" class="tb" font-size="16">Temperatura, luz e alagamento</text>
+  <text x="360" y="18" text-anchor="middle" class="tb" font-size="16" style="font-size: 16px;">Temperatura, luz e alagamento</text>
 
-  <rect x="18" y="30" width="230" height="360" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
-  <text x="133" y="48" text-anchor="middle" class="tb" fill="#c0392b">CALOR (alta temperatura)</text>
+  <rect x="18" y="30" width="230" height="514" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+  <text x="133" y="48" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">CALOR (alta temperatura)</text>
   <text x="28" y="66" class="t">• proteínas desnaturam, membranas ficam</text>
   <text x="28" y="80" class="t">  fluidas demais, ↑ fotorrespiração (Mód. 9)</text>
-  <text x="28" y="98" class="t">• resposta: HSF ativa → HSPs (chaperonas)</text>
-  <text x="28" y="112" class="t">  reenovelam/protegem proteínas</text>
-  <text x="28" y="130" class="t">• ajuste da composição lipídica (mais saturados)</text>
-  <text x="28" y="144" class="t">• transpiração RESFRIA a folha (custo: água)</text>
-  <text x="28" y="158" class="t">• osmoprotetores, antioxidantes, isopreno</text>
-  <text x="28" y="176" class="t">• termotolerância adquirida: choque brando</text>
-  <text x="28" y="190" class="t">  antes protege de um choque letal depois</text>
-  <text x="28" y="210" class="tb" fill="#c0392b">FRIO</text>
-  <text x="28" y="228" class="t">• CHILLING (0–12 °C, tropicais: banana, café,</text>
-  <text x="28" y="242" class="t">  milho): membrana passa a GEL → vaza,</text>
-  <text x="28" y="256" class="t">  bombas param, ROS; sintoma em 1–3 dias</text>
-  <text x="28" y="274" class="t">• FREEZING: gelo se forma no APOPLASTO →</text>
-  <text x="28" y="288" class="t">  puxa água da célula → desidratação/colapso;</text>
-  <text x="28" y="302" class="t">  gelo INTRAcelular = morte</text>
-  <text x="28" y="320" class="t">• ACLIMATAÇÃO AO FRIO: dias de frio brando →</text>
-  <text x="28" y="334" class="t">  via ICE1 → CBF/DREB1 → genes COR/LEA</text>
-  <text x="28" y="348" class="t">• proteínas anticongelantes, açúcares, super-</text>
-  <text x="28" y="362" class="t">  resfriamento; deep supercooling em lenhosas</text>
-  <text x="28" y="380" class="t">• geada tardia na primavera = grande prejuízo</text>
+  <text x="28" y="98" class="t">• resposta: HSF ativa → HSPs</text>
+  <text x="28" y="112" class="t">  (chaperonas) reenovelam/protegem</text>
+  <text x="28" y="126" class="t">proteínas</text>
+  <text x="28" y="144" class="t">• ajuste da composição lipídica</text>
+  <text x="28" y="158" class="t">(mais saturados)</text>
+  <text x="28" y="172" class="t">• transpiração RESFRIA a folha</text>
+  <text x="28" y="186" class="t">(custo: água)</text>
+  <text x="28" y="200" class="t">• osmoprotetores, antioxidantes, isopreno</text>
+  <text x="28" y="218" class="t">• termotolerância adquirida: choque brando</text>
+  <text x="28" y="232" class="t">  antes protege de um choque letal depois</text>
+  <text x="28" y="252" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">FRIO</text>
+  <text x="28" y="270" class="t">• CHILLING (0–12 °C, tropicais: banana,</text>
+  <text x="28" y="284" class="t">  café, milho): membrana passa a GEL →</text>
+  <text x="28" y="298" class="t">  vaza, bombas param, ROS; sintoma</text>
+  <text x="28" y="312" class="t">em 1–3 dias</text>
+  <text x="28" y="330" class="t">• FREEZING: gelo se forma no</text>
+  <text x="28" y="344" class="t">  APOPLASTO → puxa água da célula →</text>
+  <text x="28" y="358" class="t">  desidratação/colapso; gelo</text>
+  <text x="28" y="372" class="t">INTRAcelular = morte</text>
+  <text x="28" y="390" class="t">• ACLIMATAÇÃO AO FRIO: dias de frio</text>
+  <text x="28" y="404" class="t">  brando → via ICE1 → CBF/DREB1 →</text>
+  <text x="28" y="418" class="t">genes COR/LEA</text>
+  <text x="28" y="432" class="t">• proteínas anticongelantes, açúcares,</text>
+  <text x="28" y="446" class="t">  super-resfriamento; deep supercooling</text>
+  <text x="28" y="460" class="t">em lenhosas</text>
+  <text x="28" y="478" class="t">• geada tardia na primavera =</text>
+  <text x="28" y="492" class="t">grande prejuízo</text>
 
-  <rect x="258" y="30" width="215" height="360" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
-  <text x="365" y="48" text-anchor="middle" class="tb" fill="#e08a2e">LUZ EXCESSIVA / UV</text>
-  <text x="268" y="66" class="t">• luz &gt; capacidade de uso → FOTOINIBIÇÃO</text>
-  <text x="268" y="80" class="t">  do FSII (dano à proteína D1) — Mód. 7</text>
-  <text x="268" y="98" class="t">• fotoproteção: NPQ (ciclo das xantofilas,</text>
-  <text x="268" y="112" class="t">  violaxantina→zeaxantina dissipa calor)</text>
-  <text x="268" y="130" class="t">• movimento de cloroplastos (evasão)</text>
-  <text x="268" y="144" class="t">• folhas mais grossas, ceras, pelos, antocianina,</text>
-  <text x="268" y="158" class="t">  reorientação foliar (paraheliotropismo)</text>
-  <text x="268" y="176" class="t">• fluxo cíclico de e⁻, fotorrespiração como</text>
-  <text x="268" y="190" class="t">  "válvula", reparo contínuo da D1</text>
-  <text x="268" y="208" class="t">• UV-B: dano a DNA (dímeros) → fotoliase repara;</text>
-  <text x="268" y="222" class="t">  UVR8 (Mód. 16) → flavonoides "protetor solar"</text>
-  <text x="268" y="242" class="tb" fill="#e08a2e">ALAGAMENTO / HIPÓXIA</text>
-  <text x="268" y="260" class="t">• O₂ despenca (difunde 10⁴× + devagar na água)</text>
-  <text x="268" y="274" class="t">• fermentação (2 ATP), acúmulo de etanol/lactato</text>
-  <text x="268" y="288" class="t">• ETILENO retido → aerênquima, raízes adventícias,</text>
-  <text x="268" y="302" class="t">  epinastia, alongamento de escape (arroz — Mód. 12)</text>
-  <text x="268" y="316" class="t">• sensor de O₂: via N-degron (fatores ERF-VII</text>
-  <text x="268" y="330" class="t">  estáveis só na ausência de O₂ → ligam genes anaeróbios)</text>
-  <text x="268" y="348" class="t">• dano maior na REOXIGENAÇÃO (explosão de ROS)</text>
-  <text x="268" y="366" class="t">• arroz SUB1 (tolera submersão) × SNORKEL (foge)</text>
+  <rect x="258" y="30" width="215" height="514" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="365" y="48" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">LUZ EXCESSIVA / UV</text>
+  <text x="268" y="66" class="t">• luz &gt; capacidade de uso →</text>
+  <text x="268" y="80" class="t">  FOTOINIBIÇÃO do FSII (dano à</text>
+  <text x="268" y="94" class="t">proteína D1) — Mód. 7</text>
+  <text x="268" y="112" class="t">• fotoproteção: NPQ (ciclo das</text>
+  <text x="268" y="126" class="t">  xantofilas, violaxantina→zeaxantina</text>
+  <text x="268" y="140" class="t">dissipa calor)</text>
+  <text x="268" y="158" class="t">• movimento de cloroplastos (evasão)</text>
+  <text x="268" y="172" class="t">• folhas mais grossas, ceras, pelos,</text>
+  <text x="268" y="186" class="t">  antocianina, reorientação foliar</text>
+  <text x="268" y="200" class="t">(paraheliotropismo)</text>
+  <text x="268" y="218" class="t">• fluxo cíclico de e⁻, fotorrespiração</text>
+  <text x="268" y="232" class="t">  como "válvula", reparo contínuo da D1</text>
+  <text x="268" y="250" class="t">• UV-B: dano a DNA (dímeros) →</text>
+  <text x="268" y="264" class="t">  fotoliase repara; UVR8 (Mód. 16) →</text>
+  <text x="268" y="278" class="t">flavonoides "protetor solar"</text>
+  <text x="268" y="298" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">ALAGAMENTO / HIPÓXIA</text>
+  <text x="268" y="316" class="t">• O₂ despenca (difunde 10⁴×</text>
+  <text x="268" y="330" class="t">+ devagar na água)</text>
+  <text x="268" y="344" class="t">• fermentação (2 ATP), acúmulo de</text>
+  <text x="268" y="358" class="t">etanol/lactato</text>
+  <text x="268" y="372" class="t">• ETILENO retido → aerênquima, raízes</text>
+  <text x="268" y="386" class="t">  adventícias, epinastia, alongamento de</text>
+  <text x="268" y="400" class="t">escape (arroz — Mód. 12)</text>
+  <text x="268" y="414" class="t">• sensor de O₂: via N-degron</text>
+  <text x="268" y="428" class="t">  (fatores ERF-VII estáveis só na</text>
+  <text x="268" y="442" class="t">ausência de O₂ → ligam genes</text>
+  <text x="268" y="456" class="t">anaeróbios)</text>
+  <text x="268" y="474" class="t">• dano maior na REOXIGENAÇÃO</text>
+  <text x="268" y="488" class="t">(explosão de ROS)</text>
+  <text x="268" y="506" class="t">• arroz SUB1 (tolera submersão)</text>
+  <text x="268" y="520" class="t">× SNORKEL (foge)</text>
 
-  <rect x="483" y="30" width="219" height="360" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
-  <text x="592" y="48" text-anchor="middle" class="tb" fill="#2f6fb0">DEFESA ANTIOXIDANTE (comum a todos)</text>
-  <text x="493" y="68" class="t">Enzimas:</text>
-  <text x="493" y="84" class="t">• SOD: O₂•⁻ → H₂O₂ + O₂</text>
-  <text x="493" y="100" class="t">• CATALASE (peroxissomo): H₂O₂ → H₂O + O₂</text>
-  <text x="493" y="116" class="t">• ascorbato peroxidase (APX): H₂O₂ → H₂O</text>
-  <text x="493" y="132" class="t">  usando ASCORBATO</text>
-  <text x="493" y="150" class="t">Ciclo ASCORBATO–GLUTATIONA (Foyer–Halliwell):</text>
-  <text x="493" y="166" class="t">ascorbato ⇄ MDHA/DHA · glutationa (GSH ⇄ GSSG)</text>
-  <text x="493" y="182" class="t">regenera o poder redutor via NADPH</text>
-  <text x="493" y="202" class="t">Não enzimáticos:</text>
-  <text x="493" y="218" class="t">• ascorbato (vit. C), glutationa (GSH)</text>
-  <text x="493" y="234" class="t">• carotenoides, α-tocoferol (vit. E) — nas membranas</text>
-  <text x="493" y="250" class="t">• flavonoides, antocianinas, prolina, poliaminas</text>
-  <text x="493" y="270" class="tb" fill="#2f6fb0">Tolerância cruzada</text>
-  <text x="493" y="288" class="t">seca, sal, frio e calor compartilham: ABA, ROS,</text>
-  <text x="493" y="304" class="t">osmólitos, LEA, DREB/CBF, ajuste de membrana</text>
-  <text x="493" y="320" class="t">→ aclimatar a um frequentemente protege contra outro</text>
-  <text x="493" y="342" class="t">Priming: choque sublethal + "memória" (epigenética,</text>
-  <text x="493" y="358" class="t">TFs acumulados) → resposta mais rápida no 2º evento</text>
-  <text x="493" y="378" class="t">Aplicação: "hardening" de mudas antes do transplante</text>
+  <rect x="483" y="30" width="219" height="514" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="592" y="48" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">DEFESA ANTIOXIDANTE</text>
+  <text x="592" y="63" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">(comum a todos)</text>
+  <text x="493" y="83" class="t">Enzimas:</text>
+  <text x="493" y="99" class="t">• SOD: O₂•⁻ → H₂O₂ + O₂</text>
+  <text x="493" y="115" class="t">• CATALASE (peroxissomo): H₂O₂ →</text>
+  <text x="493" y="131" class="t">H₂O + O₂</text>
+  <text x="493" y="147" class="t">• ascorbato peroxidase (APX): H₂O₂ →</text>
+  <text x="493" y="163" class="t">  H₂O usando ASCORBATO</text>
+  <text x="493" y="181" class="t">Ciclo ASCORBATO–GLUTATIONA</text>
+  <text x="493" y="197" class="t">(Foyer–Halliwell): ascorbato ⇄</text>
+  <text x="493" y="213" class="t">MDHA/DHA · glutationa (GSH ⇄ GSSG)</text>
+  <text x="493" y="229" class="t">regenera o poder redutor via NADPH</text>
+  <text x="493" y="249" class="t">Não enzimáticos:</text>
+  <text x="493" y="265" class="t">• ascorbato (vit. C), glutationa (GSH)</text>
+  <text x="493" y="281" class="t">• carotenoides, α-tocoferol (vit. E) — nas</text>
+  <text x="493" y="297" class="t">membranas</text>
+  <text x="493" y="313" class="t">• flavonoides, antocianinas, prolina,</text>
+  <text x="493" y="329" class="t">poliaminas</text>
+  <text x="493" y="349" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">Tolerância cruzada</text>
+  <text x="493" y="367" class="t">seca, sal, frio e calor compartilham:</text>
+  <text x="493" y="383" class="t">ABA, ROS, osmólitos, LEA, DREB/CBF,</text>
+  <text x="493" y="399" class="t">ajuste de membrana → aclimatar a um</text>
+  <text x="493" y="415" class="t">frequentemente protege contra outro</text>
+  <text x="493" y="437" class="t">Priming: choque sublethal + "memória"</text>
+  <text x="493" y="453" class="t">(epigenética, TFs acumulados) →</text>
+  <text x="493" y="469" class="t">resposta mais rápida no 2º evento</text>
+  <text x="493" y="489" class="t">Aplicação: "hardening" de mudas antes</text>
+  <text x="493" y="505" class="t">do transplante</text>
 </svg>

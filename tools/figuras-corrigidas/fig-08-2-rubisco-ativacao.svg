@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="400" y="24" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">A luz "liga" o ciclo de Calvin — 5 interruptores</text>
+
+  <!-- left: light reactions box -->
+  <rect x="30" y="60" width="190" height="300" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="125" y="82" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">Reações luminosas</text>
+  <text x="125" y="104" text-anchor="middle" class="t">(na luz)</text>
+  <text x="125" y="140" text-anchor="middle" class="t">• bombeiam H⁺ p/ o lúmen</text>
+  <text x="125" y="170" text-anchor="middle" class="t">• estroma fica alcalino (pH ~8)</text>
+  <text x="125" y="200" text-anchor="middle" class="t">• Mg²⁺ entra no estroma</text>
+  <text x="125" y="230" text-anchor="middle" class="t">• geram NADPH</text>
+  <text x="125" y="260" text-anchor="middle" class="t">• reduzem ferredoxina →</text>
+  <text x="125" y="276" text-anchor="middle" class="t">  tiorredoxina reduzida</text>
+  <text x="125" y="306" text-anchor="middle" class="t">• geram ATP</text>
+
+  <!-- arrows -->
+  <g stroke="#5b6470" stroke-width="2" marker-end="url(#a)">
+    <line x1="220" y1="120" x2="278" y2="120"/>
+    <line x1="220" y1="180" x2="278" y2="180"/>
+    <line x1="220" y1="240" x2="278" y2="240"/>
+    <line x1="220" y1="300" x2="278" y2="300"/>
+  </g>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+
+  <!-- right: 5 switches -->
+  <g>
+    <rect x="285" y="95" width="485" height="52" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="300" y="115" class="tb">1. pH do estroma ↑ (7 → 8)</text>
+    <text x="300" y="135" class="t">otimiza a atividade da Rubisco e de outras enzimas do ciclo</text>
+
+    <rect x="285" y="155" width="485" height="52" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="300" y="175" class="tb">2. Mg²⁺ no estroma ↑</text>
+    <text x="300" y="195" class="t">cofator da Rubisco (e da FBPase, sedoheptulose-BPase)</text>
+
+    <rect x="285" y="215" width="485" height="52" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="300" y="235" class="tb">3. Carbamilação + Rubisco activase</text>
+    <text x="300" y="255" class="t" style="font-size: 10.5px;">CO₂ + Lys forma carbamato (ativa o sítio); activase remove açúcares inibidores (gasta ATP)</text>
+
+    <rect x="285" y="275" width="485" height="52" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="300" y="295" class="tb">4. Tiorredoxina reduzida ativa 4 enzimas</text>
+    <text x="300" y="315" class="t" style="font-size: 10.5px;">GAPDH, FBPase, SBPase, PRK e a ATP-sintase — reduz pontes S–S → enzima "ligada"</text>
+
+    <rect x="285" y="335" width="485" height="46" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="300" y="355" class="tb">5. NADPH e ATP disponíveis</text>
+    <text x="300" y="373" class="t">substratos da fase de redução; no escuro acabam e o ciclo para</text>
+  </g>
+
+  <text x="400" y="405" text-anchor="middle" class="t">No escuro: estroma acidifica, Mg²⁺ sai, tiorredoxina reoxida → enzimas desligam → evita "ciclo fútil" com a respiração.</text>
+</svg>

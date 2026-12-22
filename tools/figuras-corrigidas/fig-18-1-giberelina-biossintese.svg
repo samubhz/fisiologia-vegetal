@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="400" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Biossíntese e "ligar/desligar" das giberelinas (GA)</text>
+
+  <g text-anchor="middle">
+    <rect x="20" y="55" width="150" height="46" rx="6" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+    <text x="95" y="75" class="tb">Plastídio</text>
+    <text x="95" y="92" class="t">GGPP → ent-caureno</text>
+
+    <rect x="200" y="55" width="200" height="46" rx="6" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+    <text x="300" y="75" class="tb" style="font-size: 12px;">Retículo endoplasmático</text>
+    <text x="300" y="92" class="t" style="font-size: 10.5px;">ent-caureno → GA₁₂ (P450: KO, KAO)</text>
+
+    <rect x="430" y="55" width="350" height="46" rx="6" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="605" y="75" class="tb">Citosol — enzimas solúveis (dioxigenases)</text>
+    <text x="605" y="92" class="t">GA₁₂ → ... → GA bioativas</text>
+  </g>
+  <g stroke="#5b6470" stroke-width="2" marker-end="url(#a)">
+    <line x1="170" y1="78" x2="198" y2="78"/>
+    <line x1="400" y1="78" x2="428" y2="78"/>
+  </g>
+
+  <!-- activation / deactivation -->
+  <rect x="110" y="140" width="260" height="120" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="240" y="162" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">ATIVAÇÃO</text>
+  <text x="240" y="184" text-anchor="middle" class="t">GA20-oxidase (GA20ox)</text>
+  <text x="240" y="200" text-anchor="middle" class="t">GA3-oxidase (GA3ox)</text>
+  <text x="240" y="222" text-anchor="middle" class="t">→ formam <tspan font-weight="bold">GA₁ e GA₄</tspan> (bioativas)</text>
+  <text x="240" y="242" text-anchor="middle" class="t">reguladas por luz, frio, hormônios</text>
+
+  <rect x="430" y="140" width="280" height="120" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+  <text x="570" y="162" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43); font-size: 12.62px;">DESATIVAÇÃO</text>
+  <text x="570" y="184" text-anchor="middle" class="t" style="font-size: 11.17px;">GA2-oxidase (GA2ox)</text>
+  <text x="570" y="206" text-anchor="middle" class="t" style="font-size: 11.17px;">→ GA inativas (2β-hidroxi)</text>
+  <text x="570" y="228" text-anchor="middle" class="t" style="font-size: 11.17px;">principal "freio" do nível de GA</text>
+  <text x="570" y="246" text-anchor="middle" class="t" style="font-size: 11.17px;">alvo de retroalimentação (GA alta → ↑ GA2ox)</text>
+
+  <g stroke="#5b6470" stroke-width="2" marker-end="url(#a)"><line x1="370" y1="200" x2="428" y2="200"/></g>
+
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#5b6470"/></marker></defs>
+
+  <rect x="30" y="285" width="740" height="105" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="400" y="307" text-anchor="middle" class="tb" style="font-size: 12.78px;">O que caber lembrar</text>
+  <text x="52" y="328" class="t" style="font-size: 11.31px;">• Existem &gt;130 GA catalogadas, mas só POUCAS são bioativas: <tspan font-weight="bold">GA₁</tspan> e <tspan font-weight="bold">GA₄</tspan> (as demais são precursores ou produtos inativos).</text>
+  <text x="52" y="346" class="t" style="font-size: 11.31px;">• "GA₃" (ácido giberélico) é a forma comercial, produzida pelo fungo <tspan font-style="italic">Gibberella fujikuroi</tspan> ("doença da planta boba" do arroz).</text>
+  <text x="52" y="364" class="t" style="font-size: 11.31px;">• O nível de GA ativa = balanço GA20ox/GA3ox (ativam) × GA2ox (desativa); tudo sob retroalimentação pelas DELLA.</text>
+  <text x="52" y="382" class="t" style="font-size: 11.31px;">• Síntese intensa em: entrenós em alongamento, sementes em germinação, embrião, estames, frutos jovens.</text>
+</svg>

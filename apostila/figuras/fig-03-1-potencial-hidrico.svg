@@ -3,53 +3,53 @@
     .t{fill:#5b6470}.tb{fill:#5b6470;font-weight:bold}
     .box{stroke-width:2;rx:8}
   </style>
-  <text x="380" y="28" text-anchor="middle" class="tb" font-size="20">Potencial hídrico (Ψw) = soma de componentes</text>
+  <text x="380" y="28" text-anchor="middle" class="tb" font-size="20" style="font-size: 20px;">Potencial hídrico (Ψw) = soma de componentes</text>
 
   <!-- Equation -->
-  <text x="380" y="70" text-anchor="middle" class="tb" font-size="22" fill="#2f6fb0">Ψw = Ψs + Ψp + Ψg + Ψm</text>
-  <text x="380" y="92" text-anchor="middle" class="t" font-size="13">(unidade: megapascal, MPa · água pura livre a 25 °C e 1 atm = 0 MPa)</text>
+  <text x="380" y="70" text-anchor="middle" class="tb" font-size="22" fill="#2f6fb0" style="fill: rgb(47, 111, 176); font-size: 22px;">Ψw = Ψs + Ψp + Ψg + Ψm</text>
+  <text x="380" y="92" text-anchor="middle" class="t" font-size="13" style="font-size: 13px;">(unidade: megapascal, MPa · água pura livre a 25 °C e 1 atm = 0 MPa)</text>
 
   <!-- Four component cards -->
   <g>
     <rect x="30" y="120" width="170" height="150" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
-    <text x="115" y="146" text-anchor="middle" class="tb" font-size="15">Ψs — soluto</text>
-    <text x="115" y="166" text-anchor="middle" class="t" font-size="12">(potencial osmótico)</text>
-    <text x="115" y="196" text-anchor="middle" fill="#c0392b" font-weight="bold" font-size="18">sempre ≤ 0</text>
-    <text x="115" y="224" text-anchor="middle" class="t" font-size="11.5">mais soluto →</text>
-    <text x="115" y="240" text-anchor="middle" class="t" font-size="11.5">mais negativo</text>
-    <text x="115" y="258" text-anchor="middle" class="t" font-size="11">Ψs = − R T Cs</text>
+    <text x="115" y="146" text-anchor="middle" class="tb" font-size="15" style="font-size: 15px;">Ψs — soluto</text>
+    <text x="115" y="166" text-anchor="middle" class="t" font-size="12" style="font-size: 12px;">(potencial osmótico)</text>
+    <text x="115" y="196" text-anchor="middle" fill="#c0392b" font-weight="bold" font-size="18" style="fill: rgb(192, 57, 43);">sempre ≤ 0</text>
+    <text x="115" y="224" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">mais soluto →</text>
+    <text x="115" y="240" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">mais negativo</text>
+    <text x="115" y="258" text-anchor="middle" class="t" font-size="11" style="font-size: 11px;">Ψs = − R T Cs</text>
   </g>
   <g>
     <rect x="215" y="120" width="170" height="150" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
-    <text x="300" y="146" text-anchor="middle" class="tb" font-size="15">Ψp — pressão</text>
-    <text x="300" y="166" text-anchor="middle" class="t" font-size="12">(pressão de turgor)</text>
-    <text x="300" y="196" text-anchor="middle" fill="#2f7d3b" font-weight="bold" font-size="16">+ na célula viva</text>
-    <text x="300" y="220" text-anchor="middle" class="t" font-size="11.5">− no xilema</text>
-    <text x="300" y="236" text-anchor="middle" class="t" font-size="11.5">(tensão / sucção)</text>
-    <text x="300" y="258" text-anchor="middle" class="t" font-size="11">parede empurra de volta</text>
+    <text x="300" y="146" text-anchor="middle" class="tb" font-size="15" style="font-size: 15px;">Ψp — pressão</text>
+    <text x="300" y="166" text-anchor="middle" class="t" font-size="12" style="font-size: 12px;">(pressão de turgor)</text>
+    <text x="300" y="196" text-anchor="middle" fill="#2f7d3b" font-weight="bold" font-size="16" style="fill: rgb(47, 125, 59);">+ na célula viva</text>
+    <text x="300" y="220" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">− no xilema</text>
+    <text x="300" y="236" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">(tensão / sucção)</text>
+    <text x="300" y="258" text-anchor="middle" class="t" font-size="11" style="font-size: 11px;">parede empurra de volta</text>
   </g>
   <g>
     <rect x="400" y="120" width="170" height="150" rx="8" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
-    <text x="485" y="146" text-anchor="middle" class="tb" font-size="15">Ψg — gravidade</text>
-    <text x="485" y="176" text-anchor="middle" class="t" font-size="11.5">≈ +0,01 MPa por</text>
-    <text x="485" y="192" text-anchor="middle" class="t" font-size="11.5">metro de altura</text>
-    <text x="485" y="222" text-anchor="middle" class="t" font-size="11.5">desprezível em células;</text>
-    <text x="485" y="238" text-anchor="middle" class="t" font-size="11.5">importante em árvores</text>
-    <text x="485" y="254" text-anchor="middle" class="t" font-size="11.5">altas</text>
+    <text x="485" y="146" text-anchor="middle" class="tb" font-size="15" style="font-size: 15px;">Ψg — gravidade</text>
+    <text x="485" y="176" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">≈ +0,01 MPa por</text>
+    <text x="485" y="192" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">metro de altura</text>
+    <text x="485" y="222" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">desprezível em células;</text>
+    <text x="485" y="238" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">importante em árvores</text>
+    <text x="485" y="254" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">altas</text>
   </g>
   <g>
     <rect x="585" y="120" width="145" height="150" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
-    <text x="657" y="146" text-anchor="middle" class="tb" font-size="15">Ψm — matriz</text>
-    <text x="657" y="176" text-anchor="middle" class="t" font-size="11.5">adesão da água a</text>
-    <text x="657" y="192" text-anchor="middle" class="t" font-size="11.5">paredes e colóides</text>
-    <text x="657" y="222" text-anchor="middle" class="t" font-size="11.5">relevante em solo seco</text>
-    <text x="657" y="238" text-anchor="middle" class="t" font-size="11.5">e sementes; costuma</text>
-    <text x="657" y="254" text-anchor="middle" class="t" font-size="11.5">ser incluído em Ψs</text>
+    <text x="657" y="146" text-anchor="middle" class="tb" font-size="15" style="font-size: 15px;">Ψm — matriz</text>
+    <text x="657" y="176" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">adesão da água a</text>
+    <text x="657" y="192" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">paredes e colóides</text>
+    <text x="657" y="222" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">relevante em solo seco</text>
+    <text x="657" y="238" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">e sementes; costuma</text>
+    <text x="657" y="254" text-anchor="middle" class="t" font-size="11.5" style="font-size: 11.5px;">ser incluído em Ψs</text>
   </g>
 
   <!-- Flow rule -->
-  <rect x="90" y="300" width="580" height="90" rx="10" fill="#fff" stroke="#5b6470" stroke-width="2"/>
-  <text x="380" y="326" text-anchor="middle" class="tb" font-size="15">Regra de ouro do movimento da água</text>
-  <text x="380" y="352" text-anchor="middle" class="t" font-size="13">A água sempre se move (por osmose/fluxo) de onde Ψw é MAIOR (menos negativo)</text>
-  <text x="380" y="372" text-anchor="middle" class="t" font-size="13">para onde Ψw é MENOR (mais negativo). Ela NÃO segue a concentração de soluto sozinha.</text>
+  <rect x="70" y="300" width="620" height="90" rx="10" fill="#fff" stroke="#5b6470" stroke-width="2"/>
+  <text x="380" y="326" text-anchor="middle" class="tb" font-size="15" style="font-size: 15px;">Regra de ouro do movimento da água</text>
+  <text x="380" y="352" text-anchor="middle" class="t" font-size="13" style="font-size: 13px;">A água sempre se move (por osmose/fluxo) de onde Ψw é MAIOR (menos negativo)</text>
+  <text x="380" y="372" text-anchor="middle" class="t" font-size="13" style="font-size: 13px;">para onde Ψw é MENOR (mais negativo). Ela NÃO segue a concentração de soluto sozinha.</text>
 </svg>

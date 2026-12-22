@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470}.tb{fill:#5b6470;font-weight:bold}</style>
+  <text x="380" y="26" text-anchor="middle" class="tb" font-size="19" style="font-size: 19px;">O que acontece com a célula vegetal em cada solução</text>
+
+  <!-- Cell 1: turgid (hypotonic) -->
+  <g>
+    <rect x="35" y="70" width="200" height="200" rx="6" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+    <text x="135" y="60" text-anchor="middle" class="tb" font-size="14" style="font-size: 14px;">Solução hipotônica</text>
+    <text x="135" y="290" text-anchor="middle" class="t" font-size="12.5" style="font-size: 12.5px;">Ψw(fora) &gt; Ψw(dentro)</text>
+    <text x="135" y="308" text-anchor="middle" class="t" font-size="12.5" style="font-size: 12.5px;">água ENTRA</text>
+    <!-- wall -->
+    <rect x="55" y="90" width="160" height="160" rx="4" fill="none" stroke="#2f7d3b" stroke-width="5"/>
+    <!-- protoplast pressed against wall -->
+    <rect x="60" y="95" width="150" height="150" rx="4" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="1.5"/>
+    <circle cx="135" cy="170" r="24" fill="#8bc79c"/>
+    <text x="135" y="330" text-anchor="middle" fill="#2f7d3b" font-weight="bold" font-size="14" style="fill: rgb(47, 125, 59);">TÚRGIDA (Ψp alto +)</text>
+    <text x="135" y="348" text-anchor="middle" class="t" font-size="11" style="font-size: 11px;">estado normal da planta bem hidratada</text>
+  </g>
+
+  <!-- Cell 2: flaccid (isotonic) -->
+  <g>
+    <rect x="280" y="70" width="200" height="200" rx="6" fill="#f2f4f6" stroke="#5b6470" stroke-width="2"/>
+    <text x="380" y="60" text-anchor="middle" class="tb" font-size="14" style="font-size: 14px;">Solução isotônica</text>
+    <text x="380" y="290" text-anchor="middle" class="t" font-size="12.5" style="font-size: 12.5px;">Ψw(fora) = Ψw(dentro)</text>
+    <text x="380" y="308" text-anchor="middle" class="t" font-size="12.5" style="font-size: 12.5px;">sem fluxo líquido</text>
+    <rect x="300" y="90" width="160" height="160" rx="4" fill="none" stroke="#2f7d3b" stroke-width="5"/>
+    <rect x="308" y="98" width="144" height="144" rx="4" fill="#dfe7e0" stroke="#2f7d3b" stroke-width="1.5"/>
+    <circle cx="380" cy="170" r="22" fill="#c2cdc4"/>
+    <text x="380" y="330" text-anchor="middle" fill="#5b6470" font-weight="bold" font-size="14" style="fill: rgb(91, 100, 112);">FLÁCIDA (Ψp ≈ 0)</text>
+    <text x="380" y="348" text-anchor="middle" class="t" font-size="11" style="font-size: 11px;">planta começa a murchar</text>
+  </g>
+
+  <!-- Cell 3: plasmolyzed (hypertonic) -->
+  <g>
+    <rect x="525" y="70" width="200" height="200" rx="6" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+    <text x="625" y="60" text-anchor="middle" class="tb" font-size="14" style="font-size: 14px;">Solução hipertônica</text>
+    <text x="625" y="290" text-anchor="middle" class="t" font-size="12.5" style="font-size: 12.5px;">Ψw(fora) &lt; Ψw(dentro)</text>
+    <text x="625" y="308" text-anchor="middle" class="t" font-size="12.5" style="font-size: 12.5px;">água SAI</text>
+    <rect x="545" y="90" width="160" height="160" rx="4" fill="none" stroke="#2f7d3b" stroke-width="5"/>
+    <!-- protoplast shrunk away from wall -->
+    <path d="M575 120 q50 -18 90 6 q22 45 -4 92 q-52 20 -92 -6 q-16 -46 6 -86 z" fill="#f2b8b0" stroke="#c0392b" stroke-width="1.5"/>
+    <circle cx="620" cy="170" r="18" fill="#e6928a"/>
+    <text x="625" y="330" text-anchor="middle" fill="#c0392b" font-weight="bold" font-size="14" style="fill: rgb(192, 57, 43);">PLASMOLISADA</text>
+    <text x="625" y="348" text-anchor="middle" class="t" font-size="11" style="font-size: 11px;">protoplasto descola da parede</text>
+  </g>
+
+  <text x="380" y="392" text-anchor="middle" class="t" font-size="12" style="font-size: 12px;">A parede celular impede o rompimento (lise) que ocorreria numa célula animal na solução hipotônica.</text>
+</svg>

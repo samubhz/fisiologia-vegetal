@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 385" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="400" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Sinalização por giberelina: destruir a proteína DELLA</text>
+
+  <!-- no GA -->
+  <rect x="20" y="45" width="370" height="280" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
+  <text x="205" y="66" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">SEM giberelina</text>
+  <rect x="105" y="90" width="200" height="46" rx="6" fill="#fff" stroke="#5b6470"/>
+  <text x="205" y="118" text-anchor="middle" class="tb" style="font-size: 12px;">DELLA (repressor) presente</text>
+  <line x1="205" y1="136" x2="205" y2="170" stroke="#c0392b" stroke-width="3" marker-end="url(#b)"/>
+  <text x="205" y="190" text-anchor="middle" class="t">DELLA sequestra/inativa os PIF e</text>
+  <text x="205" y="206" text-anchor="middle" class="t">outros fatores de transcrição do crescimento</text>
+  <text x="205" y="230" text-anchor="middle" class="t">→ genes de expansão de célula DESLIGADOS</text>
+  <text x="205" y="252" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">Resultado: planta ANÃ,</text>
+  <text x="205" y="270" text-anchor="middle" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">folhas verde-escuras, germinação inibida</text>
+  <text x="205" y="300" text-anchor="middle" class="t">é o estado "de repouso/economia"</text>
+
+  <!-- with GA -->
+  <rect x="410" y="45" width="370" height="280" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="595" y="66" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">COM giberelina</text>
+  <text x="430" y="92" class="t">1. GA + receptor <tspan font-weight="bold">GID1</tspan> (nuclear/citosol)</text>
+  <text x="430" y="112" class="t">2. o complexo GA–GID1 LIGA a DELLA</text>
+  <text x="430" y="132" class="t">3. recruta a F-box <tspan font-weight="bold">SLY1/GID2</tspan> (complexo SCF)</text>
+  <text x="430" y="152" class="t">4. DELLA é poliubiquitinada</text>
+  <text x="430" y="172" class="t">5. DELLA DEGRADADA no proteassomo 26S</text>
+  <line x1="595" y1="185" x2="595" y2="215" stroke="#2f7d3b" stroke-width="3" marker-end="url(#a)"/>
+  <text x="595" y="235" text-anchor="middle" class="t">PIF e outros fatores LIBERADOS</text>
+  <text x="595" y="257" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">→ alongamento de entrenós,</text>
+  <text x="595" y="275" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">germinação, floração, α-amilase</text>
+  <text x="595" y="300" text-anchor="middle" class="t">"hormônio presente → repressor destruído → resposta ligada"</text>
+
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#2f7d3b"/></marker>
+    <marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0l6 3-6 3z" fill="#c0392b"/></marker>
+  </defs>
+
+  <text x="400" y="350" text-anchor="middle" class="t">REVOLUÇÃO VERDE: trigo Rht e arroz sd1 têm sinalização/síntese de GA reduzida →</text>
+  <text x="400" y="368" text-anchor="middle" class="t">DELLA estável → plantas SEMI-ANÃS, não acamam, alto rendimento.</text>
+</svg>

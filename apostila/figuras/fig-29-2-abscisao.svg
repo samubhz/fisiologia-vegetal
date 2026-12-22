@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 401" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
-  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17">Abscisão: a queda controlada de folha, flor ou fruto</text>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Abscisão: a queda controlada de folha, flor ou fruto</text>
 
   <!-- petiole with abscission zone -->
-  <rect x="60" y="140" width="200" height="40" fill="#2f7d3b"/>
-  <rect x="150" y="135" width="18" height="50" fill="#e08a2e"/>
-  <ellipse cx="30" cy="160" rx="30" ry="45" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
-  <text x="30" y="220" text-anchor="middle" class="t">limbo</text>
-  <text x="159" y="120" text-anchor="middle" class="t" fill="#e08a2e">ZONA DE ABSCISÃO (ZA)</text>
-  <text x="159" y="205" text-anchor="middle" class="t">na base do pecíolo/pedicelo</text>
-  <text x="290" y="150" class="t">→ caule</text>
+  <rect x="72" y="164" width="200" height="40" fill="#2f7d3b"/>
+  <rect x="162" y="159" width="18" height="50" fill="#e08a2e"/>
+  <ellipse cx="42" cy="184" rx="30" ry="45" fill="#bfe3c9" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="42" y="246" text-anchor="middle" class="t">limbo</text>
+  <text x="171" y="146" text-anchor="middle" class="t" fill="#e08a2e" style="fill: rgb(224, 138, 46);">ZONA DE ABSCISÃO (ZA)</text>
+  <text x="171" y="226" text-anchor="middle" class="t">na base do pecíolo/pedicelo</text>
+  <text x="280" y="188" class="t">→ caule</text>
 
-  <text x="60" y="250" class="tb">A ZA tem 2 camadas de células pequenas:</text>
-  <text x="70" y="268" class="t">• camada de SEPARAÇÃO (abscisão): onde a ruptura ocorre</text>
-  <text x="70" y="284" class="t">• camada de PROTEÇÃO: suberina/lignina selam a cicatriz</text>
-  <text x="70" y="300" class="t">(vira a cicatriz foliar com os "traços" dos feixes)</text>
+  <text x="16" y="282" class="tb">A ZA tem 2 camadas de células pequenas:</text>
+  <text x="22" y="300" class="t">• camada de SEPARAÇÃO (abscisão): onde a ruptura ocorre</text>
+  <text x="22" y="316" class="t">• camada de PROTEÇÃO: suberina/lignina selam a cicatriz</text>
+  <text x="22" y="332" class="t">(vira a cicatriz foliar com os "traços" dos feixes)</text>
 
-  <rect x="360" y="34" width="340" height="330" rx="8" fill="#fff" stroke="#5b6470"/>
+  <rect x="360" y="34" width="340" height="351" rx="8" fill="#fff" stroke="#5b6470"/>
   <text x="530" y="54" text-anchor="middle" class="tb">Controle hormonal (auxina × etileno)</text>
   <text x="373" y="76" class="t">1. Enquanto o LIMBO é jovem e produz muita AUXINA,</text>
   <text x="373" y="92" class="t">   ela MANTÉM a ZA insensível ao etileno → folha presa</text>
@@ -30,8 +30,9 @@
   <text x="373" y="244" class="t">5. O peso + vento + turgor diferencial rompem os poucos</text>
   <text x="373" y="260" class="t">   feixes vasculares restantes → ÓRGÃO CAI</text>
   <text x="373" y="282" class="t">6. A camada de proteção se suberiza → cicatriz selada</text>
-  <text x="373" y="308" class="tb">Resumo: AUXINA (do limbo) SEGURA · ETILENO SOLTA</text>
-  <text x="373" y="326" class="t">Aplicações: 2,4-D/ANA anti-queda de frutos; ethephon para</text>
-  <text x="373" y="342" class="t">colheita mecânica (nozes, cereja, azeitona); desfolhantes</text>
-  <text x="373" y="358" class="t">no algodão antes da colheita.</text>
+  <text x="373" y="308" class="tb">Resumo: AUXINA (do limbo) SEGURA ·</text>
+  <text x="373" y="324" class="tb">ETILENO SOLTA</text>
+  <text x="373" y="342" class="t">Aplicações: 2,4-D/ANA anti-queda de frutos; ethephon para</text>
+  <text x="373" y="358" class="t">colheita mecânica (nozes, cereja, azeitona); desfolhantes</text>
+  <text x="373" y="374" class="t">no algodão antes da colheita.</text>
 </svg>

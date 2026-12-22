@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
+  <text x="380" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Dois temas recorrentes: receptores de superfície e destruição de repressores</text>
+
+  <!-- RLK -->
+  <rect x="10" y="45" width="365" height="187" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="192" y="66" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">Receptores tipo quinase (RLK) — na membrana</text>
+  <rect x="62" y="95" width="260" height="16" fill="#e7edf2" stroke="#5b6470"/>
+  <text x="192" y="87" text-anchor="middle" class="t">ectodomínio (LRR, LysM, lectina...) reconhece o ligante</text>
+  <circle cx="142" cy="130" r="11" fill="#eafaef" stroke="#2f7d3b"/>
+  <circle cx="242" cy="130" r="11" fill="#eafaef" stroke="#2f7d3b"/>
+  <text x="192" y="162" text-anchor="middle" class="t">ligante → dimeriza com co-receptor (BAK1) →</text>
+  <text x="192" y="178" text-anchor="middle" class="t">domínio quinase intracelular AUTOFOSFORILA →</text>
+  <text x="192" y="194" text-anchor="middle" class="t">fosforila alvos → cascata MAPK / ROS / Ca²⁺</text>
+  <text x="192" y="217" text-anchor="middle" class="t">exs.: FLS2 (flagelina), BRI1 (brassinosteroide), CLV1, ERECTA</text>
+
+  <!-- two-component -->
+  <rect x="385" y="45" width="365" height="187" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="567" y="66" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">Sistema de dois componentes (relé de fosfato)</text>
+  <text x="402" y="92" class="t">histidina-quinase (receptor) → His~P</text>
+  <text x="402" y="110" class="t">→ transfere P p/ Asp de um regulador de resposta</text>
+  <text x="402" y="128" class="t">→ regulador ativa genes</text>
+  <text x="402" y="155" class="t">usado por: CITOCININA (AHK) e ETILENO (ETR1)</text>
+  <text x="402" y="173" class="t">(herança de ancestral bacteriano/cianobacteriano)</text>
+  <text x="402" y="200" class="t">etileno: receptor ATIVO no escuro reprime a resposta;</text>
+  <text x="402" y="216" class="t">etileno LIGA e DESLIGA o receptor → desreprime</text>
+
+  <!-- proteasome -->
+  <rect x="10" y="247" width="740" height="192" rx="8" fill="#f4eefa" stroke="#7b4ea3" stroke-width="2"/>
+  <text x="380" y="269" text-anchor="middle" class="tb" fill="#7b4ea3" style="fill: rgb(123, 78, 163);">Via ubiquitina–proteassomo 26S: o "interruptor por destruição"</text>
+  <text x="28" y="292" class="t">1. Complexo E3 do tipo <tspan font-weight="bold">SCF</tspan> (Skp1–Cullin–F-box) reconhece a proteína-alvo.</text>
+  <text x="28" y="311" class="t">2. Muitas vezes a <tspan font-weight="bold">F-box É o receptor do hormônio</tspan>: o hormônio funciona como "cola molecular" entre a F-box e o alvo.</text>
+  <text x="28" y="330" class="t">3. O alvo é <tspan font-weight="bold">poliubiquitinado</tspan> e degradado no <tspan font-weight="bold">proteassomo 26S</tspan>.</text>
+  <text x="28" y="349" class="t">4. O alvo costuma ser um <tspan font-weight="bold">REPRESSOR</tspan> da resposta → destruí-lo LIBERA a transcrição.</text>
+  <text x="28" y="372" class="t">Exemplos: AUXINA → receptor <tspan font-weight="bold">TIR1</tspan> (F-box) degrada repressores <tspan font-weight="bold">Aux/IAA</tspan> → liberam os ARF.</text>
+  <text x="28" y="390" class="t">GIBERELINA → receptor GID1 + F-box SLY1 degrada repressores <tspan font-weight="bold">DELLA</tspan>. JASMONATO → COI1 degrada <tspan font-weight="bold">JAZ</tspan>.</text>
+  <text x="28" y="409" class="t">ETILENO → estabiliza o fator <tspan font-weight="bold">EIN3</tspan> (impede sua degradação). LUZ → COP1 degrada <tspan font-weight="bold">HY5</tspan> no escuro.</text>
+  <text x="28" y="427" class="t">Regra: "hormônio presente → repressor destruído → resposta ligada".</text>
+</svg>

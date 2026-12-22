@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 489" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">O arsenal de defesa das plantas</text>
+
+  <rect x="20" y="34" width="340" height="245" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="190" y="52" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">CONSTITUTIVAS (sempre presentes)</text>
+  <text x="33" y="72" class="t">Físicas: cutícula e ceras, PAREDE, TRICOMAS (glandulares/</text>
+  <text x="33" y="88" class="t">urticantes), espinhos/acúleos, sílica (gramíneas), latex/resina,</text>
+  <text x="33" y="104" class="t">fibras lignificadas, esclereídes</text>
+  <text x="33" y="124" class="t">Químicas (metabólitos secundários):</text>
+  <text x="33" y="140" class="t">• TERPENOS (mono/sesqui/di; piretro, óleos essenciais)</text>
+  <text x="33" y="156" class="t">• FENÓLICOS (taninos, flavonoides, lignina, cumarinas,</text>
+  <text x="33" y="172" class="t">furanocumarinas)</text>
+  <text x="33" y="188" class="t">• ALCALOIDES (nicotina, cafeína, morfina,</text>
+  <text x="33" y="204" class="t">quinina, colchicina)</text>
+  <text x="33" y="220" class="t">• glicosídeos CIANOGÊNICOS e GLUCOSINOLATOS</text>
+  <text x="33" y="236" class="t">("bomba binária")</text>
+  <text x="33" y="252" class="t">• inibidores de protease/amilase, lectinas,</text>
+  <text x="33" y="268" class="t">aminoácidos não proteicos</text>
+
+  <rect x="20" y="289" width="340" height="179" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="190" y="307" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">INDUZIDAS (ativadas pelo ataque)</text>
+  <text x="33" y="327" class="t">• só produzidas após dano/reconhecimento → economia</text>
+  <text x="33" y="343" class="t">• FITOALEXINAS (antimicrobianos de novo), proteínas PR</text>
+  <text x="33" y="359" class="t">  (quitinases, glucanases, defensinas), calose, lignificação,</text>
+  <text x="33" y="375" class="t">  reforço da parede, tiloses, mais tricomas/latex</text>
+  <text x="33" y="391" class="t">• voláteis (VOCs) — ver defesa INDIRETA</text>
+  <text x="33" y="407" class="t">• PRIMING: exposição prévia (a MeJA, micróbios benéficos,</text>
+  <text x="33" y="423" class="t">  BABA) deixa a planta "engatilhada" → resposta</text>
+  <text x="33" y="439" class="t">mais rápida/forte</text>
+  <text x="33" y="457" class="t">custo: recursos desviados do crescimento (trade-off)</text>
+
+  <rect x="380" y="34" width="320" height="434" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="540" y="54" text-anchor="middle" class="tb">Direta × Indireta · Resistência × Tolerância</text>
+  <text x="393" y="76" class="tb">Defesa DIRETA:</text>
+  <text x="393" y="92" class="t">a planta age sobre o agressor (toxina, digestibilidade↓,</text>
+  <text x="393" y="108" class="t">barreira física, morte celular)</text>
+  <text x="393" y="130" class="tb">Defesa INDIRETA:</text>
+  <text x="393" y="146" class="t">a planta RECRUTA os inimigos naturais do herbívoro:</text>
+  <text x="393" y="162" class="t">• VOCs (terpenos, GLVs "cheiro de grama cortada")</text>
+  <text x="393" y="178" class="t">  atraem parasitoides e predadores ("grito de socorro")</text>
+  <text x="393" y="194" class="t">• néctar EXTRAFLORAL e corpúsculos</text>
+  <text x="393" y="210" class="t">alimentares p/ formigas</text>
+  <text x="393" y="226" class="t">• domácias (abrigos) para ácaros predadores</text>
+  <text x="393" y="250" class="tb">RESISTÊNCIA:</text>
+  <text x="393" y="266" class="t">reduz o ataque/multiplicação do inimigo</text>
+  <text x="393" y="288" class="tb">TOLERÂNCIA:</text>
+  <text x="393" y="304" class="t">sofre o ataque mas mantém o desempenho (rebrota,</text>
+  <text x="393" y="320" class="t">compensação fotossintética, meristemas de reserva)</text>
+  <text x="393" y="342" class="t">Muitas plantas combinam as duas. No melhoramento:</text>
+  <text x="393" y="358" class="t">resistência forte = pressão de seleção → o inimigo</text>
+  <text x="393" y="374" class="t">"quebra" (virulência nova); tolerância é mais "durável".</text>
+</svg>

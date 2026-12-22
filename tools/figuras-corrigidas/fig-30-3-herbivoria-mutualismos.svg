@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" font-family="Helvetica, Arial, sans-serif">
+  <style>.t{fill:#5b6470;font-size:11px}.tb{fill:#5b6470;font-size:12.5px;font-weight:bold}</style>
+  <text x="360" y="20" text-anchor="middle" class="tb" font-size="17" style="font-size: 17px;">Defesa contra herbívoros e as interações benéficas</text>
+
+  <rect x="20" y="34" width="340" height="233" rx="8" fill="#fdf1e6" stroke="#e08a2e" stroke-width="2"/>
+  <text x="190" y="52" text-anchor="middle" class="tb" fill="#e08a2e" style="fill: rgb(224, 138, 46);">Resposta ao herbívoro mastigador</text>
+  <text x="33" y="72" class="t">1. ferida + HAMPs da saliva do inseto (ex.: volicitina) →</text>
+  <text x="33" y="88" class="t">   reconhecimento distinto do de "só ferida mecânica"</text>
+  <text x="33" y="104" class="t">2. sinal sistêmico: potencial ELÉTRICO + onda de Ca²⁺ +</text>
+  <text x="33" y="120" class="t">   glutamato (receptores GLR) + sistemina (tomate)</text>
+  <text x="33" y="136" class="t">3. via do JASMONATO (JA-Ile → COI1 → degrada</text>
+  <text x="33" y="152" class="t">JAZ → MYC2)</text>
+  <text x="33" y="168" class="t">4. defesas: inibidores de PROTEASE (atrapalham a</text>
+  <text x="33" y="184" class="t">   digestão), alcaloides (nicotina sobe na planta toda),</text>
+  <text x="33" y="200" class="t">   polifenoloxidase, terpenos, latex; e VOCs que atraem</text>
+  <text x="33" y="216" class="t">parasitoides (indireta)</text>
+  <text x="33" y="236" class="t">5. PRIMING das folhas ainda intactas + aviso a</text>
+  <text x="33" y="252" class="t">vizinhas (MeJA)</text>
+
+  <rect x="20" y="277" width="340" height="182" rx="8" fill="#eaf2fb" stroke="#2f6fb0" stroke-width="2"/>
+  <text x="190" y="295" text-anchor="middle" class="tb" fill="#2f6fb0" style="fill: rgb(47, 111, 176);">Trade-off crescimento × defesa</text>
+  <text x="33" y="315" class="t">• metabólitos de defesa e proteínas custam C, N, S e energia</text>
+  <text x="33" y="331" class="t">• DELLA (GA) e JAZ (JA) se conectam: sob defesa, o</text>
+  <text x="33" y="347" class="t">  crescimento desacelera (e vice-versa)</text>
+  <text x="33" y="363" class="t">• "hipótese do balanço C/nutriente", "defesa ótima" (partes</text>
+  <text x="33" y="379" class="t">  mais valiosas e mais atacadas = mais defendidas)</text>
+  <text x="33" y="397" class="t">• plantas domesticadas: seleção para rendimento reduziu</text>
+  <text x="33" y="413" class="t">  defesas → mais dependência de agroquímicos</text>
+
+  <rect x="380" y="34" width="320" height="425" rx="8" fill="#eafaef" stroke="#2f7d3b" stroke-width="2"/>
+  <text x="540" y="54" text-anchor="middle" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">Interações BENÉFICAS (mutualismos)</text>
+  <text x="393" y="76" class="t">• MICORRIZAS: fungo dá P/água/proteção; planta dá</text>
+  <text x="393" y="92" class="t">C (Mód. 5/13)</text>
+  <text x="393" y="110" class="t">• RIZÓBIO / Frankia: fixam N₂ em nódulos (Mód. 13)</text>
+  <text x="393" y="128" class="t">• PGPR (rizobactérias promotoras): produzem auxina,</text>
+  <text x="393" y="144" class="t">  sideróforos, ACC-deaminase (↓ etileno de estresse),</text>
+  <text x="393" y="160" class="t">disparam ISR</text>
+  <text x="393" y="178" class="t">• ENDÓFITOS (fungos em gramíneas): alcaloides que</text>
+  <text x="393" y="194" class="t">  repelem/intoxicam herbívoros (mas tóxicos p/ gado</text>
+  <text x="393" y="210" class="t">— "festucose")</text>
+  <text x="393" y="228" class="t">• FORMIGAS × Acacia/Cecropia: planta dá néctar</text>
+  <text x="393" y="244" class="t">  extrafloral, corpúsculos (Beltianos/Müllerianos) e</text>
+  <text x="393" y="260" class="t">  domácias; formiga defende contra herbívoros e poda</text>
+  <text x="393" y="276" class="t">plantas competidoras</text>
+  <text x="393" y="294" class="t">• POLINIZADORES e DISPERSORES (Mód. 28)</text>
+  <text x="393" y="316" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">Aplicações agrícolas</text>
+  <text x="393" y="336" class="t">• resistência genética (genes R piramidados; Bt = toxina</text>
+  <text x="393" y="352" class="t">  de Bacillus thuringiensis em milho/algodão/soja</text>
+  <text x="393" y="368" class="t">transgênicos)</text>
+  <text x="393" y="384" class="t">• indutores de resistência (acibenzolar-S-metil, BABA)</text>
+  <text x="393" y="400" class="t">• controle biológico (parasitoides, Trichoderma, Bacillus)</text>
+  <text x="393" y="416" class="t">• "push-pull": planta repelente no cultivo + planta atraente</text>
+  <text x="393" y="432" class="t">  na bordadura (controla broca do milho na África)</text>
+  <text x="393" y="448" class="t">• rotação, diversidade, manejo integrado de pragas (MIP)</text>
+</svg>

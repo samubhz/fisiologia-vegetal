@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-42 0 744 440" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:12px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="360" y="24" text-anchor="middle" class="tb" font-size="18">Contínuo solo–planta–atmosfera (SPAC): a água num circuito</text>
+  <text x="330" y="24" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">Contínuo solo–planta–atmosfera (SPAC): a água num circuito</text>
 
   <!-- vertical bar of Ψw -->
   <rect x="70" y="55" width="40" height="360" fill="url(#gg)" stroke="#5b6470"/>
@@ -48,7 +48,7 @@
   <text x="525" y="382" text-anchor="middle" class="tb">Analogia de Ohm</text>
   <text x="525" y="402" text-anchor="middle" class="t">Fluxo = ΔΨw / Σ resistências (como I = V/R)</text>
 
-  <text x="525" y="200" class="t">A transpiração na folha "puxa"; o solo</text>
-  <text x="525" y="217" class="t">"empurra" pouco. O gradiente de Ψw</text>
-  <text x="525" y="234" class="t">move a água por todo o circuito.</text>
+  <text x="360" y="215" class="t">A transpiração na folha "puxa"; o solo</text>
+  <text x="360" y="232" class="t">"empurra" pouco. O gradiente de Ψw</text>
+  <text x="360" y="249" class="t">move a água por todo o circuito.</text>
 </svg>

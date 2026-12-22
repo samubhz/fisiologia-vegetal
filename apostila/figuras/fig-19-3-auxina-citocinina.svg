@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 760 408" font-family="Helvetica, Arial, sans-serif">
   <style>.t{fill:#5b6470;font-size:11.5px}.tb{fill:#5b6470;font-size:13px;font-weight:bold}</style>
-  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18">O balanço auxina : citocinina governa a organogênese</text>
+  <text x="360" y="22" text-anchor="middle" class="tb" font-size="18" style="font-size: 18px;">O balanço auxina : citocinina governa a organogênese</text>
 
   <!-- gradient bar -->
   <rect x="60" y="55" width="600" height="26" fill="url(#g)" stroke="#5b6470"/>
   <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#c0392b"/><stop offset="0.5" stop-color="#e6e0c0"/><stop offset="1" stop-color="#2f7d3b"/></linearGradient></defs>
-  <text x="70" y="100" class="tb" fill="#c0392b">← mais AUXINA</text>
+  <text x="70" y="100" class="tb" fill="#c0392b" style="fill: rgb(192, 57, 43);">← mais AUXINA</text>
   <text x="360" y="100" text-anchor="middle" class="t">equilíbrio</text>
-  <text x="650" y="100" text-anchor="end" class="tb" fill="#2f7d3b">mais CITOCININA →</text>
+  <text x="650" y="100" text-anchor="end" class="tb" fill="#2f7d3b" style="fill: rgb(47, 125, 59);">mais CITOCININA →</text>
 
   <!-- three outcomes -->
   <rect x="60" y="120" width="180" height="90" rx="8" fill="#fdeeec" stroke="#c0392b" stroke-width="2"/>
@@ -28,12 +28,12 @@
   <text x="570" y="182" text-anchor="middle" class="t">PARTE AÉREA</text>
   <text x="570" y="200" text-anchor="middle" class="t">na planta: brotação lateral</text>
 
-  <rect x="40" y="235" width="640" height="150" rx="8" fill="#fff" stroke="#5b6470"/>
-  <text x="360" y="257" text-anchor="middle" class="tb">Outros lugares onde o par auxina–citocinina se opõe/coopera</text>
-  <text x="55" y="279" class="t">• <tspan font-weight="bold">Dominância apical</tspan>: auxina do ápice ↓ citocinina no nó → gema dormente. Aplicar citocinina na gema → ela brota.</text>
-  <text x="55" y="299" class="t">• <tspan font-weight="bold">Meristema apical caulinar</tspan>: citocinina mantém as células-tronco (via WUS); auxina posiciona os novos primórdios (PIN).</text>
-  <text x="55" y="319" class="t">• <tspan font-weight="bold">Meristema radicular</tspan>: auxina mantém a divisão; citocinina promove a DIFERENCIAÇÃO na zona de transição (limita o tamanho).</text>
-  <text x="55" y="339" class="t">• <tspan font-weight="bold">Senescência foliar</tspan>: auxina e citocinina RETARDAM; ABA e etileno ACELERAM. Folha com dreno de citocinina "puxa" nutrientes.</text>
-  <text x="55" y="359" class="t">• <tspan font-weight="bold">Cultura de tecidos</tspan> (Skoog & Miller, 1957): a proporção no meio, não a quantidade absoluta, decide raiz × gema × calo.</text>
-  <text x="55" y="379" class="t">• <tspan font-weight="bold">Nutrição</tspan>: nitrato induz citocinina na raiz → sinal sistêmico de "solo rico" que estimula a parte aérea.</text>
+  <rect x="10" y="235" width="700" height="158" rx="8" fill="#fff" stroke="#5b6470"/>
+  <text x="360" y="257" text-anchor="middle" class="tb" style="font-size: 11.94px;">Outros lugares onde o par auxina–citocinina se opõe/coopera</text>
+  <text x="27" y="279" class="t" style="font-size: 10.56px;">• <tspan font-weight="bold">Dominância apical</tspan>: auxina do ápice ↓ citocinina no nó → gema dormente. Aplicar citocinina na gema → ela brota.</text>
+  <text x="27" y="299" class="t" style="font-size: 10.56px;">• <tspan font-weight="bold">Meristema apical caulinar</tspan>: citocinina mantém as células-tronco (via WUS); auxina posiciona os novos primórdios (PIN).</text>
+  <text x="27" y="319" class="t" style="font-size: 10.56px;">• <tspan font-weight="bold">Meristema radicular</tspan>: auxina mantém a divisão; citocinina promove a DIFERENCIAÇÃO na zona de transição (limita o tamanho).</text>
+  <text x="27" y="339" class="t" style="font-size: 10.56px;">• <tspan font-weight="bold">Senescência foliar</tspan>: auxina e citocinina RETARDAM; ABA e etileno ACELERAM. Folha com dreno de citocinina "puxa" nutrientes.</text>
+  <text x="27" y="359" class="t" style="font-size: 10.56px;">• <tspan font-weight="bold">Cultura de tecidos</tspan> (Skoog &amp; Miller, 1957): a proporção no meio, não a quantidade absoluta, decide raiz × gema × calo.</text>
+  <text x="27" y="379" class="t" style="font-size: 10.56px;">• <tspan font-weight="bold">Nutrição</tspan>: nitrato induz citocinina na raiz → sinal sistêmico de "solo rico" que estimula a parte aérea.</text>
 </svg>
