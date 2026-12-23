@@ -205,7 +205,7 @@
   function q(s) { return "\"" + String(s == null ? "" : s).replace(/\\/g, "\\\\").replace(/"/g, '\\"') + "\""; }
 
   function genFile() {
-    var tag = $("tag").value.trim() || "SEU-TAG-20";
+    var tag = $("tag").value.trim();
     var market = $("market").value.trim() || "https://www.amazon.com.br";
     var head =
       "/* =========================================================================\n" +

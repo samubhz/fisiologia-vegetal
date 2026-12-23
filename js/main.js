@@ -312,13 +312,70 @@
     return f.replace(/\.html$/, "");           // ex.: "05-fotossintese"
   }
 
+  /* Monta o link de afiliado. O tag só entra se estiver preenchido de verdade. */
+  window.FV_AFIL = {
+    tag: function () {
+      var t = ((window.LIVROS_CONFIG || {}).amazonTag || "").trim();
+      return /^SEU-TAG/i.test(t) ? "" : t;
+    },
+    comTag: function (url) {
+      var t = this.tag();
+      return t ? url + (url.indexOf("?") < 0 ? "?" : "&") + "tag=" + encodeURIComponent(t) : url;
+    },
+    busca: function (termo) {
+      var base = (window.LIVROS_CONFIG || {}).marketplace || "https://www.amazon.com.br";
+      return this.comTag(base + "/s?k=" + encodeURIComponent(termo));
+    },
+    produto: function (asin) {
+      var base = (window.LIVROS_CONFIG || {}).marketplace || "https://www.amazon.com.br";
+      return this.comTag(base + "/dp/" + asin);
+    }
+  };
+
   function bookUrl(b, cfg) {
-    var tag = encodeURIComponent(cfg.amazonTag || "");
-    if (b.link) return b.link + (b.link.indexOf("?") < 0 ? "?" : "&") + "tag=" + tag;
+    var A = window.FV_AFIL;
+    if (!A) return b.link || (cfg.marketplace + "/s?k=" + encodeURIComponent(b.titulo + " " + (b.autores || "")));
+    if (b.link) return A.comTag(b.link);
     var asin = (b.asin || "").trim();
-    if (/^[A-Z0-9]{10}$/i.test(asin)) return cfg.marketplace + "/dp/" + asin + "?tag=" + tag;
-    // sem ASIN válido: cai numa busca na Amazon, já com o tag de associado
-    return cfg.marketplace + "/s?k=" + encodeURIComponent(b.titulo + " " + (b.autores || "")) + "&tag=" + tag;
+    if (/^[A-Z0-9]{10}$/i.test(asin)) return A.produto(asin);
+    // sem ASIN válido: cai numa busca na Amazon, com o tag de associado se houver
+    return A.busca(b.titulo + " " + (b.autores || ""));
+  }
+
+  /* ---------- Material prático (js/materiais-data.js) ---------- */
+  var MAT_ICON = {
+    medidor: '<path d="M12 3a7 7 0 0 0-7 7v4a7 7 0 0 0 14 0v-4a7 7 0 0 0-7-7z"/><path d="M12 8v5l3 2"/>',
+    luz: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/>',
+    lupa: '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',
+    semente: '<path d="M12 21c-4-2-6-6-6-10 4 0 6 2 6 6 0-4 2-8 6-10 0 6-2 11-6 14z"/>',
+    kit: '<rect x="4" y="8" width="16" height="11" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2M4 13h16"/>',
+    vidraria: '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/>'
+  };
+  function matUrl(m) {
+    var A = window.FV_AFIL;
+    if (!A) return "https://www.amazon.com.br/s?k=" + encodeURIComponent(m.busca || m.nome);
+    if (m.link) return A.comTag(m.link);
+    if (/^[A-Z0-9]{10}$/i.test((m.asin || "").trim())) return A.produto(m.asin.trim());
+    return A.busca(m.busca || m.nome);
+  }
+  function matCard(m) {
+    var url = matUrl(m), direto = !!(m.link || m.asin);
+    var el = document.createElement("article");
+    el.className = "mat-card";
+    el.innerHTML =
+      '<span class="mat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' +
+        (MAT_ICON[m.tipo] || MAT_ICON.kit) + '</svg></span>' +
+      '<div class="mat-meta"><h3>' + esc(m.nome) + '</h3>' +
+      (m.nota ? '<p>' + esc(m.nota) + '</p>' : '') +
+      '<a class="mat-link" href="' + esc(url) + '" target="_blank" rel="sponsored noopener noreferrer">' +
+        (direto ? "Ver na Amazon" : "Buscar na Amazon") + ' <span aria-hidden="true">→</span><span class="sr-only"> (' + esc(m.nome) + ', abre em nova aba)</span></a></div>';
+    return el;
+  }
+  function materiaisForSlug(slug) {
+    return (window.MATERIAIS || []).filter(function (m) {
+      var p = m.paginas || [];
+      return p.indexOf("geral") >= 0 || p.indexOf(slug) >= 0;
+    });
   }
 
   function bookCover(b) {
@@ -382,7 +439,8 @@
     /* Demais páginas: bloco "Livros recomendados" antes do rodapé / paginação */
     if (slug === "livros" || slug === "glossario" || slug === "progresso" || slug === "apostila") return;
     var books = booksForSlug(slug);
-    if (!books.length) return;
+    var mats = materiaisForSlug(slug);
+    if (!books.length && !mats.length) return;
 
     var sec = document.createElement("section");
     sec.className = "book-rack-wrap";
@@ -394,6 +452,17 @@
     sec.innerHTML = inner;
     var rack = sec.querySelector(".book-rack");
     books.slice(0, 3).forEach(function (b) { rack.appendChild(bookCard(b, cfg)); });
+    if (!books.length) { sec.querySelector(".book-rack-head").remove(); rack.remove(); }
+    if (mats.length) {
+      var mh = document.createElement("div");
+      mh.className = "book-rack-head mat-head";
+      mh.innerHTML = '<h2>Para praticar este tema</h2><span class="mat-sub">Material para experimentar em casa ou no laboratório</span>';
+      var mg = document.createElement("div");
+      mg.className = "mat-rack";
+      mats.slice(0, 4).forEach(function (m) { mg.appendChild(matCard(m)); });
+      sec.querySelector(".wrap").appendChild(mh);
+      sec.querySelector(".wrap").appendChild(mg);
+    }
     sec.querySelector(".wrap").appendChild(disclosureEl(cfg));
 
     var pager = document.querySelector(".pager");
@@ -439,6 +508,29 @@
       list.forEach(function (b) { shown[b.id] = 1; grid.appendChild(bookCard(b, cfg)); });
       mount.appendChild(grid);
     });
+    if (window.MATERIAIS && window.MATERIAIS.length) {
+      var t = document.createElement("h2");
+      t.className = "catalogo-h catalogo-mat";
+      t.id = "materiais";
+      t.textContent = "Material prático por módulo";
+      mount.appendChild(t);
+      var intro = document.createElement("p");
+      intro.className = "mat-intro";
+      intro.textContent = "Instrumentos e insumos simples para ver, medir e testar o que cada módulo explica. Cada item abre uma busca na Amazon; compare modelos e avaliações antes de comprar.";
+      mount.appendChild(intro);
+      ORDER.forEach(function (pair) {
+        var ms = window.MATERIAIS.filter(function (m) { return (m.paginas || [])[0] === pair[0]; });
+        if (!ms.length) return;
+        var h3 = document.createElement("h3");
+        h3.className = "catalogo-sub";
+        h3.textContent = pair[1];
+        mount.appendChild(h3);
+        var g = document.createElement("div");
+        g.className = "mat-rack";
+        ms.forEach(function (m) { g.appendChild(matCard(m)); });
+        mount.appendChild(g);
+      });
+    }
     if (!mount.children.length) {
       mount.innerHTML = '<p>Nenhuma indicação cadastrada ainda. Edite <code>js/livros-data.js</code> ou use <a href="admin-livros.html">admin-livros.html</a>.</p>';
     }

@@ -149,3 +149,11 @@ Os SVG originais da apostila têm textos que saem das caixas e rótulos sobre o 
 As versões com o layout corrigido ficam em `tools/figuras-corrigidas/` (mesmo nome de
 arquivo, mesmo texto) e o gerador as usa no lugar das originais. Se uma figura for
 alterada na apostila, refaça ou apague a versão corrigida correspondente.
+
+## Afiliados (Amazon)
+
+- O código de Associado fica em um único lugar: `amazonTag` em `js/livros-data.js`.
+  Vazio = links funcionam, mas sem comissão.
+- Livros: `js/livros-data.js` (ou a página `admin-livros.html`).
+- Material prático por módulo: `js/materiais-data.js`. Cada item abre uma busca na
+  Amazon; para apontar para um produto específico, preencha `asin` ou `link`.

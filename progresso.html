@@ -100,11 +100,10 @@
     return g[0] || null;
   }
   function bookHref(b) {
-    var cfg = window.LIVROS_CONFIG || { amazonTag: "", marketplace: "https://www.amazon.com.br" };
-    var tag = encodeURIComponent(cfg.amazonTag || "");
-    if (b.link) return b.link + (b.link.indexOf("?") < 0 ? "?" : "&") + "tag=" + tag;
-    if (/^[A-Z0-9]{10}$/i.test((b.asin || "").trim())) return cfg.marketplace + "/dp/" + b.asin.trim() + "?tag=" + tag;
-    return cfg.marketplace + "/s?k=" + encodeURIComponent(b.titulo + " " + (b.autores || "")) + "&tag=" + tag;
+    var A = window.FV_AFIL;
+    if (b.link) return A.comTag(b.link);
+    if (/^[A-Z0-9]{10}$/i.test((b.asin || "").trim())) return A.produto(b.asin.trim());
+    return A.busca(b.titulo + " " + (b.autores || ""));
   }
 
   var mods = document.getElementById("mods");

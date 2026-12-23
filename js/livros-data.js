@@ -24,8 +24,10 @@
    ========================================================================= */
 
 window.LIVROS_CONFIG = {
-  /* Seu identificador de Associado da Amazon. Ex.: "fisiovegetal-20" */
-  amazonTag: "SEU-TAG-20",
+  /* Seu identificador de Associado da Amazon. Ex.: "fisiovegetal-20".
+     É o ÚNICO lugar a preencher: livros e materiais usam este mesmo valor.
+     Enquanto estiver vazio, os links funcionam mas NÃO geram comissão. */
+  amazonTag: "",
   /* Loja da Amazon usada nos links */
   marketplace: "https://www.amazon.com.br",
   /* Texto de divulgação exigido pelo programa de Associados (não remova) */
@@ -76,5 +78,50 @@ window.LIVROS = [
     capa: "",
     nota: "A obra de referência em nutrição mineral: funções, absorção e diagnóstico de deficiências.",
     paginas: ["03-nutricao"]
+  },
+  {
+    id: "raven-biologia-vegetal",
+    titulo: "Biologia Vegetal",
+    autores: "Peter H. Raven, Ray F. Evert, Susan E. Eichhorn",
+    edicao: "8ª edição",
+    asin: "", link: "", capa: "",
+    nota: "Base de botânica: célula, tecidos, anatomia e ciclo de vida. Bom apoio para quem chega à fisiologia sem essa bagagem.",
+    paginas: ["inicio", "02-estomatos", "04-floema"]
+  },
+  {
+    id: "larcher-ecofisiologia",
+    titulo: "Ecofisiologia Vegetal",
+    autores: "Walter Larcher",
+    edicao: "",
+    asin: "", link: "", capa: "",
+    nota: "A planta no ambiente real: balanço de carbono, água, temperatura e estresse, com muitos dados de campo.",
+    paginas: ["01-agua", "05-fotossintese", "10-estresse"]
+  },
+  {
+    id: "epstein-bloom-nutricao",
+    titulo: "Nutrição Mineral de Plantas: princípios e perspectivas",
+    autores: "Emanuel Epstein, Arnold J. Bloom",
+    edicao: "2ª edição",
+    asin: "", link: "", capa: "",
+    nota: "Nutrição mineral em português, do transporte na membrana ao diagnóstico de deficiências.",
+    paginas: ["03-nutricao"]
+  },
+  {
+    id: "appezzato-anatomia",
+    titulo: "Anatomia Vegetal",
+    autores: "Beatriz Appezzato-da-Glória, Sandra Maria Carmello-Guerreiro",
+    edicao: "",
+    asin: "", link: "", capa: "",
+    nota: "Para enxergar a estrutura por trás da função: estômatos, xilema, floema, endoderme e tecidos da folha.",
+    paginas: ["02-estomatos", "04-floema", "01-agua"]
+  },
+  {
+    id: "salisbury-ross",
+    titulo: "Fisiologia das Plantas",
+    autores: "Frank B. Salisbury, Cleon W. Ross",
+    edicao: "",
+    asin: "", link: "", capa: "",
+    nota: "Clássico com ótima discussão de experimentos de fotoperiodismo, tropismos e hormônios.",
+    paginas: ["07-hormonios", "08-luz", "09-tropismos"]
   }
 ];
